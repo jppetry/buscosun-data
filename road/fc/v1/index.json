@@ -1,9 +1,74 @@
 {
  "schema": 1,
  "product": "road-fc-index",
- "updatedAt": "2026-12-05T20:01:17.076Z",
+ "updatedAt": "2026-12-05T20:18:00.454Z",
  "killed": false,
  "runs": [
+  {
+   "run": "2612052016",
+   "issuedAt": "2026-12-05T20:16:56.423Z",
+   "t0Ms": 1796500800000,
+   "publishedAt": "2026-12-05T20:18:00.454Z",
+   "points": 4772,
+   "failed": 0,
+   "corridors": 212,
+   "states": 16,
+   "engine": {
+    "name": "buscosun Fusion 15",
+    "version": 15,
+    "stage": "fs",
+    "anchor": "swis",
+    "anchorMode": "stations",
+    "anchorSlot": "2612052000",
+    "anchored": 1115,
+    "hourMean": true,
+    "runs": {
+     "t1": "2026120518",
+     "t2": "2026120512",
+     "t3": null,
+     "stations": "2026120515",
+     "nowcast": "radvor_rv:2612052010"
+    },
+    "tables": {
+     "learned": "0714300fe2a5",
+     "stack": "9d22ff35986f",
+     "clima": "85d73cead2cb"
+    },
+    "points": "62b24997ebd9",
+    "surface": {
+     "mode": "fb1",
+     "table": "6f3d60f4e1e2",
+     "fitted": {
+      "from": "2026-10-04",
+      "to": "2026-10-25",
+      "runs": 151,
+      "pairs": 1110432,
+      "stations": 1226
+     },
+     "decay": [
+      1,
+      0.804,
+      0.666,
+      0.512,
+      0.384,
+      0.287,
+      0.206
+     ],
+     "sigma": [
+      0,
+      1.1,
+      1.36,
+      1.54,
+      1.66,
+      1.72,
+      1.73
+     ],
+     "own": 1160,
+     "clim": 3612
+    }
+   },
+   "ms": 63030
+  },
   {
    "run": "2612052000",
    "issuedAt": "2026-12-05T20:00:21.863Z",
@@ -260,133 +325,6 @@
     }
    },
    "ms": 56169
-  },
-  {
-   "run": "2612051716",
-   "issuedAt": "2026-12-05T17:16:52.452Z",
-   "t0Ms": 1796490000000,
-   "publishedAt": "2026-12-05T17:18:00.774Z",
-   "points": 4772,
-   "failed": 0,
-   "corridors": 212,
-   "states": 16,
-   "engine": {
-    "name": "buscosun Fusion 15",
-    "version": 15,
-    "stage": "fs",
-    "anchor": "swis",
-    "anchorMode": "stations",
-    "anchorSlot": "2612051700",
-    "anchored": 1119,
-    "hourMean": true,
-    "runs": {
-     "t1": "2026120515",
-     "t2": "2026120512",
-     "t3": null,
-     "stations": "2026120515",
-     "nowcast": "radvor_rv:2612051710"
-    },
-    "tables": {
-     "learned": "0714300fe2a5",
-     "stack": "9d22ff35986f",
-     "clima": "85d73cead2cb"
-    },
-    "points": "62b24997ebd9",
-    "surface": {
-     "mode": "fb1",
-     "table": "6f3d60f4e1e2",
-     "fitted": {
-      "from": "2026-10-04",
-      "to": "2026-10-25",
-      "runs": 151,
-      "pairs": 1110432,
-      "stations": 1226
-     },
-     "decay": [
-      1,
-      0.804,
-      0.666,
-      0.512,
-      0.384,
-      0.287,
-      0.206
-     ],
-     "sigma": [
-      0,
-      1.1,
-      1.36,
-      1.54,
-      1.66,
-      1.72,
-      1.73
-     ],
-     "own": 1169,
-     "clim": 3603
-    }
-   },
-   "ms": 65426
-  },
-  {
-   "run": "2612051702",
-   "issuedAt": "2026-12-05T17:02:46.099Z",
-   "t0Ms": 1796490000000,
-   "publishedAt": "2026-12-05T17:03:36.083Z",
-   "points": 4772,
-   "failed": 0,
-   "corridors": 212,
-   "states": 16,
-   "engine": {
-    "name": "buscosun Fusion 15",
-    "version": 15,
-    "stage": "fs",
-    "anchor": "none",
-    "hourMean": true,
-    "runs": {
-     "t1": "2026120515",
-     "t2": "2026120512",
-     "t3": null,
-     "stations": "2026120515",
-     "nowcast": "radvor_rv:2612051655"
-    },
-    "tables": {
-     "learned": "0714300fe2a5",
-     "stack": "9d22ff35986f",
-     "clima": "85d73cead2cb"
-    },
-    "points": "62b24997ebd9",
-    "surface": {
-     "mode": "fb1",
-     "table": "6f3d60f4e1e2",
-     "fitted": {
-      "from": "2026-10-04",
-      "to": "2026-10-25",
-      "runs": 151,
-      "pairs": 1110432,
-      "stations": 1226
-     },
-     "decay": [
-      1,
-      0.804,
-      0.666,
-      0.512,
-      0.384,
-      0.287,
-      0.206
-     ],
-     "sigma": [
-      0,
-      1.1,
-      1.36,
-      1.54,
-      1.66,
-      1.72,
-      1.73
-     ],
-     "own": 0,
-     "clim": 4772
-    }
-   },
-   "ms": 48953
   }
  ]
 }
