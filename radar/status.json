@@ -29,6 +29,22 @@
   "startedAt": "2026-12-05T15:41:36.315Z",
   "recent": [
     {
+      "product": "rzc",
+      "stamp": "20261205T1930",
+      "asset": "rzc263391930vl.001.h5",
+      "bytes": 30214,
+      "downloadMs": 669,
+      "deriveMs": 309,
+      "imgBytes": 5348,
+      "nc": {
+        "ms": 1755,
+        "files": 73,
+        "bytes": 197592
+      },
+      "pushedAt": "2026-12-05T19:31:16.869Z",
+      "pushMs": 1796
+    },
+    {
       "product": "konrad3d",
       "file": "KONRAD3D_20261205T192500.xml",
       "slot": "2026-12-05T19:25:00.000Z",
@@ -435,50 +451,43 @@
       "pushedAt": "2026-12-05T18:55:36.704Z",
       "pushMs": 1978,
       "attempt": 1
-    },
-    {
-      "product": "rv",
-      "file": "composite_rv_20261205_1850.tar",
-      "slot": "2026-12-05T18:50:00.000Z",
-      "dwdAt": "2026-12-05T18:53:25.000Z",
-      "seenAt": "2026-12-05T18:53:29.875Z",
-      "bytes": 737280,
-      "downloadMs": 8249,
-      "deriveMs": 9572,
-      "imgBytes": 147752,
-      "hd250": {
-        "ms": 2713,
-        "bytes": 9948,
-        "tiles": 7,
-        "src": "hx",
-        "sites": 17,
-        "missing": []
-      },
-      "pushedAt": "2026-12-05T18:53:53.677Z",
-      "pushMs": 2095,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 220,
-    "written": 46,
+    "runs": 222,
+    "written": 47,
     "rejected": 0,
-    "failed": 707,
-    "lastRunAt": "2026-12-05T19:30:14.920Z",
-    "lastRunMs": 4382,
+    "failed": 714,
+    "lastRunAt": "2026-12-05T19:32:08.117Z",
+    "lastRunMs": 15848,
     "caps": {
       "de": {
-        "timeEnd": "2026-12-05T19:20:00.000Z",
-        "validAtMs": 1796498400000
+        "timeEnd": "2026-12-05T19:25:00.000Z",
+        "validAtMs": 1796498700000
       },
       "mtg": {
-        "timeEnd": "2026-12-05T19:15:00.000Z",
-        "validAtMs": 1796498400000
+        "timeEnd": "2026-12-05T19:20:00.000Z",
+        "validAtMs": 1796498700000
       }
     },
     "last": [
+      {
+        "id": "de",
+        "stamp": "20261205T1925",
+        "bytes": 3864,
+        "ms": 5744,
+        "active": 0,
+        "max": 0,
+        "fractionalPx": 0,
+        "ok": true
+      },
+      {
+        "id": "mtg",
+        "timeIso": "2026-12-05T19:20:00.000Z",
+        "error": "HTTP 404"
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-05T19:15:00.000Z",
@@ -488,14 +497,9 @@
         "id": "mtg",
         "timeIso": "2026-12-05T19:10:00.000Z",
         "error": "HTTP 404"
-      },
-      {
-        "id": "mtg",
-        "timeIso": "2026-12-05T19:05:00.000Z",
-        "error": "HTTP 404"
       }
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-05T19:31:14.668Z"
+  "updatedAt": "2026-12-05T19:33:29.438Z"
 }
