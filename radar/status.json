@@ -29,6 +29,21 @@
   "startedAt": "2026-12-05T15:41:36.315Z",
   "recent": [
     {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261205T193000.xml",
+      "slot": "2026-12-05T19:30:00.000Z",
+      "dwdAt": "2026-12-05T19:35:06.000Z",
+      "seenAt": "2026-12-05T19:35:09.825Z",
+      "bytes": 3891,
+      "downloadMs": 746,
+      "deriveMs": 187,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-05T19:35:13.555Z",
+      "pushMs": 1600,
+      "attempt": 1
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261205_1930.tar",
       "slot": "2026-12-05T19:30:00.000Z",
@@ -442,44 +457,29 @@
       "pushedAt": "2026-12-05T18:59:03.695Z",
       "pushMs": 1759,
       "attempt": 1
-    },
-    {
-      "product": "rzc",
-      "stamp": "20261205T1855",
-      "asset": "rzc263391855vl.001.h5",
-      "bytes": 29753,
-      "downloadMs": 631,
-      "deriveMs": 302,
-      "imgBytes": 4847,
-      "nc": {
-        "ms": 1740,
-        "files": 73,
-        "bytes": 187126
-      },
-      "pushedAt": "2026-12-05T18:55:55.503Z",
-      "pushMs": 1753
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 224,
+    "runs": 226,
     "written": 47,
     "rejected": 0,
-    "failed": 720,
-    "lastRunAt": "2026-12-05T19:34:21.391Z",
-    "lastRunMs": 2026,
+    "failed": 727,
+    "lastRunAt": "2026-12-05T19:36:02.742Z",
+    "lastRunMs": 11230,
     "caps": {
-      "de": {
-        "timeEnd": "2026-12-05T19:25:00.000Z",
-        "validAtMs": 1796498700000
-      },
       "mtg": {
         "timeEnd": "2026-12-05T19:20:00.000Z",
         "validAtMs": 1796498700000
       }
     },
     "last": [
+      {
+        "id": "de",
+        "timeIso": null,
+        "error": "Capabilities: This operation was aborted"
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-05T19:20:00.000Z",
@@ -498,5 +498,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-05T19:35:11.567Z"
+  "updatedAt": "2026-12-05T19:36:31.942Z"
 }
