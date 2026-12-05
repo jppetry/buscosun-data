@@ -29,6 +29,22 @@
   "startedAt": "2026-12-05T15:41:36.315Z",
   "recent": [
     {
+      "product": "rzc",
+      "stamp": "20261205T1955",
+      "asset": "rzc263391955vl.001.h5",
+      "bytes": 30335,
+      "downloadMs": 632,
+      "deriveMs": 303,
+      "imgBytes": 5356,
+      "nc": {
+        "ms": 1757,
+        "files": 73,
+        "bytes": 195595
+      },
+      "pushedAt": "2026-12-05T19:56:13.507Z",
+      "pushMs": 1711
+    },
+    {
       "product": "konrad3d",
       "file": "KONRAD3D_20261205T195000.xml",
       "slot": "2026-12-05T19:50:00.000Z",
@@ -430,43 +446,29 @@
       },
       "pushedAt": "2026-12-05T19:21:18.106Z",
       "pushMs": 1706
-    },
-    {
-      "product": "konrad3d",
-      "file": "KONRAD3D_20261205T191500.xml",
-      "slot": "2026-12-05T19:15:00.000Z",
-      "dwdAt": "2026-12-05T19:19:58.000Z",
-      "seenAt": "2026-12-05T19:20:09.657Z",
-      "bytes": 3891,
-      "downloadMs": 773,
-      "deriveMs": 191,
-      "imgBytes": 92,
-      "hd250": null,
-      "pushedAt": "2026-12-05T19:20:13.179Z",
-      "pushMs": 1504,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 242,
-    "written": 51,
+    "runs": 244,
+    "written": 52,
     "rejected": 0,
-    "failed": 781,
-    "lastRunAt": "2026-12-05T19:55:04.306Z",
-    "lastRunMs": 1982,
+    "failed": 788,
+    "lastRunAt": "2026-12-05T19:56:39.249Z",
+    "lastRunMs": 11252,
     "caps": {
-      "de": {
-        "timeEnd": "2026-12-05T19:45:00.000Z",
-        "validAtMs": 1796499900000
-      },
       "mtg": {
         "timeEnd": "2026-12-05T19:45:00.000Z",
         "validAtMs": 1796500200000
       }
     },
     "last": [
+      {
+        "id": "de",
+        "timeIso": null,
+        "error": "Capabilities: This operation was aborted"
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-05T19:45:00.000Z",
@@ -485,5 +487,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-05T19:56:11.249Z"
+  "updatedAt": "2026-12-05T19:57:05.499Z"
 }
