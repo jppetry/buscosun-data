@@ -29,6 +29,28 @@
   "startedAt": "2026-12-05T15:41:36.315Z",
   "recent": [
     {
+      "product": "rv",
+      "file": "composite_rv_20261205_1930.tar",
+      "slot": "2026-12-05T19:30:00.000Z",
+      "dwdAt": "2026-12-05T19:33:15.000Z",
+      "seenAt": "2026-12-05T19:33:19.894Z",
+      "bytes": 706560,
+      "downloadMs": 1858,
+      "deriveMs": 4945,
+      "imgBytes": 130212,
+      "hd250": {
+        "ms": 1947,
+        "bytes": 8482,
+        "tiles": 6,
+        "src": "hx",
+        "sites": 17,
+        "missing": []
+      },
+      "pushedAt": "2026-12-05T19:33:31.695Z",
+      "pushMs": 1827,
+      "attempt": 1
+    },
+    {
       "product": "rzc",
       "stamp": "20261205T1930",
       "asset": "rzc263391930vl.001.h5",
@@ -436,32 +458,17 @@
       },
       "pushedAt": "2026-12-05T18:55:55.503Z",
       "pushMs": 1753
-    },
-    {
-      "product": "konrad3d",
-      "file": "KONRAD3D_20261205T185000.xml",
-      "slot": "2026-12-05T18:50:00.000Z",
-      "dwdAt": "2026-12-05T18:55:28.000Z",
-      "seenAt": "2026-12-05T18:55:32.495Z",
-      "bytes": 3975,
-      "downloadMs": 722,
-      "deriveMs": 184,
-      "imgBytes": 92,
-      "hd250": null,
-      "pushedAt": "2026-12-05T18:55:36.704Z",
-      "pushMs": 1978,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 222,
+    "runs": 224,
     "written": 47,
     "rejected": 0,
-    "failed": 714,
-    "lastRunAt": "2026-12-05T19:32:08.117Z",
-    "lastRunMs": 15848,
+    "failed": 720,
+    "lastRunAt": "2026-12-05T19:34:21.391Z",
+    "lastRunMs": 2026,
     "caps": {
       "de": {
         "timeEnd": "2026-12-05T19:25:00.000Z",
@@ -473,16 +480,6 @@
       }
     },
     "last": [
-      {
-        "id": "de",
-        "stamp": "20261205T1925",
-        "bytes": 3864,
-        "ms": 5744,
-        "active": 0,
-        "max": 0,
-        "fractionalPx": 0,
-        "ok": true
-      },
       {
         "id": "mtg",
         "timeIso": "2026-12-05T19:20:00.000Z",
@@ -501,5 +498,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-05T19:33:29.438Z"
+  "updatedAt": "2026-12-05T19:35:11.567Z"
 }
