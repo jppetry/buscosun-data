@@ -29,6 +29,30 @@
   "startedAt": "2026-12-05T15:41:36.315Z",
   "recent": [
     {
+      "product": "rv",
+      "file": "composite_rv_20261205_1900.tar",
+      "slot": "2026-12-05T19:00:00.000Z",
+      "dwdAt": "2026-12-05T19:03:47.000Z",
+      "seenAt": "2026-12-05T19:03:57.744Z",
+      "bytes": 727040,
+      "downloadMs": 1878,
+      "deriveMs": 5550,
+      "imgBytes": 140891,
+      "hd250": {
+        "ms": 2008,
+        "bytes": 8640,
+        "tiles": 6,
+        "src": "hx",
+        "sites": 16,
+        "missing": [
+          "isn"
+        ]
+      },
+      "pushedAt": "2026-12-05T19:04:10.348Z",
+      "pushMs": 1971,
+      "attempt": 1
+    },
+    {
       "product": "rzc",
       "stamp": "20261205T1900",
       "asset": "rzc263391900vl.001.h5",
@@ -443,33 +467,17 @@
       "pushedAt": "2026-12-05T18:28:25.959Z",
       "pushMs": 1797,
       "attempt": 1
-    },
-    {
-      "product": "rzc",
-      "stamp": "20261205T1825",
-      "asset": "rzc263391825vl.001.h5",
-      "bytes": 29740,
-      "downloadMs": 623,
-      "deriveMs": 306,
-      "imgBytes": 4529,
-      "nc": {
-        "ms": 1723,
-        "files": 73,
-        "bytes": 173311
-      },
-      "pushedAt": "2026-12-05T18:26:09.468Z",
-      "pushMs": 1736
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 194,
+    "runs": 196,
     "written": 41,
     "rejected": 0,
-    "failed": 624,
-    "lastRunAt": "2026-12-05T19:02:06.039Z",
-    "lastRunMs": 16712,
+    "failed": 630,
+    "lastRunAt": "2026-12-05T19:05:03.469Z",
+    "lastRunMs": 3042,
     "caps": {
       "de": {
         "timeEnd": "2026-12-05T18:55:00.000Z",
@@ -481,16 +489,6 @@
       }
     },
     "last": [
-      {
-        "id": "de",
-        "stamp": "20261205T1855",
-        "bytes": 3864,
-        "ms": 4983,
-        "active": 0,
-        "max": 0,
-        "fractionalPx": 0,
-        "ok": true
-      },
       {
         "id": "mtg",
         "timeIso": "2026-12-05T18:50:00.000Z",
@@ -509,5 +507,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-05T19:04:08.026Z"
+  "updatedAt": "2026-12-05T19:05:28.003Z"
 }
