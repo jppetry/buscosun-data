@@ -29,6 +29,28 @@
   "startedAt": "2026-12-05T15:41:36.315Z",
   "recent": [
     {
+      "product": "rv",
+      "file": "composite_rv_20261205_1925.tar",
+      "slot": "2026-12-05T19:25:00.000Z",
+      "dwdAt": "2026-12-05T19:28:13.000Z",
+      "seenAt": "2026-12-05T19:28:18.332Z",
+      "bytes": 716800,
+      "downloadMs": 1858,
+      "deriveMs": 5085,
+      "imgBytes": 127965,
+      "hd250": {
+        "ms": 1970,
+        "bytes": 8698,
+        "tiles": 6,
+        "src": "hx",
+        "sites": 17,
+        "missing": []
+      },
+      "pushedAt": "2026-12-05T19:28:29.821Z",
+      "pushMs": 1723,
+      "attempt": 1
+    },
+    {
       "product": "rzc",
       "stamp": "20261205T1925",
       "asset": "rzc263391925vl.001.h5",
@@ -436,32 +458,17 @@
       },
       "pushedAt": "2026-12-05T18:51:32.365Z",
       "pushMs": 1696
-    },
-    {
-      "product": "konrad3d",
-      "file": "KONRAD3D_20261205T184500.xml",
-      "slot": "2026-12-05T18:45:00.000Z",
-      "dwdAt": "2026-12-05T18:49:55.000Z",
-      "seenAt": "2026-12-05T18:50:07.277Z",
-      "bytes": 3891,
-      "downloadMs": 804,
-      "deriveMs": 189,
-      "imgBytes": 92,
-      "hd250": null,
-      "pushedAt": "2026-12-05T18:50:10.696Z",
-      "pushMs": 1479,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 217,
+    "runs": 219,
     "written": 46,
     "rejected": 0,
-    "failed": 698,
-    "lastRunAt": "2026-12-05T19:27:20.851Z",
-    "lastRunMs": 3933,
+    "failed": 704,
+    "lastRunAt": "2026-12-05T19:29:19.678Z",
+    "lastRunMs": 1947,
     "caps": {
       "de": {
         "timeEnd": "2026-12-05T19:20:00.000Z",
@@ -491,5 +498,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-05T19:28:27.885Z"
+  "updatedAt": "2026-12-05T19:30:09.076Z"
 }
