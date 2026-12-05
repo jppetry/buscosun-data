@@ -3,10 +3,10 @@
  "product": "road-status",
  "job": "47537446854",
  "startedAt": "2026-12-05T15:41:36.470Z",
- "updatedAt": "2026-12-05T19:40:52.380Z",
+ "updatedAt": "2026-12-05T19:42:10.526Z",
  "killSwitch": false,
- "lastSlot": "2612051915",
- "lastPublishedSlot": "2612051915",
+ "lastSlot": "2612051930",
+ "lastPublishedSlot": "2612051930",
  "blocked": null,
  "catalog": {
   "etag": "a681a1ddc60c378a0583c3e078c9e423",
@@ -16,12 +16,12 @@
  "groups": {
   "DD-DD": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 25
   },
   "ER-TH": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 51
   },
   "FN-BY": {
@@ -31,32 +31,32 @@
   },
   "FN-NB": {
    "state": "ok",
-   "ageMin": 1,
-   "stations": 355
+   "ageMin": 0,
+   "stations": 357
   },
   "HJ-HH": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 8
   },
   "HL-ST": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 20
   },
   "HV-NI": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 130
   },
   "JA-SO": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 58
   },
   "JO-SO": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 10
   },
   "KA-NW": {
@@ -66,12 +66,12 @@
   },
   "KK-SH": {
    "state": "ok",
-   "ageMin": 1,
-   "stations": 30
+   "ageMin": 0,
+   "stations": 32
   },
   "KM-NW": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 188
   },
   "KO-RP": {
@@ -81,12 +81,12 @@
   },
   "LH-LH": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 18
   },
   "MC-MV": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 43
   },
   "ND-BY": {
@@ -101,12 +101,12 @@
   },
   "RB-SL": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 23
   },
   "RH-HE": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 74
   },
   "RP-RP": {
@@ -121,7 +121,7 @@
   },
   "SH-SH": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 45
   },
   "SP-BB": {
@@ -131,30 +131,29 @@
   },
   "WW-SO": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 19
   }
  },
  "balance": {
-  "values": 12295,
-  "rejected": 304,
-  "share": 0.0247254981699878,
+  "values": 12331,
+  "rejected": 313,
+  "share": 0.025383180601735462,
   "byRule": {
-   "stateNoTemp": 87,
+   "stateNoTemp": 93,
    "dewAboveAir": 7,
-   "stuck": 33,
-   "limit": 25,
-   "roadAir": 5,
+   "stuck": 36,
+   "limit": 23,
+   "roadAir": 6,
+   "dewSpread": 6,
    "outsideDE": 1,
-   "dewSpread": 4,
-   "gustNoWind": 1,
+   "gustNoWind": 2,
    "placeholder": 1,
    "precipFill": 132,
-   "fillValue": 3
+   "gustBelowWind": 1
   },
   "observe": {
-   "catalog": 166,
-   "neighbours": 1,
+   "catalog": 167,
    "cube": 3
   },
   "flags": {
@@ -163,11 +162,63 @@
   },
   "cubeRef": {
    "run": "2612051916",
-   "step": 0,
+   "step": 1,
    "stations": 1814
   }
  },
  "recent": [
+  {
+   "slot": "2612051930",
+   "publish": true,
+   "points": 1527,
+   "values": 12331,
+   "rejected": 313,
+   "share": 0.0254,
+   "groups": 23,
+   "dwdLastAt": "2026-12-05T19:33:20.000Z",
+   "derivedAt": "2026-12-05T19:42:09.693Z",
+   "deriveMs": 1822,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 1726,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 424,
+     "nass": 561,
+     "glatteis": 11,
+     "schnee": 30,
+     "aqua": 12,
+     "nebel": 1600,
+     "gischt": 18,
+     "sonne": 0,
+     "quer": 0,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 1570,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612051930",
+     "fc": {
+      "run": "2612051916",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612051935",
+     "rvMode": "max",
+     "konrad": "20261205T193500",
+     "runs": "2026120518",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 648478,
+    "ms": 1301
+   }
+  },
   {
    "slot": "2612051915",
    "publish": true,
@@ -1363,77 +1414,25 @@
     "bytes": 505009,
     "ms": 1518
    }
-  },
-  {
-   "slot": "2612051330",
-   "publish": true,
-   "points": 1524,
-   "values": 12300,
-   "rejected": 310,
-   "share": 0.0252,
-   "groups": 23,
-   "dwdLastAt": "2026-12-05T13:33:08.000Z",
-   "derivedAt": "2026-12-05T13:42:03.348Z",
-   "deriveMs": 2069,
-   "hz": {
-    "ok": true,
-    "publish": true,
-    "reasons": [],
-    "withLevel": 1508,
-    "unknown": 3,
-    "byHazard": {
-     "reif": 156,
-     "nass": 327,
-     "glatteis": 1,
-     "schnee": 8,
-     "aqua": 8,
-     "nebel": 1157,
-     "gischt": 15,
-     "sonne": 328,
-     "quer": 0,
-     "baum": 0,
-     "staub": 0,
-     "gewitter": 0,
-     "hagel": 0,
-     "blowup": 0,
-     "frost1": 1360,
-     "sturz": 12
-    },
-    "missing": [],
-    "inputs": {
-     "obs": "2612051330",
-     "fc": {
-      "run": "2612051316",
-      "fusion": "buscosun Fusion 15"
-     },
-     "rv": "2612051335",
-     "rvMode": "max",
-     "konrad": "20261205T133500",
-     "runs": "2026120512",
-     "segments": "2026-10-14T08:51:20.507Z"
-    },
-    "bytes": 502213,
-    "ms": 1464
-   }
   }
  ],
  "hz": {
-  "lastSlot": "2612051915",
-  "lastPublishedSlot": "2612051915",
+  "lastSlot": "2612051930",
+  "lastPublishedSlot": "2612051930",
   "blocked": null,
   "missing": [],
   "balance": {
    "segments": 1731,
-   "withLevel": 1724,
-   "unknown": 4,
+   "withLevel": 1726,
+   "unknown": 3,
    "byHazard": {
-    "reif": 435,
-    "nass": 543,
+    "reif": 424,
+    "nass": 561,
     "glatteis": 11,
-    "schnee": 31,
-    "aqua": 10,
-    "nebel": 1596,
-    "gischt": 16,
+    "schnee": 30,
+    "aqua": 12,
+    "nebel": 1600,
+    "gischt": 18,
     "sonne": 0,
     "quer": 0,
     "baum": 0,
@@ -1441,28 +1440,28 @@
     "gewitter": 0,
     "hagel": 0,
     "blowup": 0,
-    "frost1": 1566,
+    "frost1": 1570,
     "sturz": 0
    },
    "dropped": 0,
-   "bytes": 645870,
-   "ms": 1101,
-   "derivedAt": "2026-12-05T19:27:06.264Z"
+   "bytes": 648478,
+   "ms": 1126,
+   "derivedAt": "2026-12-05T19:42:09.693Z"
   },
   "inputs": {
-   "obs": "2612051915",
+   "obs": "2612051930",
    "fc": {
     "run": "2612051916",
     "fusion": "buscosun Fusion 15"
    },
-   "rv": "2612051920",
+   "rv": "2612051935",
    "rvMode": "max",
-   "konrad": "20261205T192000",
+   "konrad": "20261205T193500",
    "runs": "2026120518",
    "segments": "2026-10-14T08:51:20.507Z"
   },
   "observe": {
-   "shareWithLevel": 0.996,
+   "shareWithLevel": 0.997,
    "jump": {}
   }
  }
