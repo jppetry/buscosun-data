@@ -1,0 +1,229 @@
+{
+  "product": "z0mod",
+  "version": "v1",
+  "kind": "static",
+  "what": "Rauhigkeitslänge z0 der Modelle je Quelle und Stufe (GRIB, Schritt 000), als ln(z0) auf dem Cube-Gitter.",
+  "why": "PAP 5 (zweistufige Windkorrektur) braucht z0 des MODELLS; bis AP17 stand dort eine WorldCover-Näherung (V-FI-58).",
+  "container": "BSPC wie der Cube, eigene Ebenenliste (eine Ebene je Quelle), nt = 1, gleiches Chunk-Raster.",
+  "value": "ln(z0 / 1 m), Skala 0,001 — z0 = exp(Wert).",
+  "aggregation": "ln-Blockmittel (geometrisches Mittel) der Quellpunkte je Cube-Zelle: regulär über die Zuordnung der Felder, ikosaedrisch über die gerundete Zellkoordinate; Lücken ≤ 3 Zellen aus dem nächsten Nachbarn; Domänenmaske der Quelle.",
+  "snapshot": "Schritt 000 des Laufs der Quelle. Über Land innerhalb eines Laufs konstant, zwischen zwei Läufen an 16 % der Landpunkte um > 10 % verschieden (≈ 1 % im Windfaktor); über Wasser je Schritt (Charnock) — der Schnappschuss ist benannt.",
+  "orography": "Kein Orographie-Anteil (AP17 gemessen: z0 fällt über 2 500 m auf p50 0,06 m; ICON-CH1 über 1 500 m unabhängig von SSO_STDH).",
+  "rewrite": {
+    "lnAbs": 0.5,
+    "share": 0.01,
+    "landMinM": 0.01,
+    "rule": "erster Bau, neue Spalte, neuer Monat (UTC) oder > share der Landzellen (z0 > landMinM) mit |Δ ln z0| > lnAbs; nie bei fehlender Spalte oder schrumpfender Deckung"
+  },
+  "provenanceKinds": {
+    "native": "Vom Modellbetreiber als z0 (ICON-D2) bzw. Z0 (ICON-EU, ICON global, ICON-CH1/-CH2) veröffentlicht."
+  },
+  "windSources": "Spalten ∪ `absent` je Stufe = die Quellen, die den Mittelwert des Winds tragen; `absent` nennt, warum eine davon kein z0 hat.",
+  "chunkCells": 16,
+  "timeless": "point/static/ ist von der Aufbewahrung ausgenommen (TIMELESS_PATHS).",
+  "tiers": {
+    "t1": {
+      "planes": [
+        {
+          "id": "icon_d2",
+          "provenance": "native",
+          "note": "Schritt 000 des Laufs 2026120515",
+          "unit": "ln(m)",
+          "scale": 0.001,
+          "offset": 0,
+          "hash": "0bc127371243b08d",
+          "covered": 48441,
+          "minM": 0.00006732,
+          "maxM": 1.499,
+          "run": "2026120515"
+        },
+        {
+          "id": "icon_ch1_eps",
+          "provenance": "native",
+          "note": "Schritt 000 des Laufs 2026120512",
+          "unit": "ln(m)",
+          "scale": 0.001,
+          "offset": 0,
+          "hash": "e4bf3d0f1d10e59b",
+          "covered": 23133,
+          "minM": 0.00004007,
+          "maxM": 0.994,
+          "run": "2026120512"
+        },
+        {
+          "id": "icon_eu",
+          "provenance": "native",
+          "note": "Schritt 000 des Laufs 2026120512",
+          "unit": "ln(m)",
+          "scale": 0.001,
+          "offset": 0,
+          "hash": "b924c03773e092b2",
+          "covered": 48441,
+          "minM": 0.0000641,
+          "maxM": 1.428,
+          "run": "2026120512"
+        }
+      ],
+      "chunks": 208,
+      "bytes": 212766,
+      "cy": 13,
+      "cx": 16,
+      "ny": 201,
+      "nx": 241,
+      "deg": 0.05,
+      "builtAt": "2026-12-05T16:49:55.435Z",
+      "reason": "Spalte icon_ch1_eps: 4,3 % der Landzellen um mehr als Faktor 1,65 geändert — Modell-Upgrade, externe Parameter oder Schnee",
+      "absent": {
+        "claef": "GeoSphere nwp-v2-1h-1km führt kein z0 (16 Parameter, /metadata am 2026-09-18 gelesen) — der Client nimmt die WorldCover-Näherung",
+        "ifs_hres": "ECMWF Open Data führt kein Rauhigkeitsfeld (Parameterliste 0/24/144 h, bei 0 h nur lsm/sdor/slor; V-FI-72) — der Client nimmt die WorldCover-Näherung",
+        "aifs_single": "ECMWF Open Data führt kein Rauhigkeitsfeld (V-FI-72) — der Client nimmt die WorldCover-Näherung"
+      },
+      "diffFromPrev": {
+        "builtAtPrev": "2026-12-05T01:45:53.333Z",
+        "columns": [
+          {
+            "id": "icon_d2",
+            "kind": "changed",
+            "prevHash": "b2f5a31924bf851d",
+            "hash": "0bc127371243b08d"
+          },
+          {
+            "id": "icon_ch1_eps",
+            "kind": "changed",
+            "prevHash": "60cc6c11f32e35b0",
+            "hash": "e4bf3d0f1d10e59b"
+          },
+          {
+            "id": "icon_eu",
+            "kind": "changed",
+            "prevHash": "3e2f11c743ef5b77",
+            "hash": "b924c03773e092b2"
+          }
+        ]
+      }
+    },
+    "t2": {
+      "planes": [
+        {
+          "id": "icon_eu",
+          "provenance": "native",
+          "note": "Schritt 000 des Laufs 2026120500",
+          "unit": "ln(m)",
+          "scale": 0.001,
+          "offset": 0,
+          "hash": "39e0f8fe57360486",
+          "covered": 12221,
+          "minM": 0.0000641,
+          "maxM": 1.42,
+          "run": "2026120500"
+        },
+        {
+          "id": "icon_ch2_eps",
+          "provenance": "native",
+          "note": "Schritt 000 des Laufs 2026120500",
+          "unit": "ln(m)",
+          "scale": 0.001,
+          "offset": 0,
+          "hash": "0919d9ef85f3fd02",
+          "covered": 5755,
+          "minM": 0.00009894,
+          "maxM": 0.9881,
+          "run": "2026120500"
+        },
+        {
+          "id": "icon_global",
+          "provenance": "native",
+          "note": "Schritt 000 des Laufs 2026120500",
+          "unit": "ln(m)",
+          "scale": 0.001,
+          "offset": 0,
+          "hash": "6586b6a0bfda7d61",
+          "covered": 12221,
+          "minM": 0.00006732,
+          "maxM": 1.489,
+          "run": "2026120500"
+        }
+      ],
+      "chunks": 56,
+      "bytes": 54813,
+      "cy": 7,
+      "cx": 8,
+      "ny": 101,
+      "nx": 121,
+      "deg": 0.1,
+      "builtAt": "2026-12-05T04:36:38.807Z",
+      "reason": "Spalte icon_ch2_eps: 1,1 % der Landzellen um mehr als Faktor 1,65 geändert — Modell-Upgrade, externe Parameter oder Schnee",
+      "absent": {
+        "aicon": "AICON (KI-Emulator) veröffentlicht kein z0; ICON globals z0 zu unterstellen wäre eine Annahme (wie bei HSURF) — der Client nimmt die WorldCover-Näherung",
+        "ifs_hres": "ECMWF Open Data führt kein Rauhigkeitsfeld (Parameterliste 0/24/144 h, bei 0 h nur lsm/sdor/slor; V-FI-72) — der Client nimmt die WorldCover-Näherung",
+        "aifs_single": "ECMWF Open Data führt kein Rauhigkeitsfeld (V-FI-72) — der Client nimmt die WorldCover-Näherung"
+      },
+      "diffFromPrev": {
+        "builtAtPrev": "2026-12-03T22:40:13.664Z",
+        "columns": [
+          {
+            "id": "icon_eu",
+            "kind": "changed",
+            "prevHash": "240f731e74773b9a",
+            "hash": "39e0f8fe57360486"
+          },
+          {
+            "id": "icon_ch2_eps",
+            "kind": "changed",
+            "prevHash": "caed4e6c7920141a",
+            "hash": "0919d9ef85f3fd02"
+          },
+          {
+            "id": "icon_global",
+            "kind": "changed",
+            "prevHash": "94d9b5830b067500",
+            "hash": "6586b6a0bfda7d61"
+          }
+        ]
+      }
+    },
+    "t3": {
+      "planes": [
+        {
+          "id": "icon_global",
+          "provenance": "native",
+          "note": "Schritt 000 des Laufs 2026120100",
+          "unit": "ln(m)",
+          "scale": 0.001,
+          "offset": 0,
+          "hash": "e7a07cb11deb7c08",
+          "covered": 2009,
+          "minM": 0.000112,
+          "maxM": 1.499,
+          "run": "2026120100"
+        }
+      ],
+      "chunks": 12,
+      "bytes": 4450,
+      "cy": 3,
+      "cx": 4,
+      "ny": 41,
+      "nx": 49,
+      "deg": 0.25,
+      "builtAt": "2026-12-01T10:01:38.913Z",
+      "reason": "Monatsauffrischung (letzter Bau 2026-11-28T21:59:39.253Z) — Schnee und Blattfläche ändern z0 über Land (V-FI-73, RV9)",
+      "absent": {
+        "aicon": "AICON (KI-Emulator) veröffentlicht kein z0; ICON globals z0 zu unterstellen wäre eine Annahme (wie bei HSURF) — der Client nimmt die WorldCover-Näherung",
+        "ifs_hres": "ECMWF Open Data führt kein Rauhigkeitsfeld (Parameterliste 0/24/144 h, bei 0 h nur lsm/sdor/slor; V-FI-72) — der Client nimmt die WorldCover-Näherung",
+        "aifs_single": "ECMWF Open Data führt kein Rauhigkeitsfeld (V-FI-72) — der Client nimmt die WorldCover-Näherung"
+      },
+      "diffFromPrev": {
+        "builtAtPrev": "2026-11-28T21:59:39.253Z",
+        "columns": [
+          {
+            "id": "icon_global",
+            "kind": "changed",
+            "prevHash": "cd03eb482f48e630",
+            "hash": "e7a07cb11deb7c08"
+          }
+        ]
+      }
+    }
+  },
+  "updatedAt": "2026-12-05T16:49:55.435Z"
+}
