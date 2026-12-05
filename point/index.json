@@ -1,8 +1,8 @@
 {
   "schema": 6,
-  "commit": "08739afd3ff29cd632764d9602d4028899a26283",
+  "commit": null,
   "base": "https://cdn.jsdelivr.net/gh/jppetry/buscosun-data",
-  "publishedAt": "2026-12-05T18:55:42.145Z",
+  "publishedAt": "2026-12-05T19:55:12.245Z",
   "retentionHours": 24,
   "minRuns": 2,
   "retentionByTier": {
@@ -12,15 +12,15 @@
   },
   "latestByTier": {
     "t1": {
-      "run": "2026120515",
-      "runAt": "2026-12-05T15:00:00Z",
-      "path": "point/2026120515",
-      "manifest": "point/2026120515/run.json",
-      "sourceRun": "2026120515",
-      "sourceRunAt": "2026-12-05T15:00:00Z",
+      "run": "2026120518",
+      "runAt": "2026-12-05T18:00:00Z",
+      "path": "point/2026120518",
+      "manifest": "point/2026120518/run.json",
+      "sourceRun": "2026120518",
+      "sourceRunAt": "2026-12-05T18:00:00Z",
       "ageH": 0,
       "files": 208,
-      "bytes": 86319245
+      "bytes": 86417474
     },
     "t2": {
       "run": "2026120512",
@@ -64,9 +64,9 @@
         ]
       }
     ],
-    "usableToH": 321,
+    "usableToH": 318,
     "usableToMs": 1797638400000,
-    "usableToNote": "Stunden ab dem t1-Lauf (2026-12-05T15:00:00Z), an denen die letzte Stufe (t3, Lauf 2026-12-05T00:00:00Z) noch traegt: 336 h ab ihrem Lauf. Die Naht ist beweglich (V-PD-55).",
+    "usableToNote": "Stunden ab dem t1-Lauf (2026-12-05T18:00:00Z), an denen die letzte Stufe (t3, Lauf 2026-12-05T00:00:00Z) noch traegt: 336 h ab ihrem Lauf. Die Naht ist beweglich (V-PD-55).",
     "note": "Luecken sind Vorhersagestunden, die KEINE Stufe traegt; ein Leser nennt sie, statt zu interpolieren (E-D-3)."
   },
   "timeless": [
@@ -173,16 +173,6 @@
         "stationCount": 3071,
         "leadHours": 240,
         "bytes": 8383793
-      },
-      {
-        "run": "2026120513",
-        "runAt": "2026-12-05T13:00:00.000Z",
-        "ageH": 0.98,
-        "path": "point/stations-s/2026120513",
-        "manifest": "point/stations-s/2026120513/stations.json",
-        "stationCount": 3071,
-        "leadHours": 240,
-        "bytes": 8386053
       }
     ],
     "source": "mosmix_s",
@@ -283,8 +273,8 @@
         "path": "point/static/hmodel/v1",
         "manifest": "point/static/hmodel/v1/static.json",
         "kind": "static",
-        "updatedAt": "2026-12-05T16:49:51.962Z",
-        "bytes": 274892,
+        "updatedAt": "2026-12-05T19:46:25.747Z",
+        "bytes": 274898,
         "tiers": [
           {
             "id": "t1",
@@ -296,7 +286,7 @@
               "aifs_single"
             ],
             "chunks": 208,
-            "bytes": 195776
+            "bytes": 195784
           },
           {
             "id": "t2",
@@ -349,8 +339,8 @@
         "path": "point/static/z0mod/v1",
         "manifest": "point/static/z0mod/v1/static.json",
         "kind": "static",
-        "updatedAt": "2026-12-05T16:49:55.435Z",
-        "bytes": 280540,
+        "updatedAt": "2026-12-05T19:46:16.221Z",
+        "bytes": 281296,
         "tiers": [
           {
             "id": "t1",
@@ -360,7 +350,7 @@
               "icon_eu"
             ],
             "chunks": 208,
-            "bytes": 212766
+            "bytes": 213522
           },
           {
             "id": "t2",
@@ -1154,6 +1144,35 @@
   ],
   "runs": [
     {
+      "run": "2026120518",
+      "runAt": "2026-12-05T18:00:00Z",
+      "path": "point/2026120518",
+      "tiers": [
+        "t1"
+      ],
+      "sources": [
+        "icon_d2",
+        "icon_d2_eps",
+        "icon_ch1_eps",
+        "claef",
+        "claef_eps",
+        "icon_eu",
+        "ifs_hres",
+        "aifs_single"
+      ],
+      "bytes": 86480735,
+      "tierRuns": [
+        {
+          "id": "t1",
+          "run": "2026120518",
+          "runAt": "2026-12-05T18:00:00Z",
+          "ageH": 0,
+          "files": 208,
+          "bytes": 86417474
+        }
+      ]
+    },
+    {
       "run": "2026120515",
       "runAt": "2026-12-05T15:00:00Z",
       "path": "point/2026120515",
@@ -1207,35 +1226,6 @@
           "ageH": 0,
           "files": 56,
           "bytes": 9294524
-        }
-      ]
-    },
-    {
-      "run": "2026120509",
-      "runAt": "2026-12-05T09:00:00Z",
-      "path": "point/2026120509",
-      "tiers": [
-        "t1"
-      ],
-      "sources": [
-        "icon_d2",
-        "icon_d2_eps",
-        "icon_ch1_eps",
-        "claef",
-        "claef_eps",
-        "icon_eu",
-        "ifs_hres",
-        "aifs_single"
-      ],
-      "bytes": 84519318,
-      "tierRuns": [
-        {
-          "id": "t1",
-          "run": "2026120509",
-          "runAt": "2026-12-05T09:00:00Z",
-          "ageH": 0,
-          "files": 208,
-          "bytes": 84455343
         }
       ]
     },

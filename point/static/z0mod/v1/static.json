@@ -27,77 +27,77 @@
         {
           "id": "icon_d2",
           "provenance": "native",
-          "note": "Schritt 000 des Laufs 2026120515",
+          "note": "Schritt 000 des Laufs 2026120518",
           "unit": "ln(m)",
           "scale": 0.001,
           "offset": 0,
-          "hash": "0bc127371243b08d",
+          "hash": "d512d5c711143356",
           "covered": 48441,
           "minM": 0.00006732,
           "maxM": 1.499,
-          "run": "2026120515"
+          "run": "2026120518"
         },
         {
           "id": "icon_ch1_eps",
           "provenance": "native",
-          "note": "Schritt 000 des Laufs 2026120512",
+          "note": "Schritt 000 des Laufs 2026120515",
           "unit": "ln(m)",
           "scale": 0.001,
           "offset": 0,
-          "hash": "e4bf3d0f1d10e59b",
+          "hash": "c542bce8af42038a",
           "covered": 23133,
-          "minM": 0.00004007,
+          "minM": 0.00004362,
           "maxM": 0.994,
-          "run": "2026120512"
+          "run": "2026120515"
         },
         {
           "id": "icon_eu",
           "provenance": "native",
-          "note": "Schritt 000 des Laufs 2026120512",
+          "note": "Schritt 000 des Laufs 2026120515",
           "unit": "ln(m)",
           "scale": 0.001,
           "offset": 0,
-          "hash": "b924c03773e092b2",
+          "hash": "0e9c8bc5d5130db6",
           "covered": 48441,
           "minM": 0.0000641,
-          "maxM": 1.428,
-          "run": "2026120512"
+          "maxM": 1.442,
+          "run": "2026120515"
         }
       ],
       "chunks": 208,
-      "bytes": 212766,
+      "bytes": 213522,
       "cy": 13,
       "cx": 16,
       "ny": 201,
       "nx": 241,
       "deg": 0.05,
-      "builtAt": "2026-12-05T16:49:55.435Z",
-      "reason": "Spalte icon_ch1_eps: 4,3 % der Landzellen um mehr als Faktor 1,65 geändert — Modell-Upgrade, externe Parameter oder Schnee",
+      "builtAt": "2026-12-05T19:46:16.221Z",
+      "reason": "Spalte icon_ch1_eps: 1,2 % der Landzellen um mehr als Faktor 1,65 geändert — Modell-Upgrade, externe Parameter oder Schnee",
       "absent": {
         "claef": "GeoSphere nwp-v2-1h-1km führt kein z0 (16 Parameter, /metadata am 2026-09-18 gelesen) — der Client nimmt die WorldCover-Näherung",
         "ifs_hres": "ECMWF Open Data führt kein Rauhigkeitsfeld (Parameterliste 0/24/144 h, bei 0 h nur lsm/sdor/slor; V-FI-72) — der Client nimmt die WorldCover-Näherung",
         "aifs_single": "ECMWF Open Data führt kein Rauhigkeitsfeld (V-FI-72) — der Client nimmt die WorldCover-Näherung"
       },
       "diffFromPrev": {
-        "builtAtPrev": "2026-12-05T01:45:53.333Z",
+        "builtAtPrev": "2026-12-05T16:49:55.435Z",
         "columns": [
           {
             "id": "icon_d2",
             "kind": "changed",
-            "prevHash": "b2f5a31924bf851d",
-            "hash": "0bc127371243b08d"
+            "prevHash": "0bc127371243b08d",
+            "hash": "d512d5c711143356"
           },
           {
             "id": "icon_ch1_eps",
             "kind": "changed",
-            "prevHash": "60cc6c11f32e35b0",
-            "hash": "e4bf3d0f1d10e59b"
+            "prevHash": "e4bf3d0f1d10e59b",
+            "hash": "c542bce8af42038a"
           },
           {
             "id": "icon_eu",
             "kind": "changed",
-            "prevHash": "3e2f11c743ef5b77",
-            "hash": "b924c03773e092b2"
+            "prevHash": "b924c03773e092b2",
+            "hash": "0e9c8bc5d5130db6"
           }
         ]
       }
@@ -225,5 +225,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-05T16:49:55.435Z"
+  "updatedAt": "2026-12-05T19:46:16.221Z"
 }
