@@ -1,8 +1,8 @@
 {
   "schema": 6,
-  "commit": "11266bdaad8e34279470a6e7d549502c18a0a4dc",
+  "commit": null,
   "base": "https://cdn.jsdelivr.net/gh/jppetry/buscosun-data",
-  "publishedAt": "2026-12-05T19:55:12.245Z",
+  "publishedAt": "2026-12-05T19:58:27.275Z",
   "retentionHours": 24,
   "minRuns": 2,
   "retentionByTier": {
@@ -134,6 +134,16 @@
     "dir": "point/stations-s",
     "catalog": "point/stations/catalog.json",
     "runs": [
+      {
+        "run": "2026120519",
+        "runAt": "2026-12-05T19:00:00.000Z",
+        "ageH": 0.97,
+        "path": "point/stations-s/2026120519",
+        "manifest": "point/stations-s/2026120519/stations.json",
+        "stationCount": 3071,
+        "leadHours": 240,
+        "bytes": 8369873
+      },
       {
         "run": "2026120518",
         "runAt": "2026-12-05T18:00:00.000Z",
