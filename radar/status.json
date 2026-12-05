@@ -29,6 +29,21 @@
   "startedAt": "2026-12-05T15:41:36.315Z",
   "recent": [
     {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261205T201000.xml",
+      "slot": "2026-12-05T20:10:00.000Z",
+      "dwdAt": "2026-12-05T20:14:53.000Z",
+      "seenAt": "2026-12-05T20:15:04.505Z",
+      "bytes": 3891,
+      "downloadMs": 725,
+      "deriveMs": 185,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-05T20:15:08.094Z",
+      "pushMs": 1640,
+      "attempt": 1
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261205_2010.tar",
       "slot": "2026-12-05T20:10:00.000Z",
@@ -430,43 +445,21 @@
       "pushedAt": "2026-12-05T19:40:47.252Z",
       "pushMs": 1485,
       "attempt": 1
-    },
-    {
-      "product": "rv",
-      "file": "composite_rv_20261205_1935.tar",
-      "slot": "2026-12-05T19:35:00.000Z",
-      "dwdAt": "2026-12-05T19:38:53.000Z",
-      "seenAt": "2026-12-05T19:39:05.002Z",
-      "bytes": 706560,
-      "downloadMs": 1850,
-      "deriveMs": 4840,
-      "imgBytes": 128183,
-      "hd250": {
-        "ms": 1939,
-        "bytes": 9936,
-        "tiles": 7,
-        "src": "hx",
-        "sites": 17,
-        "missing": []
-      },
-      "pushedAt": "2026-12-05T19:39:17.164Z",
-      "pushMs": 2331,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 264,
-    "written": 55,
+    "runs": 265,
+    "written": 56,
     "rejected": 0,
-    "failed": 849,
-    "lastRunAt": "2026-12-05T20:14:28.222Z",
-    "lastRunMs": 2691,
+    "failed": 852,
+    "lastRunAt": "2026-12-05T20:15:23.783Z",
+    "lastRunMs": 15613,
     "caps": {
       "de": {
-        "timeEnd": "2026-12-05T20:05:00.000Z",
-        "validAtMs": 1796501100000
+        "timeEnd": "2026-12-05T20:10:00.000Z",
+        "validAtMs": 1796501400000
       },
       "mtg": {
         "timeEnd": "2026-12-05T20:00:00.000Z",
@@ -474,6 +467,16 @@
       }
     },
     "last": [
+      {
+        "id": "de",
+        "stamp": "20261205T2010",
+        "bytes": 3864,
+        "ms": 7308,
+        "active": 0,
+        "max": 0,
+        "fractionalPx": 0,
+        "ok": true
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-05T20:00:00.000Z",
@@ -492,5 +495,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-05T20:15:06.096Z"
+  "updatedAt": "2026-12-05T20:16:07.097Z"
 }
