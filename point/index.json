@@ -1,8 +1,8 @@
 {
   "schema": 6,
-  "commit": "aa3fc4d0b08575fc23c2f3371feeb6e6247f083a",
+  "commit": null,
   "base": "https://cdn.jsdelivr.net/gh/jppetry/buscosun-data",
-  "publishedAt": "2026-12-06T15:55:56.792Z",
+  "publishedAt": "2026-12-06T16:40:56.500Z",
   "retentionHours": 24,
   "minRuns": 2,
   "retentionByTier": {
@@ -23,15 +23,15 @@
       "bytes": 88229709
     },
     "t2": {
-      "run": "2026120606",
-      "runAt": "2026-12-06T06:00:00Z",
-      "path": "point/2026120606",
-      "manifest": "point/2026120606/run.json",
-      "sourceRun": "2026120606",
-      "sourceRunAt": "2026-12-06T06:00:00Z",
+      "run": "2026120612",
+      "runAt": "2026-12-06T12:00:00Z",
+      "path": "point/2026120612",
+      "manifest": "point/2026120612/run.json",
+      "sourceRun": "2026120612",
+      "sourceRunAt": "2026-12-06T12:00:00Z",
       "ageH": 0,
       "files": 56,
-      "bytes": 9432613
+      "bytes": 9454722
     },
     "t3": {
       "run": "2026120600",
@@ -86,6 +86,16 @@
     "catalog": "point/stations/catalog.json",
     "runs": [
       {
+        "run": "2026120615",
+        "runAt": "2026-12-06T15:00:00.000Z",
+        "ageH": 1.67,
+        "path": "point/stations/2026120615",
+        "manifest": "point/stations/2026120615/stations.json",
+        "stationCount": 3071,
+        "leadHours": 247,
+        "bytes": 8545483
+      },
+      {
         "run": "2026120609",
         "runAt": "2026-12-06T09:00:00.000Z",
         "ageH": 1.67,
@@ -127,7 +137,7 @@
       {
         "run": "2026120615",
         "runAt": "2026-12-06T15:00:00.000Z",
-        "ageH": 0.93,
+        "ageH": 1.68,
         "path": "point/stations-s/2026120615",
         "manifest": "point/stations-s/2026120615/stations.json",
         "stationCount": 3071,
@@ -273,8 +283,8 @@
         "path": "point/static/hmodel/v1",
         "manifest": "point/static/hmodel/v1/static.json",
         "kind": "static",
-        "updatedAt": "2026-12-06T13:45:21.058Z",
-        "bytes": 274981,
+        "updatedAt": "2026-12-06T16:36:44.494Z",
+        "bytes": 274982,
         "tiers": [
           {
             "id": "t1",
@@ -298,7 +308,7 @@
               "aifs_single"
             ],
             "chunks": 56,
-            "bytes": 59668
+            "bytes": 59669
           },
           {
             "id": "t3",
@@ -1148,9 +1158,17 @@
       "runAt": "2026-12-06T12:00:00Z",
       "path": "point/2026120612",
       "tiers": [
-        "t1"
+        "t1",
+        "t2"
       ],
       "sources": [
+        "icon_eu",
+        "icon_eu_eps",
+        "icon_ch2_eps",
+        "icon_global",
+        "aicon",
+        "ifs_hres",
+        "aifs_single",
         "icon_d2",
         "icon_d2_eps",
         "icon_ch1_eps",
@@ -1160,7 +1178,7 @@
         "ifs_hres",
         "aifs_single"
       ],
-      "bytes": 88292949,
+      "bytes": 97772465,
       "tierRuns": [
         {
           "id": "t1",
@@ -1169,6 +1187,14 @@
           "ageH": 0,
           "files": 208,
           "bytes": 88229709
+        },
+        {
+          "id": "t2",
+          "run": "2026120612",
+          "runAt": "2026-12-06T12:00:00Z",
+          "ageH": 0,
+          "files": 56,
+          "bytes": 9454722
         }
       ]
     },
