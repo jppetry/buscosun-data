@@ -29,6 +29,21 @@
   "startedAt": "2026-12-06T14:48:36.619Z",
   "recent": [
     {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261206T165000.xml",
+      "slot": "2026-12-06T16:50:00.000Z",
+      "dwdAt": "2026-12-06T16:55:00.000Z",
+      "seenAt": "2026-12-06T16:55:04.522Z",
+      "bytes": 3891,
+      "downloadMs": 402,
+      "deriveMs": 191,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-06T16:55:07.774Z",
+      "pushMs": 1779,
+      "attempt": 1
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261206_1650.tar",
       "slot": "2026-12-06T16:50:00.000Z",
@@ -430,50 +445,33 @@
       "pushedAt": "2026-12-06T16:20:01.135Z",
       "pushMs": 1598,
       "attempt": 1
-    },
-    {
-      "product": "rv",
-      "file": "composite_rv_20261206_1615.tar",
-      "slot": "2026-12-06T16:15:00.000Z",
-      "dwdAt": "2026-12-06T16:18:18.000Z",
-      "seenAt": "2026-12-06T16:18:26.130Z",
-      "bytes": 808960,
-      "downloadMs": 2260,
-      "deriveMs": 6372,
-      "imgBytes": 248948,
-      "hd250": {
-        "ms": 1911,
-        "bytes": 13151,
-        "tiles": 7,
-        "src": "hx",
-        "sites": 17,
-        "missing": []
-      },
-      "pushedAt": "2026-12-06T16:18:39.797Z",
-      "pushMs": 1699,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 127,
+    "runs": 128,
     "written": 26,
     "rejected": 0,
-    "failed": 407,
-    "lastRunAt": "2026-12-06T16:54:31.254Z",
-    "lastRunMs": 1831,
+    "failed": 410,
+    "lastRunAt": "2026-12-06T16:55:19.339Z",
+    "lastRunMs": 5504,
     "caps": {
       "de": {
         "timeEnd": "2026-12-06T16:45:00.000Z",
         "validAtMs": 1796575500000
       },
       "mtg": {
-        "timeEnd": "2026-12-06T16:40:00.000Z",
-        "validAtMs": 1796575500000
+        "timeEnd": "2026-12-06T16:45:00.000Z",
+        "validAtMs": 1796575800000
       }
     },
     "last": [
+      {
+        "id": "mtg",
+        "timeIso": "2026-12-06T16:45:00.000Z",
+        "error": "HTTP 404"
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-06T16:40:00.000Z",
@@ -483,14 +481,9 @@
         "id": "mtg",
         "timeIso": "2026-12-06T16:35:00.000Z",
         "error": "HTTP 404"
-      },
-      {
-        "id": "mtg",
-        "timeIso": "2026-12-06T16:30:00.000Z",
-        "error": "HTTP 404"
       }
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-06T16:55:05.585Z"
+  "updatedAt": "2026-12-06T16:55:45.687Z"
 }
