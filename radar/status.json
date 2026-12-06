@@ -451,13 +451,17 @@
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 129,
-    "written": 26,
+    "runs": 130,
+    "written": 27,
     "rejected": 0,
-    "failed": 414,
-    "lastRunAt": "2026-12-06T16:56:09.983Z",
-    "lastRunMs": 11150,
+    "failed": 417,
+    "lastRunAt": "2026-12-06T16:57:14.706Z",
+    "lastRunMs": 15307,
     "caps": {
+      "de": {
+        "timeEnd": "2026-12-06T16:50:00.000Z",
+        "validAtMs": 1796575800000
+      },
       "mtg": {
         "timeEnd": "2026-12-06T16:45:00.000Z",
         "validAtMs": 1796575800000
@@ -466,8 +470,13 @@
     "last": [
       {
         "id": "de",
-        "timeIso": null,
-        "error": "Capabilities: This operation was aborted"
+        "stamp": "20261206T1650",
+        "bytes": 3864,
+        "ms": 7245,
+        "active": 0,
+        "max": 0,
+        "fractionalPx": 0,
+        "ok": true
       },
       {
         "id": "mtg",
@@ -487,5 +496,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-06T16:57:12.101Z"
+  "updatedAt": "2026-12-06T16:58:30.357Z"
 }
