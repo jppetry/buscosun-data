@@ -29,6 +29,22 @@
   "startedAt": "2026-12-06T14:48:36.619Z",
   "recent": [
     {
+      "product": "inca",
+      "stamp": "20261206T1545",
+      "reftime": "2026-12-06T15:45+00:00",
+      "bytes": 735168,
+      "downloadMs": 2638,
+      "deriveMs": 744,
+      "imgBytes": 17563,
+      "nc": {
+        "ms": 2167,
+        "files": 69,
+        "bytes": 50791
+      },
+      "pushedAt": "2026-12-06T16:07:14.627Z",
+      "pushMs": 1559
+    },
+    {
       "product": "rzc",
       "stamp": "20261206T1605",
       "asset": "rzc263401605vl.001.h5",
@@ -430,34 +446,22 @@
       "pushedAt": "2026-12-06T15:33:41.428Z",
       "pushMs": 1741,
       "attempt": 1
-    },
-    {
-      "product": "rzc",
-      "stamp": "20261206T1530",
-      "asset": "rzc263401530vl.001.h5",
-      "bytes": 28423,
-      "downloadMs": 381,
-      "deriveMs": 296,
-      "imgBytes": 3521,
-      "nc": {
-        "ms": 1765,
-        "files": 73,
-        "bytes": 150240
-      },
-      "pushedAt": "2026-12-06T15:31:08.342Z",
-      "pushMs": 1698
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 78,
-    "written": 16,
+    "runs": 79,
+    "written": 17,
     "rejected": 0,
-    "failed": 247,
-    "lastRunAt": "2026-12-06T16:06:10.441Z",
-    "lastRunMs": 16617,
+    "failed": 250,
+    "lastRunAt": "2026-12-06T16:07:15.459Z",
+    "lastRunMs": 10588,
     "caps": {
+      "de": {
+        "timeEnd": "2026-12-06T16:00:00.000Z",
+        "validAtMs": 1796572800000
+      },
       "mtg": {
         "timeEnd": "2026-12-06T15:55:00.000Z",
         "validAtMs": 1796572800000
@@ -466,8 +470,13 @@
     "last": [
       {
         "id": "de",
-        "timeIso": null,
-        "error": "Capabilities: This operation was aborted"
+        "stamp": "20261206T1600",
+        "bytes": 3864,
+        "ms": 3762,
+        "active": 0,
+        "max": 0,
+        "fractionalPx": 0,
+        "ok": true
       },
       {
         "id": "mtg",
@@ -487,5 +496,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-06T16:07:12.686Z"
+  "updatedAt": "2026-12-06T16:08:42.439Z"
 }
