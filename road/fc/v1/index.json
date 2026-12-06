@@ -1,0 +1,395 @@
+{
+ "schema": 1,
+ "product": "road-fc-index",
+ "updatedAt": "2026-12-06T15:18:06.499Z",
+ "killed": false,
+ "runs": [
+  {
+   "run": "2612061517",
+   "issuedAt": "2026-12-06T15:17:14.836Z",
+   "t0Ms": 1796569200000,
+   "publishedAt": "2026-12-06T15:18:06.499Z",
+   "points": 4772,
+   "failed": 0,
+   "corridors": 212,
+   "states": 16,
+   "engine": {
+    "name": "buscosun Fusion 15",
+    "version": 15,
+    "stage": "fs",
+    "anchor": "swis",
+    "anchorMode": "stations",
+    "anchorSlot": "2612061500",
+    "anchored": 1120,
+    "hourMean": true,
+    "runs": {
+     "t1": "2026120612",
+     "t2": "2026120606",
+     "t3": null,
+     "stations": "2026120609",
+     "nowcast": "radvor_rv:2612061510"
+    },
+    "tables": {
+     "learned": "0714300fe2a5",
+     "stack": "9d22ff35986f",
+     "clima": "85d73cead2cb"
+    },
+    "points": "62b24997ebd9",
+    "surface": {
+     "mode": "fb1",
+     "table": "6f3d60f4e1e2",
+     "fitted": {
+      "from": "2026-10-04",
+      "to": "2026-10-25",
+      "runs": 151,
+      "pairs": 1110432,
+      "stations": 1226
+     },
+     "decay": [
+      1,
+      0.804,
+      0.666,
+      0.512,
+      0.384,
+      0.287,
+      0.206
+     ],
+     "sigma": [
+      0,
+      1.1,
+      1.36,
+      1.54,
+      1.66,
+      1.72,
+      1.73
+     ],
+     "own": 1166,
+     "clim": 3606
+    }
+   },
+   "ms": 50514
+  },
+  {
+   "run": "2612061416",
+   "issuedAt": "2026-12-06T14:16:48.369Z",
+   "t0Ms": 1796565600000,
+   "publishedAt": "2026-12-06T14:17:46.292Z",
+   "points": 4772,
+   "failed": 0,
+   "corridors": 212,
+   "states": 16,
+   "engine": {
+    "name": "buscosun Fusion 15",
+    "version": 15,
+    "stage": "fs",
+    "anchor": "swis",
+    "anchorMode": "stations",
+    "anchorSlot": "2612061400",
+    "anchored": 1121,
+    "hourMean": true,
+    "runs": {
+     "t1": "2026120612",
+     "t2": "2026120606",
+     "t3": null,
+     "stations": "2026120609",
+     "nowcast": "radvor_rv:2612061410"
+    },
+    "tables": {
+     "learned": "0714300fe2a5",
+     "stack": "9d22ff35986f",
+     "clima": "85d73cead2cb"
+    },
+    "points": "62b24997ebd9",
+    "surface": {
+     "mode": "fb1",
+     "table": "6f3d60f4e1e2",
+     "fitted": {
+      "from": "2026-10-04",
+      "to": "2026-10-25",
+      "runs": 151,
+      "pairs": 1110432,
+      "stations": 1226
+     },
+     "decay": [
+      1,
+      0.804,
+      0.666,
+      0.512,
+      0.384,
+      0.287,
+      0.206
+     ],
+     "sigma": [
+      0,
+      1.1,
+      1.36,
+      1.54,
+      1.66,
+      1.72,
+      1.73
+     ],
+     "own": 1167,
+     "clim": 3605
+    }
+   },
+   "ms": 56957
+  },
+  {
+   "run": "2612061401",
+   "issuedAt": "2026-12-06T14:01:25.943Z",
+   "t0Ms": 1796565600000,
+   "publishedAt": "2026-12-06T14:02:15.813Z",
+   "points": 4772,
+   "failed": 0,
+   "corridors": 212,
+   "states": 16,
+   "engine": {
+    "name": "buscosun Fusion 15",
+    "version": 15,
+    "stage": "fs",
+    "anchor": "none",
+    "hourMean": true,
+    "runs": {
+     "t1": "2026120612",
+     "t2": "2026120606",
+     "t3": null,
+     "stations": "2026120609",
+     "nowcast": "radvor_rv:2612061355"
+    },
+    "tables": {
+     "learned": "0714300fe2a5",
+     "stack": "9d22ff35986f",
+     "clima": "85d73cead2cb"
+    },
+    "points": "62b24997ebd9",
+    "surface": {
+     "mode": "fb1",
+     "table": "6f3d60f4e1e2",
+     "fitted": {
+      "from": "2026-10-04",
+      "to": "2026-10-25",
+      "runs": 151,
+      "pairs": 1110432,
+      "stations": 1226
+     },
+     "decay": [
+      1,
+      0.804,
+      0.666,
+      0.512,
+      0.384,
+      0.287,
+      0.206
+     ],
+     "sigma": [
+      0,
+      1.1,
+      1.36,
+      1.54,
+      1.66,
+      1.72,
+      1.73
+     ],
+     "own": 0,
+     "clim": 4772
+    }
+   },
+   "ms": 49056
+  },
+  {
+   "run": "2612061358",
+   "issuedAt": "2026-12-06T13:58:44.767Z",
+   "t0Ms": 1796562000000,
+   "publishedAt": "2026-12-06T13:59:59.099Z",
+   "points": 4772,
+   "failed": 0,
+   "corridors": 212,
+   "states": 16,
+   "engine": {
+    "name": "buscosun Fusion 15",
+    "version": 15,
+    "stage": "fs",
+    "anchor": "swis",
+    "anchorMode": "stations",
+    "anchorSlot": "2612061300",
+    "anchored": 1122,
+    "hourMean": true,
+    "runs": {
+     "t1": "2026120612",
+     "t2": "2026120606",
+     "t3": null,
+     "stations": "2026120609",
+     "nowcast": "radvor_rv:2612061350"
+    },
+    "tables": {
+     "learned": "0714300fe2a5",
+     "stack": "9d22ff35986f",
+     "clima": "85d73cead2cb"
+    },
+    "points": "62b24997ebd9",
+    "surface": {
+     "mode": "fb1",
+     "table": "6f3d60f4e1e2",
+     "fitted": {
+      "from": "2026-10-04",
+      "to": "2026-10-25",
+      "runs": 151,
+      "pairs": 1110432,
+      "stations": 1226
+     },
+     "decay": [
+      1,
+      0.804,
+      0.666,
+      0.512,
+      0.384,
+      0.287,
+      0.206
+     ],
+     "sigma": [
+      0,
+      1.1,
+      1.36,
+      1.54,
+      1.66,
+      1.72,
+      1.73
+     ],
+     "own": 1170,
+     "clim": 3602
+    }
+   },
+   "ms": 72860
+  },
+  {
+   "run": "2612061316",
+   "issuedAt": "2026-12-06T13:16:58.257Z",
+   "t0Ms": 1796562000000,
+   "publishedAt": "2026-12-06T13:17:44.736Z",
+   "points": 4772,
+   "failed": 0,
+   "corridors": 212,
+   "states": 16,
+   "engine": {
+    "name": "buscosun Fusion 15",
+    "version": 15,
+    "stage": "fs",
+    "anchor": "swis",
+    "anchorMode": "stations",
+    "anchorSlot": "2612061300",
+    "anchored": 1122,
+    "hourMean": true,
+    "runs": {
+     "t1": "2026120609",
+     "t2": "2026120606",
+     "t3": null,
+     "stations": "2026120609",
+     "nowcast": "radvor_rv:2612061310"
+    },
+    "tables": {
+     "learned": "0714300fe2a5",
+     "stack": "9d22ff35986f",
+     "clima": "85d73cead2cb"
+    },
+    "points": "62b24997ebd9",
+    "surface": {
+     "mode": "fb1",
+     "table": "6f3d60f4e1e2",
+     "fitted": {
+      "from": "2026-10-04",
+      "to": "2026-10-25",
+      "runs": 151,
+      "pairs": 1110432,
+      "stations": 1226
+     },
+     "decay": [
+      1,
+      0.804,
+      0.666,
+      0.512,
+      0.384,
+      0.287,
+      0.206
+     ],
+     "sigma": [
+      0,
+      1.1,
+      1.36,
+      1.54,
+      1.66,
+      1.72,
+      1.73
+     ],
+     "own": 1170,
+     "clim": 3602
+    }
+   },
+   "ms": 45946
+  },
+  {
+   "run": "2612061221",
+   "issuedAt": "2026-12-06T12:21:42.797Z",
+   "t0Ms": 1796558400000,
+   "publishedAt": "2026-12-06T12:22:40.184Z",
+   "points": 4772,
+   "failed": 0,
+   "corridors": 212,
+   "states": 16,
+   "engine": {
+    "name": "buscosun Fusion 15",
+    "version": 15,
+    "stage": "fs",
+    "anchor": "swis",
+    "anchorMode": "stations",
+    "anchorSlot": "2612061200",
+    "anchored": 1120,
+    "hourMean": true,
+    "runs": {
+     "t1": "2026120609",
+     "t2": "2026120606",
+     "t3": null,
+     "stations": "2026120609",
+     "nowcast": "radvor_rv:2612061215"
+    },
+    "tables": {
+     "learned": "0714300fe2a5",
+     "stack": "9d22ff35986f",
+     "clima": "85d73cead2cb"
+    },
+    "points": "62b24997ebd9",
+    "surface": {
+     "mode": "fb1",
+     "table": "6f3d60f4e1e2",
+     "fitted": {
+      "from": "2026-10-04",
+      "to": "2026-10-25",
+      "runs": 151,
+      "pairs": 1110432,
+      "stations": 1226
+     },
+     "decay": [
+      1,
+      0.804,
+      0.666,
+      0.512,
+      0.384,
+      0.287,
+      0.206
+     ],
+     "sigma": [
+      0,
+      1.1,
+      1.36,
+      1.54,
+      1.66,
+      1.72,
+      1.73
+     ],
+     "own": 1166,
+     "clim": 3606
+    }
+   },
+   "ms": 56260
+  }
+ ]
+}
