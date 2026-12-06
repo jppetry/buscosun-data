@@ -1,14 +1,22 @@
 {
  "schema": 1,
  "product": "sea-status",
- "updatedAt": "2026-12-06T15:51:04.304Z",
+ "updatedAt": "2026-12-06T16:17:34.895Z",
  "killSwitch": false,
  "field": {
   "model": "cwam",
-  "lastRun": "2026120600",
-  "lastPublishedRun": "2026120600",
+  "lastRun": "2026120612",
+  "lastPublishedRun": "2026120612",
   "blocked": null,
   "recent": [
+   {
+    "run": "2026120612",
+    "at": "2026-12-06T16:13:21.778Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 246,
+    "mb": 12.34
+   },
    {
     "run": "2026120600",
     "at": "2026-12-06T04:24:19.567Z",
@@ -112,14 +120,6 @@
     "reasons": [],
     "buildS": 196,
     "mb": 13.06
-   },
-   {
-    "run": "2026112912",
-    "at": "2026-11-29T16:13:29.840Z",
-    "publish": true,
-    "reasons": [],
-    "buildS": 273,
-    "mb": 13.1
    }
   ],
   "rebuiltFor": "2026111900"
@@ -154,9 +154,9 @@
    "delayMin": 12
   }
  },
- "job": "47669340269",
+ "job": "47671586058",
  "textPass": {
-  "at": "2026-12-06T15:50:54.532Z",
+  "at": "2026-12-06T16:12:54.430Z",
   "listed": 52,
   "todo": 0,
   "added": 0,
@@ -177,7 +177,7 @@
   "bytes": 271736
  },
  "gauges": {
-  "at": "2026-12-06T15:51:00.750Z",
+  "at": "2026-12-06T16:17:34.895Z",
   "count": 136,
   "changed": false,
   "source": "https://gdi.bsh.de/ldproxy/rest/services/WaterLevelForecast"
@@ -226,18 +226,18 @@
   }
  },
  "lakes": {
-  "run": "2026120600",
+  "run": "2026120612",
   "t1": "2026120612",
-  "path": "lakes/2026120600-w2026120612.json",
-  "from": 14,
-  "builtAt": "2026-12-06T14:12:10.795Z",
+  "path": "lakes/2026120612-w2026120612.json",
+  "from": 4,
+  "builtAt": "2026-12-06T16:17:31.361Z",
   "engine": "buscosun Fusion 15",
   "version": 15,
   "spots": 70,
   "failed": 0,
   "rejected": 0,
   "buildS": 3,
-  "bytes": 267389
+  "bytes": 271770
  },
  "lakesWt": {
   "stamp": "202612061337",
