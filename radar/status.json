@@ -29,6 +29,22 @@
   "startedAt": "2026-12-06T14:48:36.619Z",
   "recent": [
     {
+      "product": "rzc",
+      "stamp": "20261206T1605",
+      "asset": "rzc263401605vl.001.h5",
+      "bytes": 28569,
+      "downloadMs": 13,
+      "deriveMs": 310,
+      "imgBytes": 3681,
+      "nc": {
+        "ms": 1790,
+        "files": 73,
+        "bytes": 155896
+      },
+      "pushedAt": "2026-12-06T16:06:27.056Z",
+      "pushMs": 1790
+    },
+    {
       "product": "konrad3d",
       "file": "KONRAD3D_20261206T160000.xml",
       "slot": "2026-12-06T16:00:00.000Z",
@@ -430,43 +446,29 @@
       },
       "pushedAt": "2026-12-06T15:31:08.342Z",
       "pushMs": 1698
-    },
-    {
-      "product": "konrad3d",
-      "file": "KONRAD3D_20261206T152500.xml",
-      "slot": "2026-12-06T15:25:00.000Z",
-      "dwdAt": "2026-12-06T15:29:45.000Z",
-      "seenAt": "2026-12-06T15:29:49.843Z",
-      "bytes": 3891,
-      "downloadMs": 476,
-      "deriveMs": 188,
-      "imgBytes": 92,
-      "hd250": null,
-      "pushedAt": "2026-12-06T15:29:52.800Z",
-      "pushMs": 1427,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 77,
+    "runs": 78,
     "written": 16,
     "rejected": 0,
-    "failed": 243,
-    "lastRunAt": "2026-12-06T16:05:21.956Z",
-    "lastRunMs": 5406,
+    "failed": 247,
+    "lastRunAt": "2026-12-06T16:06:10.441Z",
+    "lastRunMs": 16617,
     "caps": {
-      "de": {
-        "timeEnd": "2026-12-06T15:55:00.000Z",
-        "validAtMs": 1796572500000
-      },
       "mtg": {
         "timeEnd": "2026-12-06T15:55:00.000Z",
         "validAtMs": 1796572800000
       }
     },
     "last": [
+      {
+        "id": "de",
+        "timeIso": null,
+        "error": "Capabilities: This operation was aborted"
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-06T15:55:00.000Z",
@@ -485,5 +487,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-06T16:06:24.989Z"
+  "updatedAt": "2026-12-06T16:07:12.686Z"
 }
