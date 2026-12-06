@@ -1,9 +1,74 @@
 {
  "schema": 1,
  "product": "road-fc-index",
- "updatedAt": "2026-12-06T17:03:07.678Z",
+ "updatedAt": "2026-12-06T17:18:07.226Z",
  "killed": false,
  "runs": [
+  {
+   "run": "2612061717",
+   "issuedAt": "2026-12-06T17:17:12.499Z",
+   "t0Ms": 1796576400000,
+   "publishedAt": "2026-12-06T17:18:07.226Z",
+   "points": 4772,
+   "failed": 0,
+   "corridors": 212,
+   "states": 16,
+   "engine": {
+    "name": "buscosun Fusion 15",
+    "version": 15,
+    "stage": "fs",
+    "anchor": "swis",
+    "anchorMode": "stations",
+    "anchorSlot": "2612061700",
+    "anchored": 1118,
+    "hourMean": true,
+    "runs": {
+     "t1": "2026120615",
+     "t2": "2026120612",
+     "t3": null,
+     "stations": "2026120615",
+     "nowcast": "radvor_rv:2612061710"
+    },
+    "tables": {
+     "learned": "0714300fe2a5",
+     "stack": "9d22ff35986f",
+     "clima": "85d73cead2cb"
+    },
+    "points": "62b24997ebd9",
+    "surface": {
+     "mode": "fb1",
+     "table": "6f3d60f4e1e2",
+     "fitted": {
+      "from": "2026-10-04",
+      "to": "2026-10-25",
+      "runs": 151,
+      "pairs": 1110432,
+      "stations": 1226
+     },
+     "decay": [
+      1,
+      0.804,
+      0.666,
+      0.512,
+      0.384,
+      0.287,
+      0.206
+     ],
+     "sigma": [
+      0,
+      1.1,
+      1.36,
+      1.54,
+      1.66,
+      1.72,
+      1.73
+     ],
+     "own": 1166,
+     "clim": 3606
+    }
+   },
+   "ms": 53633
+  },
   {
    "run": "2612061702",
    "issuedAt": "2026-12-06T17:02:18.803Z",
@@ -260,71 +325,6 @@
     }
    },
    "ms": 50514
-  },
-  {
-   "run": "2612061416",
-   "issuedAt": "2026-12-06T14:16:48.369Z",
-   "t0Ms": 1796565600000,
-   "publishedAt": "2026-12-06T14:17:46.292Z",
-   "points": 4772,
-   "failed": 0,
-   "corridors": 212,
-   "states": 16,
-   "engine": {
-    "name": "buscosun Fusion 15",
-    "version": 15,
-    "stage": "fs",
-    "anchor": "swis",
-    "anchorMode": "stations",
-    "anchorSlot": "2612061400",
-    "anchored": 1121,
-    "hourMean": true,
-    "runs": {
-     "t1": "2026120612",
-     "t2": "2026120606",
-     "t3": null,
-     "stations": "2026120609",
-     "nowcast": "radvor_rv:2612061410"
-    },
-    "tables": {
-     "learned": "0714300fe2a5",
-     "stack": "9d22ff35986f",
-     "clima": "85d73cead2cb"
-    },
-    "points": "62b24997ebd9",
-    "surface": {
-     "mode": "fb1",
-     "table": "6f3d60f4e1e2",
-     "fitted": {
-      "from": "2026-10-04",
-      "to": "2026-10-25",
-      "runs": 151,
-      "pairs": 1110432,
-      "stations": 1226
-     },
-     "decay": [
-      1,
-      0.804,
-      0.666,
-      0.512,
-      0.384,
-      0.287,
-      0.206
-     ],
-     "sigma": [
-      0,
-      1.1,
-      1.36,
-      1.54,
-      1.66,
-      1.72,
-      1.73
-     ],
-     "own": 1167,
-     "clim": 3605
-    }
-   },
-   "ms": 56957
   }
  ]
 }
