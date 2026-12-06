@@ -29,6 +29,28 @@
   "startedAt": "2026-12-06T14:48:36.619Z",
   "recent": [
     {
+      "product": "rv",
+      "file": "composite_rv_20261206_1615.tar",
+      "slot": "2026-12-06T16:15:00.000Z",
+      "dwdAt": "2026-12-06T16:18:18.000Z",
+      "seenAt": "2026-12-06T16:18:26.130Z",
+      "bytes": 808960,
+      "downloadMs": 2260,
+      "deriveMs": 6372,
+      "imgBytes": 248948,
+      "hd250": {
+        "ms": 1911,
+        "bytes": 13151,
+        "tiles": 7,
+        "src": "hx",
+        "sites": 17,
+        "missing": []
+      },
+      "pushedAt": "2026-12-06T16:18:39.797Z",
+      "pushMs": 1699,
+      "attempt": 1
+    },
+    {
       "product": "rzc",
       "stamp": "20261206T1615",
       "asset": "rzc263401615vl.001.h5",
@@ -424,51 +446,28 @@
       "pushedAt": "2026-12-06T15:45:02.002Z",
       "pushMs": 1611,
       "attempt": 1
-    },
-    {
-      "product": "rv",
-      "file": "composite_rv_20261206_1540.tar",
-      "slot": "2026-12-06T15:40:00.000Z",
-      "dwdAt": "2026-12-06T15:43:13.000Z",
-      "seenAt": "2026-12-06T15:43:14.384Z",
-      "bytes": 757760,
-      "downloadMs": 2750,
-      "deriveMs": 8619,
-      "imgBytes": 198520,
-      "hd250": {
-        "ms": 3263,
-        "bytes": 7422,
-        "tiles": 5,
-        "src": "hx",
-        "sites": 17,
-        "missing": []
-      },
-      "pushedAt": "2026-12-06T15:43:31.597Z",
-      "pushMs": 1739,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 89,
-    "written": 18,
+    "runs": 91,
+    "written": 19,
     "rejected": 0,
-    "failed": 284,
-    "lastRunAt": "2026-12-06T16:17:01.299Z",
-    "lastRunMs": 11090,
+    "failed": 290,
+    "lastRunAt": "2026-12-06T16:19:32.424Z",
+    "lastRunMs": 8457,
     "caps": {
+      "de": {
+        "timeEnd": "2026-12-06T16:10:00.000Z",
+        "validAtMs": 1796573400000
+      },
       "mtg": {
         "timeEnd": "2026-12-06T16:05:00.000Z",
         "validAtMs": 1796573400000
       }
     },
     "last": [
-      {
-        "id": "de",
-        "timeIso": null,
-        "error": "Capabilities: This operation was aborted"
-      },
       {
         "id": "mtg",
         "timeIso": "2026-12-06T16:05:00.000Z",
@@ -487,5 +486,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-06T16:18:37.519Z"
+  "updatedAt": "2026-12-06T16:19:59.154Z"
 }
