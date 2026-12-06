@@ -29,6 +29,21 @@
   "startedAt": "2026-12-06T14:48:36.619Z",
   "recent": [
     {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261206T162000.xml",
+      "slot": "2026-12-06T16:20:00.000Z",
+      "dwdAt": "2026-12-06T16:24:44.000Z",
+      "seenAt": "2026-12-06T16:24:54.258Z",
+      "bytes": 3891,
+      "downloadMs": 460,
+      "deriveMs": 192,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-06T16:24:57.307Z",
+      "pushMs": 1573,
+      "attempt": 1
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261206_1620.tar",
       "slot": "2026-12-06T16:20:00.000Z",
@@ -430,39 +445,17 @@
       "pushedAt": "2026-12-06T15:50:13.673Z",
       "pushMs": 1572,
       "attempt": 1
-    },
-    {
-      "product": "rv",
-      "file": "composite_rv_20261206_1545.tar",
-      "slot": "2026-12-06T15:45:00.000Z",
-      "dwdAt": "2026-12-06T15:48:25.000Z",
-      "seenAt": "2026-12-06T15:48:35.896Z",
-      "bytes": 778240,
-      "downloadMs": 2953,
-      "deriveMs": 5660,
-      "imgBytes": 210254,
-      "hd250": {
-        "ms": 1815,
-        "bytes": 10443,
-        "tiles": 7,
-        "src": "hx",
-        "sites": 17,
-        "missing": []
-      },
-      "pushedAt": "2026-12-06T15:48:49.295Z",
-      "pushMs": 2223,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 96,
+    "runs": 97,
     "written": 20,
     "rejected": 0,
-    "failed": 307,
-    "lastRunAt": "2026-12-06T16:24:18.919Z",
-    "lastRunMs": 1435,
+    "failed": 310,
+    "lastRunAt": "2026-12-06T16:25:18.939Z",
+    "lastRunMs": 5888,
     "caps": {
       "de": {
         "timeEnd": "2026-12-06T16:15:00.000Z",
@@ -492,5 +485,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-06T16:24:55.350Z"
+  "updatedAt": "2026-12-06T16:26:10.994Z"
 }
