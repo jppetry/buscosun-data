@@ -1,9 +1,71 @@
 {
  "schema": 1,
  "product": "road-fc-index",
- "updatedAt": "2026-12-12T19:58:34.097Z",
+ "updatedAt": "2026-12-12T20:01:27.522Z",
  "killed": false,
  "runs": [
+  {
+   "run": "2612122000",
+   "issuedAt": "2026-12-12T20:00:13.046Z",
+   "t0Ms": 1797105600000,
+   "publishedAt": "2026-12-12T20:01:27.522Z",
+   "points": 4772,
+   "failed": 0,
+   "corridors": 212,
+   "states": 16,
+   "engine": {
+    "name": "buscosun Fusion 15",
+    "version": 15,
+    "stage": "fs",
+    "anchor": "none",
+    "hourMean": true,
+    "runs": {
+     "t1": "2026121218",
+     "t2": "2026121212",
+     "t3": null,
+     "stations": "2026121215",
+     "nowcast": "radvor_rv:2612121955"
+    },
+    "tables": {
+     "learned": "0714300fe2a5",
+     "stack": "9d22ff35986f",
+     "clima": "85d73cead2cb"
+    },
+    "points": "62b24997ebd9",
+    "surface": {
+     "mode": "fb1",
+     "table": "6f3d60f4e1e2",
+     "fitted": {
+      "from": "2026-10-04",
+      "to": "2026-10-25",
+      "runs": 151,
+      "pairs": 1110432,
+      "stations": 1226
+     },
+     "decay": [
+      1,
+      0.804,
+      0.666,
+      0.512,
+      0.384,
+      0.287,
+      0.206
+     ],
+     "sigma": [
+      0,
+      1.1,
+      1.36,
+      1.54,
+      1.66,
+      1.72,
+      1.73
+     ],
+     "own": 0,
+     "clim": 4772
+    }
+   },
+   "ms": 73170
+  },
   {
    "run": "2612121957",
    "issuedAt": "2026-12-12T19:57:43.498Z",
@@ -263,68 +325,6 @@
     }
    },
    "ms": 58796
-  },
-  {
-   "run": "2612121700",
-   "issuedAt": "2026-12-12T17:00:36.807Z",
-   "t0Ms": 1797094800000,
-   "publishedAt": "2026-12-12T17:01:50.053Z",
-   "points": 4772,
-   "failed": 0,
-   "corridors": 212,
-   "states": 16,
-   "engine": {
-    "name": "buscosun Fusion 15",
-    "version": 15,
-    "stage": "fs",
-    "anchor": "none",
-    "hourMean": true,
-    "runs": {
-     "t1": "2026121215",
-     "t2": "2026121212",
-     "t3": null,
-     "stations": "2026121215",
-     "nowcast": "radvor_rv:2612121655"
-    },
-    "tables": {
-     "learned": "0714300fe2a5",
-     "stack": "9d22ff35986f",
-     "clima": "85d73cead2cb"
-    },
-    "points": "62b24997ebd9",
-    "surface": {
-     "mode": "fb1",
-     "table": "6f3d60f4e1e2",
-     "fitted": {
-      "from": "2026-10-04",
-      "to": "2026-10-25",
-      "runs": 151,
-      "pairs": 1110432,
-      "stations": 1226
-     },
-     "decay": [
-      1,
-      0.804,
-      0.666,
-      0.512,
-      0.384,
-      0.287,
-      0.206
-     ],
-     "sigma": [
-      0,
-      1.1,
-      1.36,
-      1.54,
-      1.66,
-      1.72,
-      1.73
-     ],
-     "own": 0,
-     "clim": 4772
-    }
-   },
-   "ms": 71937
   }
  ]
 }
