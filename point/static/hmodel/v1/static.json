@@ -1,0 +1,313 @@
+{
+  "product": "hmodel",
+  "version": "v1",
+  "kind": "static",
+  "what": "Modellorographie (h_model) je Quelle und Stufe, auf dem Cube-Gitter abgetastet.",
+  "why": "PAP 4 korrigiert h_true − h_mod_eff. Der Cube trägt nur das MITTEL (hModEff); welche Quelle welche Höhe annimmt, war bis PD-E nicht lesbar.",
+  "container": "BSPC wie der Cube, eigene Ebenenliste (eine Ebene je Quelle), nt = 1, gleiches Chunk-Raster.",
+  "chunkCells": 16,
+  "provenanceKinds": {
+    "native": "Vom Modellbetreiber als HSURF veröffentlicht.",
+    "derived-gh-sp": "Abgeleitet: gh (geopotentielle Höhe der Druckflächen) interpoliert in ln p an der Stelle p = sp (Bodendruck). ECMWF veröffentlicht keine Orographie. Geht NICHT in hModEff ein (E-E-5) — sie steht hier, damit die Differenz sichtbar ist."
+  },
+  "timeless": "point/static/ ist von der Aufbewahrung ausgenommen (TIMELESS_PATHS).",
+  "tiers": {
+    "t2": {
+      "planes": [
+        {
+          "id": "icon_eu",
+          "provenance": "native",
+          "note": null,
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "934f31f3f631e94e",
+          "covered": 12221,
+          "minM": -3,
+          "maxM": 3009
+        },
+        {
+          "id": "icon_ch2_eps",
+          "provenance": "native",
+          "note": null,
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "3d0e64f17646a500",
+          "covered": 5755,
+          "minM": 0,
+          "maxM": 3713
+        },
+        {
+          "id": "icon_global",
+          "provenance": "native",
+          "note": null,
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "ddb976e32afc60c1",
+          "covered": 12221,
+          "minM": -3,
+          "maxM": 3020
+        },
+        {
+          "id": "ifs_hres",
+          "provenance": "derived-gh-sp",
+          "note": "aus gh + sp interpoliert; die Quelle veröffentlicht keine Orographie",
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "505fff2a9e421446",
+          "covered": 12221,
+          "minM": -27,
+          "maxM": 3006
+        },
+        {
+          "id": "aifs_single",
+          "provenance": "derived-gh-sp",
+          "note": "aus gh + sp interpoliert; die Quelle veröffentlicht keine Orographie",
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "50937f9151028354",
+          "covered": 12221,
+          "minM": -11,
+          "maxM": 2802
+        }
+      ],
+      "chunks": 56,
+      "bytes": 59600,
+      "cy": 7,
+      "cx": 8,
+      "ny": 101,
+      "nx": 121,
+      "deg": 0.1,
+      "builtFrom": "2026121212",
+      "builtAt": "2026-12-12T16:38:15.610Z",
+      "absent": {
+        "icon_eu_eps": "Reine sigma_ens-Quelle — sie traegt keine Mittelwerte, fuer die PAP 4 eine Hoehenkorrektur rechnen wuerde.",
+        "aicon": "Der DWD legt fuer AICON keine time-invariant-Datei ab. AICON rechnet auf dem ikosaedrischen Gitter von ICON global; dessen HSURF zu unterstellen waere eine Annahme."
+      },
+      "diffFromPrev": {
+        "builtAtPrev": "2026-12-12T10:38:04.552Z",
+        "columns": [
+          {
+            "id": "ifs_hres",
+            "kind": "changed",
+            "prevHash": "0ba414a3307f01de",
+            "hash": "505fff2a9e421446",
+            "prevCovered": 12221,
+            "covered": 12221,
+            "prevMinM": -27,
+            "minM": -27,
+            "prevMaxM": 3005,
+            "maxM": 3006
+          },
+          {
+            "id": "aifs_single",
+            "kind": "changed",
+            "prevHash": "ee50f1c4b7f5d0ab",
+            "hash": "50937f9151028354",
+            "prevCovered": 12221,
+            "covered": 12221,
+            "prevMinM": -10,
+            "minM": -11,
+            "prevMaxM": 2803,
+            "maxM": 2802
+          }
+        ]
+      }
+    },
+    "t3": {
+      "planes": [
+        {
+          "id": "icon_global",
+          "provenance": "native",
+          "note": null,
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "95180466e84fd173",
+          "covered": 2009,
+          "minM": -3,
+          "maxM": 3020
+        },
+        {
+          "id": "ifs_hres",
+          "provenance": "derived-gh-sp",
+          "note": "aus gh + sp interpoliert; die Quelle veröffentlicht keine Orographie",
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "cc469740559ec20a",
+          "covered": 2009,
+          "minM": -27,
+          "maxM": 3005
+        },
+        {
+          "id": "aifs_single",
+          "provenance": "derived-gh-sp",
+          "note": "aus gh + sp interpoliert; die Quelle veröffentlicht keine Orographie",
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "69b633b533f89134",
+          "covered": 2009,
+          "minM": -10,
+          "maxM": 2803
+        }
+      ],
+      "chunks": 12,
+      "bytes": 9846,
+      "cy": 3,
+      "cx": 4,
+      "ny": 41,
+      "nx": 49,
+      "deg": 0.25,
+      "builtFrom": "2026121200",
+      "builtAt": "2026-12-12T09:59:09.300Z",
+      "absent": {
+        "icon_eps_global": "Reine sigma_ens-Quelle — sie traegt keine Mittelwerte, fuer die PAP 4 eine Hoehenkorrektur rechnen wuerde.",
+        "aicon": "Der DWD legt fuer AICON keine time-invariant-Datei ab. AICON rechnet auf dem ikosaedrischen Gitter von ICON global; dessen HSURF zu unterstellen waere eine Annahme.",
+        "ifs_ens": "Reine sigma_ens-Quelle — sie traegt keine Mittelwerte, fuer die PAP 4 eine Hoehenkorrektur rechnen wuerde."
+      },
+      "diffFromPrev": {
+        "builtAtPrev": "2026-12-11T21:59:53.039Z",
+        "columns": [
+          {
+            "id": "ifs_hres",
+            "kind": "changed",
+            "prevHash": "2aae8af69204f8b4",
+            "hash": "cc469740559ec20a",
+            "prevCovered": 2009,
+            "covered": 2009,
+            "prevMinM": -26,
+            "minM": -27,
+            "prevMaxM": 3008,
+            "maxM": 3005
+          },
+          {
+            "id": "aifs_single",
+            "kind": "changed",
+            "prevHash": "ddd6e59b88af8117",
+            "hash": "69b633b533f89134",
+            "prevCovered": 2009,
+            "covered": 2009,
+            "prevMinM": -10,
+            "minM": -10,
+            "prevMaxM": 2805,
+            "maxM": 2803
+          }
+        ]
+      }
+    },
+    "t1": {
+      "planes": [
+        {
+          "id": "icon_d2",
+          "provenance": "native",
+          "note": null,
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "c3b37d9921a499cc",
+          "covered": 48441,
+          "minM": -17,
+          "maxM": 3707
+        },
+        {
+          "id": "icon_ch1_eps",
+          "provenance": "native",
+          "note": null,
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "bec8d6a1389ccf9b",
+          "covered": 23140,
+          "minM": 0,
+          "maxM": 3825
+        },
+        {
+          "id": "icon_eu",
+          "provenance": "native",
+          "note": null,
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "15067863c7980205",
+          "covered": 48441,
+          "minM": -3,
+          "maxM": 3213
+        },
+        {
+          "id": "ifs_hres",
+          "provenance": "derived-gh-sp",
+          "note": "aus gh + sp interpoliert; die Quelle veröffentlicht keine Orographie",
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "27367b178652ae07",
+          "covered": 48441,
+          "minM": -27,
+          "maxM": 3006
+        },
+        {
+          "id": "aifs_single",
+          "provenance": "derived-gh-sp",
+          "note": "aus gh + sp interpoliert; die Quelle veröffentlicht keine Orographie",
+          "unit": "m",
+          "scale": 1,
+          "offset": 0,
+          "hash": "5e25e0551b8b4bbb",
+          "covered": 48441,
+          "minM": -11,
+          "maxM": 2802
+        }
+      ],
+      "chunks": 208,
+      "bytes": 195723,
+      "cy": 13,
+      "cx": 16,
+      "ny": 201,
+      "nx": 241,
+      "deg": 0.05,
+      "builtFrom": "2026121212",
+      "builtAt": "2026-12-12T13:45:14.138Z",
+      "absent": {
+        "icon_d2_eps": "Reine sigma_ens-Quelle — sie traegt keine Mittelwerte, fuer die PAP 4 eine Hoehenkorrektur rechnen wuerde.",
+        "claef": "GeoSphere veroeffentlicht keine Modellorographie; die Ableitung aus Druckflaechen ist versperrt, weil C-LAEF nur msl fuehrt, nicht ps.",
+        "claef_eps": "GeoSphere veroeffentlicht keine Modellorographie; die Ableitung aus Druckflaechen ist versperrt, weil C-LAEF nur msl fuehrt, nicht ps."
+      },
+      "diffFromPrev": {
+        "builtAtPrev": "2026-12-12T07:47:46.158Z",
+        "columns": [
+          {
+            "id": "ifs_hres",
+            "kind": "changed",
+            "prevHash": "b73523ebe942295d",
+            "hash": "27367b178652ae07",
+            "prevCovered": 48441,
+            "covered": 48441,
+            "prevMinM": -27,
+            "minM": -27,
+            "prevMaxM": 3005,
+            "maxM": 3006
+          },
+          {
+            "id": "aifs_single",
+            "kind": "changed",
+            "prevHash": "232c5a7486c69277",
+            "hash": "5e25e0551b8b4bbb",
+            "prevCovered": 48441,
+            "covered": 48441,
+            "prevMinM": -10,
+            "minM": -11,
+            "prevMaxM": 2803,
+            "maxM": 2802
+          }
+        ]
+      }
+    }
+  },
+  "updatedAt": "2026-12-12T16:38:15.610Z"
+}

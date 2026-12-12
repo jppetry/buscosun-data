@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "product": "sea-status",
+ "updatedAt": "2026-12-12T18:50:58.226Z",
+ "killSwitch": false,
+ "field": {
+  "model": "cwam",
+  "lastRun": "2026121212",
+  "lastPublishedRun": "2026121212",
+  "blocked": null,
+  "recent": [
+   {
+    "run": "2026121212",
+    "at": "2026-12-12T16:15:19.919Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 65,
+    "mb": 13.04
+   },
+   {
+    "run": "2026121200",
+    "at": "2026-12-12T04:17:03.054Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 55,
+    "mb": 13.11
+   },
+   {
+    "run": "2026121112",
+    "at": "2026-12-11T16:17:41.039Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 81,
+    "mb": 13.13
+   },
+   {
+    "run": "2026121100",
+    "at": "2026-12-11T04:18:23.822Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 56,
+    "mb": 13.4
+   },
+   {
+    "run": "2026121012",
+    "at": "2026-12-10T16:16:20.672Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 61,
+    "mb": 13.4
+   },
+   {
+    "run": "2026121000",
+    "at": "2026-12-10T04:19:04.870Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 61,
+    "mb": 13.5
+   },
+   {
+    "run": "2026120912",
+    "at": "2026-12-09T16:17:22.474Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 76,
+    "mb": 13.45
+   },
+   {
+    "run": "2026120900",
+    "at": "2026-12-09T04:18:46.775Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 53,
+    "mb": 13.45
+   },
+   {
+    "run": "2026120812",
+    "at": "2026-12-08T16:15:05.550Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 62,
+    "mb": 13.21
+   },
+   {
+    "run": "2026120800",
+    "at": "2026-12-08T04:15:35.748Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 59,
+    "mb": 13.24
+   },
+   {
+    "run": "2026120712",
+    "at": "2026-12-07T16:14:50.022Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 76,
+    "mb": 13.11
+   },
+   {
+    "run": "2026120700",
+    "at": "2026-12-07T04:17:53.259Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 184,
+    "mb": 12.78
+   },
+   {
+    "run": "2026120612",
+    "at": "2026-12-06T16:13:21.778Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 246,
+    "mb": 12.34
+   },
+   {
+    "run": "2026120600",
+    "at": "2026-12-06T04:24:19.567Z",
+    "publish": true,
+    "reasons": [],
+    "buildS": 60,
+    "mb": 12.33
+   }
+  ],
+  "rebuiltFor": "2026111900"
+ },
+ "text": {
+  "FQDL50": {
+   "issue": "2612121700",
+   "issuedAt": "2026-12-12T17:00:00.000Z",
+   "dwdAt": "2026-12-12T17:15:08.000Z",
+   "fetchedAt": "2026-12-12T17:22:10.990Z",
+   "delayMin": 7
+  },
+  "FQDL51": {
+   "issue": "2612121700",
+   "issuedAt": "2026-12-12T17:00:00.000Z",
+   "dwdAt": "2026-12-12T17:15:08.000Z",
+   "fetchedAt": "2026-12-12T17:22:10.990Z",
+   "delayMin": 7
+  },
+  "WODL45": {
+   "issue": "2612121800",
+   "issuedAt": "2026-12-12T18:00:00.000Z",
+   "dwdAt": "2026-12-12T17:45:33.000Z",
+   "fetchedAt": "2026-12-12T17:51:13.420Z",
+   "delayMin": 6
+  },
+  "FXDL40": {
+   "issue": "2612120000",
+   "issuedAt": "2026-12-12T10:00:00.000Z",
+   "dwdAt": "2026-12-12T10:05:39.000Z",
+   "fetchedAt": "2026-12-12T10:13:20.313Z",
+   "delayMin": 8
+  }
+ },
+ "job": "49012422815",
+ "textPass": {
+  "at": "2026-12-12T18:50:54.426Z",
+  "listed": 52,
+  "todo": 0,
+  "added": 0,
+  "rejected": 0,
+  "absent": 0
+ },
+ "wind": {
+  "run": "2026121212",
+  "t1": "2026121215",
+  "path": "spots/2026121212-w2026121215.json",
+  "from": 5,
+  "engine": "buscosun Fusion 15",
+  "version": 15,
+  "computedAt": "2026-12-12T17:12:33.022Z",
+  "spots": 63,
+  "rejected": 1,
+  "buildS": 8,
+  "bytes": 257402
+ },
+ "gauges": {
+  "at": "2026-12-12T18:50:58.226Z",
+  "count": 136,
+  "changed": false,
+  "source": "https://gdi.bsh.de/ldproxy/rest/services/WaterLevelForecast"
+ },
+ "dmi": {
+  "stamp": "202612121817",
+  "path": "dmi/202612121817.json",
+  "builtAt": "2026-12-12T18:17:00.706Z",
+  "wl": 6,
+  "wind": 1,
+  "failed": 0,
+  "bytes": 3918
+ },
+ "wtemp": {
+  "stamp": "202612121638",
+  "path": "wtemp/202612121638.json",
+  "builtAt": "2026-12-12T16:38:13.809Z",
+  "checkedAt": "2026-12-12T18:40:52.269Z",
+  "spots": 64,
+  "failed": 0,
+  "bytes": 29770
+ },
+ "current": {
+  "run": "2026121212",
+  "path": "current/2026121212.json",
+  "builtAt": "2026-12-12T18:17:33.314Z",
+  "t0": 1797123600000,
+  "hours": 72,
+  "spots": 64,
+  "failed": 0,
+  "field": true,
+  "uv": true,
+  "via": "filebox",
+  "bytes": 37005,
+  "fieldBytes": 408838,
+  "uvBytes": 2492820,
+  "buildS": 43,
+  "prev": {
+   "run": "2026121200",
+   "path": "current/2026121200.json",
+   "builtAt": "2026-12-12T06:23:54.695Z",
+   "t0": 1797037200000,
+   "hours": 72,
+   "field": true,
+   "uv": true
+  }
+ },
+ "lakes": {
+  "run": "2026121212",
+  "t1": "2026121215",
+  "path": "lakes/2026121212-w2026121215.json",
+  "from": 5,
+  "builtAt": "2026-12-12T17:12:40.933Z",
+  "engine": "buscosun Fusion 15",
+  "version": 15,
+  "spots": 70,
+  "failed": 0,
+  "rejected": 0,
+  "buildS": 3,
+  "bytes": 275063
+ },
+ "lakesWt": {
+  "stamp": "202612121722",
+  "path": "lakes/wt-202612121722.json",
+  "builtAt": "2026-12-12T17:22:15.078Z",
+  "basins": 22,
+  "failed": 0,
+  "bytes": 9949
+ }
+}
