@@ -29,6 +29,22 @@
   "startedAt": "2026-12-12T16:00:06.928Z",
   "recent": [
     {
+      "product": "rzc",
+      "stamp": "20261212T1955",
+      "asset": "rzc263461955vl.001.h5",
+      "bytes": 27837,
+      "downloadMs": 405,
+      "deriveMs": 330,
+      "imgBytes": 3203,
+      "nc": {
+        "ms": 1799,
+        "files": 73,
+        "bytes": 146223
+      },
+      "pushedAt": "2026-12-12T19:56:39.651Z",
+      "pushMs": 1570
+    },
+    {
       "product": "konrad3d",
       "file": "KONRAD3D_20261212T195000.xml",
       "slot": "2026-12-12T19:50:00.000Z",
@@ -430,36 +446,21 @@
       },
       "pushedAt": "2026-12-12T19:21:22.607Z",
       "pushMs": 1230
-    },
-    {
-      "product": "konrad3d",
-      "file": "KONRAD3D_20261212T191500.xml",
-      "slot": "2026-12-12T19:15:00.000Z",
-      "dwdAt": "2026-12-12T19:19:52.000Z",
-      "seenAt": "2026-12-12T19:20:14.610Z",
-      "bytes": 3891,
-      "downloadMs": 487,
-      "deriveMs": 200,
-      "imgBytes": 92,
-      "hd250": null,
-      "pushedAt": "2026-12-12T19:20:18.445Z",
-      "pushMs": 1195,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 238,
-    "written": 47,
+    "runs": 239,
+    "written": 48,
     "rejected": 0,
-    "failed": 757,
-    "lastRunAt": "2026-12-12T19:56:00.697Z",
-    "lastRunMs": 20612,
+    "failed": 760,
+    "lastRunAt": "2026-12-12T19:56:50.848Z",
+    "lastRunMs": 5031,
     "caps": {
       "de": {
-        "timeEnd": "2026-12-12T19:45:00.000Z",
-        "validAtMs": 1797104700000
+        "timeEnd": "2026-12-12T19:50:00.000Z",
+        "validAtMs": 1797105000000
       },
       "mtg": {
         "timeEnd": "2026-12-12T19:45:00.000Z",
@@ -467,6 +468,16 @@
       }
     },
     "last": [
+      {
+        "id": "de",
+        "stamp": "20261212T1950",
+        "bytes": 3864,
+        "ms": 11264,
+        "active": 0,
+        "max": 0,
+        "fractionalPx": 0,
+        "ok": true
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-12T19:45:00.000Z",
@@ -485,5 +496,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-12T19:56:37.291Z"
+  "updatedAt": "2026-12-12T19:57:05.884Z"
 }
