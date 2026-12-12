@@ -2,7 +2,7 @@
  "schema": 1,
  "model": "icon-d2",
  "attribution": "Datenbasis: Deutscher Wetterdienst (ICON-D2, CC BY 4.0)",
- "updatedAt": "2026-12-12T13:31:54.530Z",
+ "updatedAt": "2026-12-12T19:30:08.814Z",
  "grid": {
   "latMin": 45.5,
   "latMax": 55.5,
@@ -190,6 +190,16 @@
  },
  "runs": [
   {
+   "run": "2026121218",
+   "runAt": "2026-12-12T18:00:00.000Z",
+   "tiles": 525,
+   "bytes": 63715396,
+   "builtAt": "2026-12-12T19:30:08.814Z",
+   "sfcTiles": 525,
+   "sfcBytes": 38666083,
+   "foehn": true
+  },
+  {
    "run": "2026121212",
    "runAt": "2026-12-12T12:00:00.000Z",
    "tiles": 525,
@@ -197,16 +207,6 @@
    "builtAt": "2026-12-12T13:31:54.530Z",
    "sfcTiles": 525,
    "sfcBytes": 39948060,
-   "foehn": true
-  },
-  {
-   "run": "2026121206",
-   "runAt": "2026-12-12T06:00:00.000Z",
-   "tiles": 525,
-   "bytes": 64343559,
-   "builtAt": "2026-12-12T07:33:54.648Z",
-   "sfcTiles": 525,
-   "sfcBytes": 39855614,
    "foehn": true
   }
  ]
