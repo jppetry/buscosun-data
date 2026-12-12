@@ -29,6 +29,21 @@
   "startedAt": "2026-12-12T16:00:06.928Z",
   "recent": [
     {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261212T195500.xml",
+      "slot": "2026-12-12T19:55:00.000Z",
+      "dwdAt": "2026-12-12T19:59:56.000Z",
+      "seenAt": "2026-12-12T20:00:02.944Z",
+      "bytes": 3891,
+      "downloadMs": 376,
+      "deriveMs": 200,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-12T20:00:07.416Z",
+      "pushMs": 1300,
+      "attempt": 1
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261212_1955.tar",
       "slot": "2026-12-12T19:55:00.000Z",
@@ -430,39 +445,17 @@
       "pushedAt": "2026-12-12T19:24:53.542Z",
       "pushMs": 1204,
       "attempt": 1
-    },
-    {
-      "product": "rv",
-      "file": "composite_rv_20261212_1920.tar",
-      "slot": "2026-12-12T19:20:00.000Z",
-      "dwdAt": "2026-12-12T19:23:12.000Z",
-      "seenAt": "2026-12-12T19:23:16.281Z",
-      "bytes": 4188160,
-      "downloadMs": 1144,
-      "deriveMs": 5346,
-      "imgBytes": 4024301,
-      "hd250": {
-        "ms": 2113,
-        "bytes": 635827,
-        "tiles": 12,
-        "src": "hx",
-        "sites": 17,
-        "missing": []
-      },
-      "pushedAt": "2026-12-12T19:23:29.257Z",
-      "pushMs": 1946,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 242,
+    "runs": 244,
     "written": 48,
     "rejected": 0,
-    "failed": 772,
-    "lastRunAt": "2026-12-12T19:59:15.982Z",
-    "lastRunMs": 2908,
+    "failed": 775,
+    "lastRunAt": "2026-12-12T20:01:04.232Z",
+    "lastRunMs": 22514,
     "caps": {
       "de": {
         "timeEnd": "2026-12-12T19:50:00.000Z",
@@ -482,7 +475,7 @@
       {
         "id": "mtg",
         "timeIso": "2026-12-12T19:40:00.000Z",
-        "error": "HTTP 404"
+        "error": "HTTP 503"
       },
       {
         "id": "mtg",
@@ -492,5 +485,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-12T20:00:05.248Z"
+  "updatedAt": "2026-12-12T20:01:38.880Z"
 }
