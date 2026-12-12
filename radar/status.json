@@ -29,6 +29,22 @@
   "startedAt": "2026-12-12T16:00:06.928Z",
   "recent": [
     {
+      "product": "rzc",
+      "stamp": "20261212T1945",
+      "asset": "rzc263461945vl.001.h5",
+      "bytes": 28025,
+      "downloadMs": 420,
+      "deriveMs": 324,
+      "imgBytes": 3262,
+      "nc": {
+        "ms": 1800,
+        "files": 73,
+        "bytes": 147259
+      },
+      "pushedAt": "2026-12-12T19:46:29.401Z",
+      "pushMs": 1243
+    },
+    {
       "product": "inca",
       "stamp": "20261212T1930",
       "reftime": "2026-12-12T19:30+00:00",
@@ -431,21 +447,6 @@
       },
       "pushedAt": "2026-12-12T19:11:41.557Z",
       "pushMs": 1260
-    },
-    {
-      "product": "konrad3d",
-      "file": "KONRAD3D_20261212T190500.xml",
-      "slot": "2026-12-12T19:05:00.000Z",
-      "dwdAt": "2026-12-12T19:10:00.000Z",
-      "seenAt": "2026-12-12T19:10:10.436Z",
-      "bytes": 3891,
-      "downloadMs": 393,
-      "deriveMs": 208,
-      "imgBytes": 92,
-      "hd250": null,
-      "pushedAt": "2026-12-12T19:10:14.454Z",
-      "pushMs": 1194,
-      "attempt": 1
     }
   ],
   "lightning": {
@@ -454,23 +455,37 @@
     "runs": 229,
     "written": 45,
     "rejected": 0,
-    "failed": 728,
+    "failed": 731,
     "lastRunAt": "2026-12-12T19:44:31.053Z",
     "lastRunMs": 1740,
     "caps": {
       "de": {
         "timeEnd": "2026-12-12T19:35:00.000Z",
         "validAtMs": 1797104100000
+      },
+      "mtg": {
+        "timeEnd": "2026-12-12T19:30:00.000Z",
+        "validAtMs": 1797104100000
       }
     },
     "last": [
       {
         "id": "mtg",
-        "timeIso": null,
-        "error": "Capabilities: This operation was aborted"
+        "timeIso": "2026-12-12T19:30:00.000Z",
+        "error": "HTTP 404"
+      },
+      {
+        "id": "mtg",
+        "timeIso": "2026-12-12T19:25:00.000Z",
+        "error": "HTTP 404"
+      },
+      {
+        "id": "mtg",
+        "timeIso": "2026-12-12T19:20:00.000Z",
+        "error": "HTTP 404"
       }
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-12T19:46:27.434Z"
+  "updatedAt": "2026-12-12T19:46:44.967Z"
 }
