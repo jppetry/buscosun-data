@@ -29,6 +29,28 @@
   "startedAt": "2026-12-12T16:00:06.928Z",
   "recent": [
     {
+      "product": "rv",
+      "file": "composite_rv_20261212_1930.tar",
+      "slot": "2026-12-12T19:30:00.000Z",
+      "dwdAt": "2026-12-12T19:33:24.000Z",
+      "seenAt": "2026-12-12T19:33:27.298Z",
+      "bytes": 4126720,
+      "downloadMs": 1169,
+      "deriveMs": 5352,
+      "imgBytes": 4031162,
+      "hd250": {
+        "ms": 2114,
+        "bytes": 622225,
+        "tiles": 12,
+        "src": "hx",
+        "sites": 17,
+        "missing": []
+      },
+      "pushedAt": "2026-12-12T19:33:40.281Z",
+      "pushMs": 1936,
+      "attempt": 1
+    },
+    {
       "product": "rzc",
       "stamp": "20261212T1930",
       "asset": "rzc263461930vl.001.h5",
@@ -430,34 +452,22 @@
       "pushedAt": "2026-12-12T18:58:28.258Z",
       "pushMs": 2074,
       "attempt": 1
-    },
-    {
-      "product": "rzc",
-      "stamp": "20261212T1855",
-      "asset": "rzc263461855vl.001.h5",
-      "bytes": 27909,
-      "downloadMs": 409,
-      "deriveMs": 335,
-      "imgBytes": 3106,
-      "nc": {
-        "ms": 1808,
-        "files": 73,
-        "bytes": 144206
-      },
-      "pushedAt": "2026-12-12T18:56:47.610Z",
-      "pushMs": 1304
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 217,
-    "written": 42,
+    "runs": 219,
+    "written": 43,
     "rejected": 0,
-    "failed": 695,
-    "lastRunAt": "2026-12-12T19:32:03.599Z",
-    "lastRunMs": 11730,
+    "failed": 698,
+    "lastRunAt": "2026-12-12T19:34:28.119Z",
+    "lastRunMs": 4322,
     "caps": {
+      "de": {
+        "timeEnd": "2026-12-12T19:25:00.000Z",
+        "validAtMs": 1797103500000
+      },
       "mtg": {
         "timeEnd": "2026-12-12T19:20:00.000Z",
         "validAtMs": 1797103500000
@@ -466,8 +476,13 @@
     "last": [
       {
         "id": "de",
-        "timeIso": null,
-        "error": "Capabilities: This operation was aborted"
+        "stamp": "20261212T1925",
+        "bytes": 3864,
+        "ms": 2908,
+        "active": 0,
+        "max": 0,
+        "fractionalPx": 0,
+        "ok": true
       },
       {
         "id": "mtg",
@@ -487,5 +502,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-12T19:33:37.471Z"
+  "updatedAt": "2026-12-12T19:34:46.318Z"
 }
