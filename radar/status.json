@@ -29,6 +29,22 @@
   "startedAt": "2026-12-12T16:00:06.928Z",
   "recent": [
     {
+      "product": "inca",
+      "stamp": "20261212T1915",
+      "reftime": "2026-12-12T19:15+00:00",
+      "bytes": 854683,
+      "downloadMs": 1924,
+      "deriveMs": 788,
+      "imgBytes": 235144,
+      "nc": {
+        "ms": 1814,
+        "files": 63,
+        "bytes": 688456
+      },
+      "pushedAt": "2026-12-12T19:34:48.367Z",
+      "pushMs": 1300
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261212_1930.tar",
       "slot": "2026-12-12T19:30:00.000Z",
@@ -430,28 +446,6 @@
       "pushedAt": "2026-12-12T19:00:05.342Z",
       "pushMs": 1091,
       "attempt": 1
-    },
-    {
-      "product": "rv",
-      "file": "composite_rv_20261212_1855.tar",
-      "slot": "2026-12-12T18:55:00.000Z",
-      "dwdAt": "2026-12-12T18:58:13.000Z",
-      "seenAt": "2026-12-12T18:58:13.743Z",
-      "bytes": 4454400,
-      "downloadMs": 1186,
-      "deriveMs": 6108,
-      "imgBytes": 4403377,
-      "hd250": {
-        "ms": 2157,
-        "bytes": 664218,
-        "tiles": 13,
-        "src": "hx",
-        "sites": 17,
-        "missing": []
-      },
-      "pushedAt": "2026-12-12T18:58:28.258Z",
-      "pushMs": 2074,
-      "attempt": 1
     }
   ],
   "lightning": {
@@ -460,7 +454,7 @@
     "runs": 219,
     "written": 43,
     "rejected": 0,
-    "failed": 698,
+    "failed": 701,
     "lastRunAt": "2026-12-12T19:34:28.119Z",
     "lastRunMs": 4322,
     "caps": {
@@ -474,16 +468,6 @@
       }
     },
     "last": [
-      {
-        "id": "de",
-        "stamp": "20261212T1925",
-        "bytes": 3864,
-        "ms": 2908,
-        "active": 0,
-        "max": 0,
-        "fractionalPx": 0,
-        "ok": true
-      },
       {
         "id": "mtg",
         "timeIso": "2026-12-12T19:20:00.000Z",
@@ -502,5 +486,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-12T19:34:46.318Z"
+  "updatedAt": "2026-12-12T19:35:02.015Z"
 }
