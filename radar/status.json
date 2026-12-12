@@ -29,6 +29,21 @@
   "startedAt": "2026-12-12T16:00:06.928Z",
   "recent": [
     {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261212T192000.xml",
+      "slot": "2026-12-12T19:20:00.000Z",
+      "dwdAt": "2026-12-12T19:24:44.000Z",
+      "seenAt": "2026-12-12T19:24:49.688Z",
+      "bytes": 3891,
+      "downloadMs": 524,
+      "deriveMs": 202,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-12T19:24:53.542Z",
+      "pushMs": 1204,
+      "attempt": 1
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261212_1920.tar",
       "slot": "2026-12-12T19:20:00.000Z",
@@ -430,43 +445,21 @@
       "pushedAt": "2026-12-12T18:50:40.030Z",
       "pushMs": 1040,
       "attempt": 1
-    },
-    {
-      "product": "rv",
-      "file": "composite_rv_20261212_1845.tar",
-      "slot": "2026-12-12T18:45:00.000Z",
-      "dwdAt": "2026-12-12T18:48:12.000Z",
-      "seenAt": "2026-12-12T18:48:17.593Z",
-      "bytes": 4505600,
-      "downloadMs": 1163,
-      "deriveMs": 5405,
-      "imgBytes": 4463815,
-      "hd250": {
-        "ms": 2169,
-        "bytes": 660805,
-        "tiles": 13,
-        "src": "hx",
-        "sites": 17,
-        "missing": []
-      },
-      "pushedAt": "2026-12-12T18:48:30.721Z",
-      "pushMs": 2088,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 209,
-    "written": 41,
+    "runs": 211,
+    "written": 42,
     "rejected": 0,
-    "failed": 668,
-    "lastRunAt": "2026-12-12T19:24:15.512Z",
-    "lastRunMs": 12786,
+    "failed": 675,
+    "lastRunAt": "2026-12-12T19:25:50.731Z",
+    "lastRunMs": 20883,
     "caps": {
       "de": {
-        "timeEnd": "2026-12-12T19:15:00.000Z",
-        "validAtMs": 1797102900000
+        "timeEnd": "2026-12-12T19:20:00.000Z",
+        "validAtMs": 1797103200000
       },
       "mtg": {
         "timeEnd": "2026-12-12T19:10:00.000Z",
@@ -475,9 +468,19 @@
     },
     "last": [
       {
+        "id": "de",
+        "stamp": "20261212T1920",
+        "bytes": 4053,
+        "ms": 12466,
+        "active": 281,
+        "max": 5,
+        "fractionalPx": 0,
+        "ok": true
+      },
+      {
         "id": "mtg",
         "timeIso": "2026-12-12T19:10:00.000Z",
-        "error": "HTTP 503"
+        "error": "HTTP 404"
       },
       {
         "id": "mtg",
@@ -492,5 +495,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-12T19:24:51.792Z"
+  "updatedAt": "2026-12-12T19:26:29.970Z"
 }
