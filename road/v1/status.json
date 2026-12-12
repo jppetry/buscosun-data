@@ -3,10 +3,10 @@
  "product": "road-status",
  "job": "48994660882",
  "startedAt": "2026-12-12T16:00:08.478Z",
- "updatedAt": "2026-12-12T19:26:29.970Z",
+ "updatedAt": "2026-12-12T19:27:11.502Z",
  "killSwitch": false,
- "lastSlot": "2612121900",
- "lastPublishedSlot": "2612121900",
+ "lastSlot": "2612121915",
+ "lastPublishedSlot": "2612121915",
  "blocked": null,
  "catalog": {
   "etag": "a681a1ddc60c378a0583c3e078c9e423",
@@ -32,16 +32,16 @@
   "FN-NB": {
    "state": "ok",
    "ageMin": 0,
-   "stations": 354
+   "stations": 349
   },
   "HJ-HH": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 8
   },
   "HL-ST": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 20
   },
   "HV-NI": {
@@ -56,7 +56,7 @@
   },
   "JO-SO": {
    "state": "ok",
-   "ageMin": 0,
+   "ageMin": 1,
    "stations": 10
   },
   "KA-NW": {
@@ -66,8 +66,8 @@
   },
   "KK-SH": {
    "state": "ok",
-   "ageMin": 1,
-   "stations": 31
+   "ageMin": 0,
+   "stations": 27
   },
   "KM-NW": {
    "state": "ok",
@@ -76,7 +76,7 @@
   },
   "KO-RP": {
    "state": "ok",
-   "ageMin": 0,
+   "ageMin": 1,
    "stations": 66
   },
   "LH-LH": {
@@ -101,27 +101,27 @@
   },
   "RB-SL": {
    "state": "ok",
-   "ageMin": 0,
+   "ageMin": 1,
    "stations": 23
   },
   "RH-HE": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 74
   },
   "RP-RP": {
    "state": "ok",
-   "ageMin": 0,
+   "ageMin": 1,
    "stations": 18
   },
   "SD-BW": {
    "state": "ok",
-   "ageMin": 0,
+   "ageMin": 1,
    "stations": 54
   },
   "SH-SH": {
    "state": "ok",
-   "ageMin": 1,
+   "ageMin": 0,
    "stations": 45
   },
   "SP-BB": {
@@ -131,23 +131,25 @@
   },
   "WW-SO": {
    "state": "ok",
-   "ageMin": 0,
+   "ageMin": 1,
    "stations": 19
   }
  },
  "balance": {
-  "values": 12449,
-  "rejected": 303,
-  "share": 0.024339304361796127,
+  "values": 12381,
+  "rejected": 305,
+  "share": 0.02463452063645909,
   "byRule": {
-   "stateNoTemp": 81,
+   "stateNoTemp": 80,
    "stuck": 33,
-   "limit": 34,
+   "limit": 38,
    "dewAboveAir": 1,
    "outsideDE": 1,
    "dewSpread": 5,
-   "fillValue": 6,
+   "fillValue": 3,
+   "gustNoWind": 1,
    "roadAir": 3,
+   "gustBelowWind": 1,
    "placeholder": 1,
    "precipFill": 133
   },
@@ -160,12 +162,64 @@
    "duplicate": 1
   },
   "cubeRef": {
-   "run": "2612121822",
-   "step": 1,
+   "run": "2612121917",
+   "step": 0,
    "stations": 1814
   }
  },
  "recent": [
+  {
+   "slot": "2612121915",
+   "publish": true,
+   "points": 1509,
+   "values": 12381,
+   "rejected": 305,
+   "share": 0.0246,
+   "groups": 23,
+   "dwdLastAt": "2026-12-12T19:19:27.000Z",
+   "derivedAt": "2026-12-12T19:27:10.037Z",
+   "deriveMs": 1986,
+   "hz": {
+    "ok": true,
+    "publish": true,
+    "reasons": [],
+    "withLevel": 872,
+    "unknown": 3,
+    "byHazard": {
+     "reif": 190,
+     "nass": 407,
+     "glatteis": 8,
+     "schnee": 400,
+     "aqua": 30,
+     "nebel": 80,
+     "gischt": 84,
+     "sonne": 0,
+     "quer": 82,
+     "baum": 0,
+     "staub": 0,
+     "gewitter": 0,
+     "hagel": 0,
+     "blowup": 0,
+     "frost1": 418,
+     "sturz": 0
+    },
+    "missing": [],
+    "inputs": {
+     "obs": "2612121915",
+     "fc": {
+      "run": "2612121917",
+      "fusion": "buscosun Fusion 15"
+     },
+     "rv": "2612121920",
+     "rvMode": "max",
+     "konrad": "20261212T192000",
+     "runs": "2026121218",
+     "segments": "2026-10-14T08:51:20.507Z"
+    },
+    "bytes": 241408,
+    "ms": 1429
+   }
+  },
   {
    "slot": "2612121900",
    "publish": true,
@@ -1361,106 +1415,54 @@
     "bytes": 172821,
     "ms": 1568
    }
-  },
-  {
-   "slot": "2612121315",
-   "publish": true,
-   "points": 1508,
-   "values": 12372,
-   "rejected": 308,
-   "share": 0.0249,
-   "groups": 23,
-   "dwdLastAt": "2026-12-12T13:19:39.000Z",
-   "derivedAt": "2026-12-12T13:27:03.701Z",
-   "deriveMs": 2195,
-   "hz": {
-    "ok": true,
-    "publish": true,
-    "reasons": [],
-    "withLevel": 686,
-    "unknown": 3,
-    "byHazard": {
-     "reif": 21,
-     "nass": 248,
-     "glatteis": 2,
-     "schnee": 381,
-     "aqua": 37,
-     "nebel": 55,
-     "gischt": 108,
-     "sonne": 35,
-     "quer": 73,
-     "baum": 0,
-     "staub": 0,
-     "gewitter": 0,
-     "hagel": 0,
-     "blowup": 0,
-     "frost1": 124,
-     "sturz": 2
-    },
-    "missing": [],
-    "inputs": {
-     "obs": "2612121315",
-     "fc": {
-      "run": "2612121318",
-      "fusion": "buscosun Fusion 15"
-     },
-     "rv": "2612121320",
-     "rvMode": "max",
-     "konrad": "20261212T132000",
-     "runs": "2026121212",
-     "segments": "2026-10-14T08:51:20.507Z"
-    },
-    "bytes": 163144,
-    "ms": 1510
-   }
   }
  ],
  "hz": {
-  "lastSlot": "2612121900",
-  "lastPublishedSlot": "2612121900",
+  "lastSlot": "2612121915",
+  "lastPublishedSlot": "2612121915",
   "blocked": null,
   "missing": [],
   "balance": {
    "segments": 1731,
-   "withLevel": 888,
+   "withLevel": 872,
    "unknown": 3,
    "byHazard": {
-    "reif": 191,
-    "nass": 430,
-    "glatteis": 7,
-    "schnee": 411,
-    "aqua": 33,
-    "nebel": 75,
-    "gischt": 80,
+    "reif": 190,
+    "nass": 407,
+    "glatteis": 8,
+    "schnee": 400,
+    "aqua": 30,
+    "nebel": 80,
+    "gischt": 84,
     "sonne": 0,
-    "quer": 78,
+    "quer": 82,
     "baum": 0,
     "staub": 0,
     "gewitter": 0,
     "hagel": 0,
     "blowup": 0,
-    "frost1": 415,
+    "frost1": 418,
     "sturz": 0
    },
    "dropped": 0,
-   "bytes": 246121,
-   "ms": 1240,
-   "derivedAt": "2026-12-12T19:12:07.804Z"
+   "bytes": 241408,
+   "ms": 1241,
+   "derivedAt": "2026-12-12T19:27:10.036Z"
   },
   "inputs": {
-   "obs": "2612121900",
+   "obs": "2612121915",
    "fc": {
-    "run": "2612121822",
+    "run": "2612121917",
     "fusion": "buscosun Fusion 15"
    },
-   "rv": "2612121905",
+   "rv": "2612121920",
    "rvMode": "max",
-   "konrad": "20261212T190500",
+   "konrad": "20261212T192000",
    "runs": "2026121218",
    "segments": "2026-10-14T08:51:20.507Z"
   },
   "observe": {
-   "shareWithLevel": 0.513,
+   "shareWithLevel": 0.504,
    "jump": {}
   }
  }
