@@ -29,6 +29,28 @@
   "startedAt": "2026-12-12T16:00:06.928Z",
   "recent": [
     {
+      "product": "rv",
+      "file": "composite_rv_20261212_1855.tar",
+      "slot": "2026-12-12T18:55:00.000Z",
+      "dwdAt": "2026-12-12T18:58:13.000Z",
+      "seenAt": "2026-12-12T18:58:13.743Z",
+      "bytes": 4454400,
+      "downloadMs": 1186,
+      "deriveMs": 6108,
+      "imgBytes": 4403377,
+      "hd250": {
+        "ms": 2157,
+        "bytes": 664218,
+        "tiles": 13,
+        "src": "hx",
+        "sites": 17,
+        "missing": []
+      },
+      "pushedAt": "2026-12-12T18:58:28.258Z",
+      "pushMs": 2074,
+      "attempt": 1
+    },
+    {
       "product": "rzc",
       "stamp": "20261212T1855",
       "asset": "rzc263461855vl.001.h5",
@@ -430,33 +452,17 @@
       "pushedAt": "2026-12-12T18:23:28.473Z",
       "pushMs": 2134,
       "attempt": 1
-    },
-    {
-      "product": "rzc",
-      "stamp": "20261212T1820",
-      "asset": "rzc263461820vl.001.h5",
-      "bytes": 27596,
-      "downloadMs": 220,
-      "deriveMs": 325,
-      "imgBytes": 2805,
-      "nc": {
-        "ms": 1783,
-        "files": 73,
-        "bytes": 131481
-      },
-      "pushedAt": "2026-12-12T18:21:19.460Z",
-      "pushMs": 1180
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 182,
+    "runs": 184,
     "written": 36,
     "rejected": 0,
-    "failed": 581,
-    "lastRunAt": "2026-12-12T18:57:41.224Z",
-    "lastRunMs": 1388,
+    "failed": 587,
+    "lastRunAt": "2026-12-12T18:59:17.038Z",
+    "lastRunMs": 9842,
     "caps": {
       "de": {
         "timeEnd": "2026-12-12T18:50:00.000Z",
@@ -486,5 +492,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-12T18:58:25.160Z"
+  "updatedAt": "2026-12-12T19:00:03.690Z"
 }
