@@ -451,13 +451,17 @@
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 256,
-    "written": 50,
+    "runs": 257,
+    "written": 51,
     "rejected": 0,
-    "failed": 814,
-    "lastRunAt": "2026-12-12T20:11:40.034Z",
-    "lastRunMs": 12484,
+    "failed": 821,
+    "lastRunAt": "2026-12-12T20:12:25.704Z",
+    "lastRunMs": 41240,
     "caps": {
+      "de": {
+        "timeEnd": "2026-12-12T20:05:00.000Z",
+        "validAtMs": 1797105900000
+      },
       "mtg": {
         "timeEnd": "2026-12-12T20:00:00.000Z",
         "validAtMs": 1797105900000
@@ -466,18 +470,23 @@
     "last": [
       {
         "id": "de",
-        "timeIso": null,
-        "error": "Capabilities: This operation was aborted"
+        "stamp": "20261212T2005",
+        "bytes": 3864,
+        "ms": 11178,
+        "active": 0,
+        "max": 0,
+        "fractionalPx": 0,
+        "ok": true
       },
       {
         "id": "mtg",
         "timeIso": "2026-12-12T20:00:00.000Z",
-        "error": "HTTP 404"
+        "error": "HTTP 503"
       },
       {
         "id": "mtg",
         "timeIso": "2026-12-12T19:55:00.000Z",
-        "error": "HTTP 404"
+        "error": "HTTP 503"
       },
       {
         "id": "mtg",
@@ -487,5 +496,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-12T20:12:05.421Z"
+  "updatedAt": "2026-12-12T20:13:32.522Z"
 }
