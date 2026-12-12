@@ -29,6 +29,28 @@
   "startedAt": "2026-12-12T16:00:06.928Z",
   "recent": [
     {
+      "product": "rv",
+      "file": "composite_rv_20261212_2000.tar",
+      "slot": "2026-12-12T20:00:00.000Z",
+      "dwdAt": "2026-12-12T20:03:14.000Z",
+      "seenAt": "2026-12-12T20:03:22.952Z",
+      "bytes": 4198400,
+      "downloadMs": 1293,
+      "deriveMs": 5906,
+      "imgBytes": 3984732,
+      "hd250": {
+        "ms": 2151,
+        "bytes": 626724,
+        "tiles": 13,
+        "src": "hx",
+        "sites": 17,
+        "missing": []
+      },
+      "pushedAt": "2026-12-12T20:03:36.500Z",
+      "pushMs": 1910,
+      "attempt": 1
+    },
+    {
       "product": "rzc",
       "stamp": "20261212T2000",
       "asset": "rzc263462000vl.001.h5",
@@ -430,33 +452,17 @@
       "pushedAt": "2026-12-12T19:28:58.121Z",
       "pushMs": 2058,
       "attempt": 1
-    },
-    {
-      "product": "rzc",
-      "stamp": "20261212T1925",
-      "asset": "rzc263461925vl.001.h5",
-      "bytes": 28114,
-      "downloadMs": 408,
-      "deriveMs": 321,
-      "imgBytes": 3159,
-      "nc": {
-        "ms": 1788,
-        "files": 73,
-        "bytes": 145297
-      },
-      "pushedAt": "2026-12-12T19:26:31.853Z",
-      "pushMs": 1212
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 246,
+    "runs": 248,
     "written": 49,
     "rejected": 0,
-    "failed": 786,
-    "lastRunAt": "2026-12-12T20:02:49.158Z",
-    "lastRunMs": 14119,
+    "failed": 792,
+    "lastRunAt": "2026-12-12T20:04:23.127Z",
+    "lastRunMs": 1662,
     "caps": {
       "de": {
         "timeEnd": "2026-12-12T19:55:00.000Z",
@@ -468,16 +474,6 @@
       }
     },
     "last": [
-      {
-        "id": "de",
-        "stamp": "20261212T1955",
-        "bytes": 3864,
-        "ms": 6992,
-        "active": 0,
-        "max": 0,
-        "fractionalPx": 0,
-        "ok": true
-      },
       {
         "id": "mtg",
         "timeIso": "2026-12-12T19:50:00.000Z",
@@ -496,5 +492,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-12T20:03:33.727Z"
+  "updatedAt": "2026-12-12T20:04:48.165Z"
 }
