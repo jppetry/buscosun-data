@@ -29,6 +29,28 @@
   "startedAt": "2026-12-19T19:25:16.244Z",
   "recent": [
     {
+      "product": "rv",
+      "file": "composite_rv_20261219_2005.tar",
+      "slot": "2026-12-19T20:05:00.000Z",
+      "dwdAt": "2026-12-19T20:08:31.000Z",
+      "seenAt": "2026-12-19T20:08:32.907Z",
+      "bytes": 5294080,
+      "downloadMs": 1737,
+      "deriveMs": 8008,
+      "imgBytes": 5175748,
+      "hd250": {
+        "ms": 2749,
+        "bytes": 829396,
+        "tiles": 13,
+        "src": "hx",
+        "sites": 17,
+        "missing": []
+      },
+      "pushedAt": "2026-12-19T20:08:51.365Z",
+      "pushMs": 2370,
+      "attempt": 1
+    },
+    {
       "product": "rzc",
       "stamp": "20261219T2005",
       "asset": "rzc263532005vl.001.h5",
@@ -424,39 +446,17 @@
       "pushedAt": "2026-12-19T19:35:18.697Z",
       "pushMs": 1446,
       "attempt": 1
-    },
-    {
-      "product": "rv",
-      "file": "composite_rv_20261219_1930.tar",
-      "slot": "2026-12-19T19:30:00.000Z",
-      "dwdAt": "2026-12-19T19:33:25.000Z",
-      "seenAt": "2026-12-19T19:33:29.489Z",
-      "bytes": 5693440,
-      "downloadMs": 1896,
-      "deriveMs": 8794,
-      "imgBytes": 5819805,
-      "hd250": {
-        "ms": 2788,
-        "bytes": 958329,
-        "tiles": 13,
-        "src": "hx",
-        "sites": 17,
-        "missing": []
-      },
-      "pushedAt": "2026-12-19T19:33:49.836Z",
-      "pushMs": 2527,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 41,
+    "runs": 43,
     "written": 9,
     "rejected": 0,
-    "failed": 126,
-    "lastRunAt": "2026-12-19T20:07:45.656Z",
-    "lastRunMs": 2265,
+    "failed": 129,
+    "lastRunAt": "2026-12-19T20:09:39.724Z",
+    "lastRunMs": 2758,
     "caps": {
       "de": {
         "timeEnd": "2026-12-19T20:00:00.000Z",
@@ -486,5 +486,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T20:08:47.677Z"
+  "updatedAt": "2026-12-19T20:09:53.932Z"
 }
