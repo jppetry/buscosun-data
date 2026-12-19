@@ -29,6 +29,21 @@
   "startedAt": "2026-12-19T19:25:16.244Z",
   "recent": [
     {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261219T195000.xml",
+      "slot": "2026-12-19T19:50:00.000Z",
+      "dwdAt": "2026-12-19T19:54:53.000Z",
+      "seenAt": "2026-12-19T19:54:53.424Z",
+      "bytes": 3891,
+      "downloadMs": 557,
+      "deriveMs": 210,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-19T19:54:58.447Z",
+      "pushMs": 1279,
+      "attempt": 1
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261219_1950.tar",
       "slot": "2026-12-19T19:50:00.000Z",
@@ -382,23 +397,28 @@
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 29,
+    "runs": 30,
     "written": 6,
     "rejected": 0,
-    "failed": 87,
-    "lastRunAt": "2026-12-19T19:54:42.018Z",
-    "lastRunMs": 3535,
+    "failed": 93,
+    "lastRunAt": "2026-12-19T19:55:36.685Z",
+    "lastRunMs": 2156,
     "caps": {
       "de": {
         "timeEnd": "2026-12-19T19:45:00.000Z",
         "validAtMs": 1797709500000
       },
       "mtg": {
-        "timeEnd": "2026-12-19T19:40:00.000Z",
-        "validAtMs": 1797709500000
+        "timeEnd": "2026-12-19T19:45:00.000Z",
+        "validAtMs": 1797709800000
       }
     },
     "last": [
+      {
+        "id": "mtg",
+        "timeIso": "2026-12-19T19:45:00.000Z",
+        "error": "HTTP 404"
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-19T19:40:00.000Z",
@@ -408,14 +428,9 @@
         "id": "mtg",
         "timeIso": "2026-12-19T19:35:00.000Z",
         "error": "HTTP 404"
-      },
-      {
-        "id": "mtg",
-        "timeIso": "2026-12-19T19:30:00.000Z",
-        "error": "HTTP 404"
       }
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T19:54:56.361Z"
+  "updatedAt": "2026-12-19T19:56:19.158Z"
 }
