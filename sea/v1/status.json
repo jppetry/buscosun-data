@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "product": "sea-status",
- "updatedAt": "2026-12-19T20:35:35.859Z",
+ "updatedAt": "2026-12-19T20:51:02.447Z",
  "killSwitch": false,
  "field": {
   "model": "cwam",
@@ -140,11 +140,11 @@
    "delayMin": 20
   },
   "WODL45": {
-   "issue": "2612191800",
-   "issuedAt": "2026-12-19T18:00:00.000Z",
-   "dwdAt": "2026-12-19T17:45:53.000Z",
-   "fetchedAt": "2026-12-19T17:50:39.749Z",
-   "delayMin": 5
+   "issue": "2612192100",
+   "issuedAt": "2026-12-19T21:00:00.000Z",
+   "dwdAt": "2026-12-19T20:48:34.000Z",
+   "fetchedAt": "2026-12-19T20:50:50.126Z",
+   "delayMin": 2
   },
   "FXDL40": {
    "issue": "2612190000",
@@ -154,14 +154,14 @@
    "delayMin": 3
   }
  },
- "job": "50536623362",
+ "job": "50538123758",
  "textPass": {
-  "at": "2026-12-19T20:35:28.877Z",
+  "at": "2026-12-19T20:50:50.126Z",
   "listed": 52,
-  "todo": 3,
-  "added": 2,
+  "todo": 1,
+  "added": 1,
   "rejected": 0,
-  "absent": 1
+  "absent": 0
  },
  "wind": {
   "run": "2026121912",
@@ -177,19 +177,19 @@
   "bytes": 255132
  },
  "gauges": {
-  "at": "2026-12-19T20:35:32.905Z",
+  "at": "2026-12-19T20:50:59.102Z",
   "count": 136,
   "changed": false,
   "source": "https://gdi.bsh.de/ldproxy/rest/services/WaterLevelForecast"
  },
  "dmi": {
-  "stamp": "202612191950",
-  "path": "dmi/202612191950.json",
-  "builtAt": "2026-12-19T19:50:43.117Z",
-  "wl": 4,
-  "wind": 0,
-  "failed": 3,
-  "bytes": 2621
+  "stamp": "202612192051",
+  "path": "dmi/202612192051.json",
+  "builtAt": "2026-12-19T20:51:02.447Z",
+  "wl": 6,
+  "wind": 1,
+  "failed": 0,
+  "bytes": 3965
  },
  "wtemp": {
   "stamp": "202612191650",
