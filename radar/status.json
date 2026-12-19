@@ -29,6 +29,28 @@
   "startedAt": "2026-12-19T19:25:16.244Z",
   "recent": [
     {
+      "product": "rv",
+      "file": "composite_rv_20261219_1925.tar",
+      "slot": "2026-12-19T19:25:00.000Z",
+      "dwdAt": "2026-12-19T19:28:27.000Z",
+      "seenAt": "2026-12-19T19:28:30.651Z",
+      "bytes": 5806080,
+      "downloadMs": 2120,
+      "deriveMs": 7186,
+      "imgBytes": 5844291,
+      "hd250": {
+        "ms": 2882,
+        "bytes": 980102,
+        "tiles": 13,
+        "src": "hx",
+        "sites": 17,
+        "missing": []
+      },
+      "pushedAt": "2026-12-19T19:28:49.068Z",
+      "pushMs": 2547,
+      "attempt": 1
+    },
+    {
       "product": "rzc",
       "stamp": "20261219T1925",
       "asset": "rzc263531925vl.001.h5",
@@ -63,23 +85,28 @@
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 3,
+    "runs": 5,
     "written": 1,
     "rejected": 0,
-    "failed": 9,
-    "lastRunAt": "2026-12-19T19:27:20.044Z",
-    "lastRunMs": 3247,
+    "failed": 15,
+    "lastRunAt": "2026-12-19T19:29:38.806Z",
+    "lastRunMs": 2485,
     "caps": {
       "de": {
         "timeEnd": "2026-12-19T19:20:00.000Z",
         "validAtMs": 1797708000000
       },
       "mtg": {
-        "timeEnd": "2026-12-19T19:15:00.000Z",
-        "validAtMs": 1797708000000
+        "timeEnd": "2026-12-19T19:20:00.000Z",
+        "validAtMs": 1797708300000
       }
     },
     "last": [
+      {
+        "id": "mtg",
+        "timeIso": "2026-12-19T19:20:00.000Z",
+        "error": "HTTP 404"
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-19T19:15:00.000Z",
@@ -89,14 +116,9 @@
         "id": "mtg",
         "timeIso": "2026-12-19T19:10:00.000Z",
         "error": "HTTP 404"
-      },
-      {
-        "id": "mtg",
-        "timeIso": "2026-12-19T19:05:00.000Z",
-        "error": "HTTP 404"
       }
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T19:28:45.272Z"
+  "updatedAt": "2026-12-19T19:30:05.572Z"
 }
