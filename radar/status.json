@@ -29,6 +29,22 @@
   "startedAt": "2026-12-19T19:25:16.244Z",
   "recent": [
     {
+      "product": "rzc",
+      "stamp": "20261219T2100",
+      "asset": "rzc263532100vl.001.h5",
+      "bytes": 245783,
+      "downloadMs": 973,
+      "deriveMs": 353,
+      "imgBytes": 188503,
+      "nc": {
+        "ms": 1999,
+        "files": 73,
+        "bytes": 4139659
+      },
+      "pushedAt": "2026-12-19T21:01:24.633Z",
+      "pushMs": 1915
+    },
+    {
       "product": "konrad3d",
       "file": "KONRAD3D_20261219T205500.xml",
       "slot": "2026-12-19T20:55:00.000Z",
@@ -430,44 +446,28 @@
       },
       "pushedAt": "2026-12-19T20:26:28.161Z",
       "pushMs": 2094
-    },
-    {
-      "product": "konrad3d",
-      "file": "KONRAD3D_20261219T202000.xml",
-      "slot": "2026-12-19T20:20:00.000Z",
-      "dwdAt": "2026-12-19T20:25:01.000Z",
-      "seenAt": "2026-12-19T20:25:02.034Z",
-      "bytes": 3891,
-      "downloadMs": 556,
-      "deriveMs": 202,
-      "imgBytes": 92,
-      "hd250": null,
-      "pushedAt": "2026-12-19T20:25:07.447Z",
-      "pushMs": 1361,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 93,
-    "written": 19,
+    "runs": 95,
+    "written": 20,
     "rejected": 0,
-    "failed": 286,
-    "lastRunAt": "2026-12-19T21:00:39.194Z",
-    "lastRunMs": 11197,
+    "failed": 292,
+    "lastRunAt": "2026-12-19T21:02:16.808Z",
+    "lastRunMs": 2156,
     "caps": {
+      "de": {
+        "timeEnd": "2026-12-19T20:55:00.000Z",
+        "validAtMs": 1797713700000
+      },
       "mtg": {
         "timeEnd": "2026-12-19T20:50:00.000Z",
         "validAtMs": 1797713700000
       }
     },
     "last": [
-      {
-        "id": "de",
-        "timeIso": null,
-        "error": "Capabilities: This operation was aborted"
-      },
       {
         "id": "mtg",
         "timeIso": "2026-12-19T20:50:00.000Z",
@@ -486,5 +486,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T21:01:21.766Z"
+  "updatedAt": "2026-12-19T21:03:46.877Z"
 }
