@@ -29,6 +29,22 @@
   "startedAt": "2026-12-19T19:25:16.244Z",
   "recent": [
     {
+      "product": "rzc",
+      "stamp": "20261219T1955",
+      "asset": "rzc263531955vl.001.h5",
+      "bytes": 241829,
+      "downloadMs": 966,
+      "deriveMs": 352,
+      "imgBytes": 185362,
+      "nc": {
+        "ms": 2000,
+        "files": 73,
+        "bytes": 4142221
+      },
+      "pushedAt": "2026-12-19T19:56:22.015Z",
+      "pushMs": 1857
+    },
+    {
       "product": "konrad3d",
       "file": "KONRAD3D_20261219T195000.xml",
       "slot": "2026-12-19T19:50:00.000Z",
@@ -397,16 +413,16 @@
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 30,
-    "written": 6,
+    "runs": 32,
+    "written": 7,
     "rejected": 0,
-    "failed": 93,
-    "lastRunAt": "2026-12-19T19:55:36.685Z",
-    "lastRunMs": 2156,
+    "failed": 99,
+    "lastRunAt": "2026-12-19T19:57:08.311Z",
+    "lastRunMs": 2087,
     "caps": {
       "de": {
-        "timeEnd": "2026-12-19T19:45:00.000Z",
-        "validAtMs": 1797709500000
+        "timeEnd": "2026-12-19T19:50:00.000Z",
+        "validAtMs": 1797709800000
       },
       "mtg": {
         "timeEnd": "2026-12-19T19:45:00.000Z",
@@ -432,5 +448,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T19:56:19.158Z"
+  "updatedAt": "2026-12-19T19:59:04.713Z"
 }
