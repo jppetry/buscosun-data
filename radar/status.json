@@ -29,6 +29,28 @@
   "startedAt": "2026-12-19T19:25:16.244Z",
   "recent": [
     {
+      "product": "rv",
+      "file": "composite_rv_20261219_2105.tar",
+      "slot": "2026-12-19T21:05:00.000Z",
+      "dwdAt": "2026-12-19T21:08:27.000Z",
+      "seenAt": "2026-12-19T21:08:31.474Z",
+      "bytes": 4853760,
+      "downloadMs": 2055,
+      "deriveMs": 6891,
+      "imgBytes": 4714454,
+      "hd250": {
+        "ms": 2660,
+        "bytes": 728465,
+        "tiles": 12,
+        "src": "hx",
+        "sites": 17,
+        "missing": []
+      },
+      "pushedAt": "2026-12-19T21:08:54.719Z",
+      "pushMs": 2079,
+      "attempt": 2
+    },
+    {
       "product": "rzc",
       "stamp": "20261219T2105",
       "asset": "rzc263532105vl.001.h5",
@@ -424,39 +446,17 @@
       "pushedAt": "2026-12-19T20:35:56.880Z",
       "pushMs": 1278,
       "attempt": 1
-    },
-    {
-      "product": "rv",
-      "file": "composite_rv_20261219_2030.tar",
-      "slot": "2026-12-19T20:30:00.000Z",
-      "dwdAt": "2026-12-19T20:33:28.000Z",
-      "seenAt": "2026-12-19T20:33:31.789Z",
-      "bytes": 5038080,
-      "downloadMs": 1736,
-      "deriveMs": 6454,
-      "imgBytes": 4959571,
-      "hd250": {
-        "ms": 2707,
-        "bytes": 749867,
-        "tiles": 14,
-        "src": "hx",
-        "sites": 17,
-        "missing": []
-      },
-      "pushedAt": "2026-12-19T20:33:48.786Z",
-      "pushMs": 2449,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 100,
+    "runs": 102,
     "written": 21,
     "rejected": 0,
-    "failed": 307,
-    "lastRunAt": "2026-12-19T21:07:40.385Z",
-    "lastRunMs": 3176,
+    "failed": 313,
+    "lastRunAt": "2026-12-19T21:09:44.618Z",
+    "lastRunMs": 12457,
     "caps": {
       "de": {
         "timeEnd": "2026-12-19T21:00:00.000Z",
@@ -481,10 +481,10 @@
       {
         "id": "mtg",
         "timeIso": "2026-12-19T20:45:00.000Z",
-        "error": "HTTP 404"
+        "error": "HTTP 503"
       }
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T21:08:51.736Z"
+  "updatedAt": "2026-12-19T21:10:23.123Z"
 }
