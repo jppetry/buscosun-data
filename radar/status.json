@@ -29,6 +29,21 @@
   "startedAt": "2026-12-19T19:25:16.244Z",
   "recent": [
     {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261219T203500.xml",
+      "slot": "2026-12-19T20:35:00.000Z",
+      "dwdAt": "2026-12-19T20:39:45.000Z",
+      "seenAt": "2026-12-19T20:39:48.616Z",
+      "bytes": 3891,
+      "downloadMs": 835,
+      "deriveMs": 196,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-19T20:39:53.765Z",
+      "pushMs": 1270,
+      "attempt": 1
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261219_2035.tar",
       "slot": "2026-12-19T20:35:00.000Z",
@@ -431,43 +446,29 @@
       },
       "pushedAt": "2026-12-19T20:06:46.040Z",
       "pushMs": 1851
-    },
-    {
-      "product": "konrad3d",
-      "file": "KONRAD3D_20261219T200000.xml",
-      "slot": "2026-12-19T20:00:00.000Z",
-      "dwdAt": "2026-12-19T20:04:52.000Z",
-      "seenAt": "2026-12-19T20:05:03.645Z",
-      "bytes": 3891,
-      "downloadMs": 554,
-      "deriveMs": 203,
-      "imgBytes": 92,
-      "hd250": null,
-      "pushedAt": "2026-12-19T20:05:08.590Z",
-      "pushMs": 1330,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 73,
+    "runs": 75,
     "written": 15,
     "rejected": 0,
-    "failed": 224,
-    "lastRunAt": "2026-12-19T20:38:50.385Z",
-    "lastRunMs": 2495,
+    "failed": 231,
+    "lastRunAt": "2026-12-19T20:40:35.928Z",
+    "lastRunMs": 11382,
     "caps": {
-      "de": {
-        "timeEnd": "2026-12-19T20:30:00.000Z",
-        "validAtMs": 1797712200000
-      },
       "mtg": {
         "timeEnd": "2026-12-19T20:25:00.000Z",
         "validAtMs": 1797712200000
       }
     },
     "last": [
+      {
+        "id": "de",
+        "timeIso": null,
+        "error": "Capabilities: This operation was aborted"
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-19T20:25:00.000Z",
@@ -486,5 +487,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T20:39:51.709Z"
+  "updatedAt": "2026-12-19T20:41:30.435Z"
 }
