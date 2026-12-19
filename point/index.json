@@ -1,8 +1,8 @@
 {
   "schema": 6,
-  "commit": "7c2bf106530981e224d172bb8f2aff4c96672308",
+  "commit": null,
   "base": "https://cdn.jsdelivr.net/gh/jppetry/buscosun-data",
-  "publishedAt": "2026-12-19T18:55:16.756Z",
+  "publishedAt": "2026-12-19T19:56:24.066Z",
   "retentionHours": 24,
   "minRuns": 2,
   "retentionByTier": {
@@ -12,15 +12,15 @@
   },
   "latestByTier": {
     "t1": {
-      "run": "2026121912",
-      "runAt": "2026-12-19T12:00:00Z",
-      "path": "point/2026121912",
-      "manifest": "point/2026121912/run.json",
-      "sourceRun": "2026121912",
-      "sourceRunAt": "2026-12-19T12:00:00Z",
+      "run": "2026121918",
+      "runAt": "2026-12-19T18:00:00Z",
+      "path": "point/2026121918",
+      "manifest": "point/2026121918/run.json",
+      "sourceRun": "2026121918",
+      "sourceRunAt": "2026-12-19T18:00:00Z",
       "ageH": 0,
       "files": 208,
-      "bytes": 94662263
+      "bytes": 90164733
     },
     "t2": {
       "run": "2026121912",
@@ -64,9 +64,9 @@
         ]
       }
     ],
-    "usableToH": 324,
+    "usableToH": 318,
     "usableToMs": 1798848000000,
-    "usableToNote": "Stunden ab dem t1-Lauf (2026-12-19T12:00:00Z), an denen die letzte Stufe (t3, Lauf 2026-12-19T00:00:00Z) noch traegt: 336 h ab ihrem Lauf. Die Naht ist beweglich (V-PD-55).",
+    "usableToNote": "Stunden ab dem t1-Lauf (2026-12-19T18:00:00Z), an denen die letzte Stufe (t3, Lauf 2026-12-19T00:00:00Z) noch traegt: 336 h ab ihrem Lauf. Die Naht ist beweglich (V-PD-55).",
     "note": "Luecken sind Vorhersagestunden, die KEINE Stufe traegt; ein Leser nennt sie, statt zu interpolieren (E-D-3)."
   },
   "timeless": [
@@ -183,16 +183,6 @@
         "stationCount": 3071,
         "leadHours": 240,
         "bytes": 8427118
-      },
-      {
-        "run": "2026121913",
-        "runAt": "2026-12-19T13:00:00.000Z",
-        "ageH": 1.06,
-        "path": "point/stations-s/2026121913",
-        "manifest": "point/stations-s/2026121913/stations.json",
-        "stationCount": 3071,
-        "leadHours": 240,
-        "bytes": 8431862
       }
     ],
     "source": "mosmix_s",
@@ -293,8 +283,8 @@
         "path": "point/static/hmodel/v1",
         "manifest": "point/static/hmodel/v1/static.json",
         "kind": "static",
-        "updatedAt": "2026-12-19T16:36:37.232Z",
-        "bytes": 274833,
+        "updatedAt": "2026-12-19T19:47:35.349Z",
+        "bytes": 274831,
         "tiers": [
           {
             "id": "t1",
@@ -306,7 +296,7 @@
               "aifs_single"
             ],
             "chunks": 208,
-            "bytes": 195751
+            "bytes": 195750
           },
           {
             "id": "t2",
@@ -1164,6 +1154,35 @@
   ],
   "runs": [
     {
+      "run": "2026121918",
+      "runAt": "2026-12-19T18:00:00Z",
+      "path": "point/2026121918",
+      "tiers": [
+        "t1"
+      ],
+      "sources": [
+        "icon_d2",
+        "icon_d2_eps",
+        "icon_ch1_eps",
+        "claef",
+        "claef_eps",
+        "icon_eu",
+        "ifs_hres",
+        "aifs_single"
+      ],
+      "bytes": 90229521,
+      "tierRuns": [
+        {
+          "id": "t1",
+          "run": "2026121918",
+          "runAt": "2026-12-19T18:00:00Z",
+          "ageH": 0,
+          "files": 208,
+          "bytes": 90164733
+        }
+      ]
+    },
+    {
       "run": "2026121912",
       "runAt": "2026-12-19T12:00:00Z",
       "path": "point/2026121912",
@@ -1213,7 +1232,6 @@
       "runAt": "2026-12-19T06:00:00Z",
       "path": "point/2026121906",
       "tiers": [
-        "t1",
         "t2"
       ],
       "sources": [
@@ -1223,26 +1241,10 @@
         "icon_global",
         "aicon",
         "ifs_hres",
-        "aifs_single",
-        "icon_d2",
-        "icon_d2_eps",
-        "icon_ch1_eps",
-        "claef",
-        "claef_eps",
-        "icon_eu",
-        "ifs_hres",
         "aifs_single"
       ],
-      "bytes": 83207245,
+      "bytes": 9444948,
       "tierRuns": [
-        {
-          "id": "t1",
-          "run": "2026121906",
-          "runAt": "2026-12-19T06:00:00Z",
-          "ageH": 0,
-          "files": 208,
-          "bytes": 73710864
-        },
         {
           "id": "t2",
           "run": "2026121906",
