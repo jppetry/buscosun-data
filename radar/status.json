@@ -29,6 +29,21 @@
   "startedAt": "2026-12-19T19:25:16.244Z",
   "recent": [
     {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261219T195500.xml",
+      "slot": "2026-12-19T19:55:00.000Z",
+      "dwdAt": "2026-12-19T19:59:54.000Z",
+      "seenAt": "2026-12-19T19:59:57.082Z",
+      "bytes": 3891,
+      "downloadMs": 551,
+      "deriveMs": 204,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-19T20:00:02.117Z",
+      "pushMs": 1233,
+      "attempt": 1
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261219_1955.tar",
       "slot": "2026-12-19T19:55:00.000Z",
@@ -435,23 +450,38 @@
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 33,
-    "written": 7,
+    "runs": 35,
+    "written": 8,
     "rejected": 0,
-    "failed": 102,
-    "lastRunAt": "2026-12-19T19:59:09.977Z",
-    "lastRunMs": 2882,
+    "failed": 108,
+    "lastRunAt": "2026-12-19T20:00:59.960Z",
+    "lastRunMs": 2800,
     "caps": {
       "de": {
-        "timeEnd": "2026-12-19T19:50:00.000Z",
-        "validAtMs": 1797709800000
+        "timeEnd": "2026-12-19T19:55:00.000Z",
+        "validAtMs": 1797710100000
       },
       "mtg": {
-        "timeEnd": "2026-12-19T19:45:00.000Z",
-        "validAtMs": 1797709800000
+        "timeEnd": "2026-12-19T19:50:00.000Z",
+        "validAtMs": 1797710100000
       }
     },
     "last": [
+      {
+        "id": "de",
+        "stamp": "20261219T1955",
+        "bytes": 3864,
+        "ms": 733,
+        "active": 0,
+        "max": 0,
+        "fractionalPx": 0,
+        "ok": true
+      },
+      {
+        "id": "mtg",
+        "timeIso": "2026-12-19T19:50:00.000Z",
+        "error": "HTTP 404"
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-19T19:45:00.000Z",
@@ -461,14 +491,9 @@
         "id": "mtg",
         "timeIso": "2026-12-19T19:40:00.000Z",
         "error": "HTTP 404"
-      },
-      {
-        "id": "mtg",
-        "timeIso": "2026-12-19T19:35:00.000Z",
-        "error": "HTTP 404"
       }
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T19:59:59.968Z"
+  "updatedAt": "2026-12-19T20:01:42.208Z"
 }
