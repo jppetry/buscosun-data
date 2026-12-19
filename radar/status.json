@@ -29,6 +29,21 @@
   "startedAt": "2026-12-19T19:25:16.244Z",
   "recent": [
     {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261219T204500.xml",
+      "slot": "2026-12-19T20:45:00.000Z",
+      "dwdAt": "2026-12-19T20:50:15.000Z",
+      "seenAt": "2026-12-19T20:50:28.587Z",
+      "bytes": 3891,
+      "downloadMs": 1262,
+      "deriveMs": 229,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-19T20:50:34.563Z",
+      "pushMs": 1336,
+      "attempt": 1
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261219_2045.tar",
       "slot": "2026-12-19T20:45:00.000Z",
@@ -431,32 +446,17 @@
       },
       "pushedAt": "2026-12-19T20:15:41.097Z",
       "pushMs": 1815
-    },
-    {
-      "product": "konrad3d",
-      "file": "KONRAD3D_20261219T201000.xml",
-      "slot": "2026-12-19T20:10:00.000Z",
-      "dwdAt": "2026-12-19T20:14:47.000Z",
-      "seenAt": "2026-12-19T20:14:58.159Z",
-      "bytes": 3891,
-      "downloadMs": 555,
-      "deriveMs": 197,
-      "imgBytes": 92,
-      "hd250": null,
-      "pushedAt": "2026-12-19T20:15:03.449Z",
-      "pushMs": 1316,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 82,
+    "runs": 83,
     "written": 17,
     "rejected": 0,
-    "failed": 249,
-    "lastRunAt": "2026-12-19T20:50:16.651Z",
-    "lastRunMs": 3112,
+    "failed": 252,
+    "lastRunAt": "2026-12-19T20:51:02.285Z",
+    "lastRunMs": 13659,
     "caps": {
       "de": {
         "timeEnd": "2026-12-19T20:40:00.000Z",
@@ -468,16 +468,6 @@
       }
     },
     "last": [
-      {
-        "id": "de",
-        "stamp": "20261219T2040",
-        "bytes": 3864,
-        "ms": 856,
-        "active": 0,
-        "max": 0,
-        "fractionalPx": 0,
-        "ok": true
-      },
       {
         "id": "mtg",
         "timeIso": "2026-12-19T20:35:00.000Z",
@@ -496,5 +486,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T20:50:32.179Z"
+  "updatedAt": "2026-12-19T20:51:21.041Z"
 }
