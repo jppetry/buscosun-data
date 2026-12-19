@@ -29,6 +29,21 @@
   "startedAt": "2026-12-19T19:25:16.244Z",
   "recent": [
     {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261219T194500.xml",
+      "slot": "2026-12-19T19:45:00.000Z",
+      "dwdAt": "2026-12-19T19:50:12.000Z",
+      "seenAt": "2026-12-19T19:50:13.715Z",
+      "bytes": 3891,
+      "downloadMs": 913,
+      "deriveMs": 204,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-19T19:50:19.518Z",
+      "pushMs": 1361,
+      "attempt": 1
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261219_1945.tar",
       "slot": "2026-12-19T19:45:00.000Z",
@@ -329,23 +344,24 @@
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 24,
+    "runs": 25,
     "written": 5,
     "rejected": 0,
-    "failed": 74,
-    "lastRunAt": "2026-12-19T19:49:49.976Z",
-    "lastRunMs": 2067,
+    "failed": 78,
+    "lastRunAt": "2026-12-19T19:50:41.013Z",
+    "lastRunMs": 19192,
     "caps": {
-      "de": {
-        "timeEnd": "2026-12-19T19:40:00.000Z",
-        "validAtMs": 1797709200000
-      },
       "mtg": {
         "timeEnd": "2026-12-19T19:35:00.000Z",
         "validAtMs": 1797709200000
       }
     },
     "last": [
+      {
+        "id": "de",
+        "timeIso": null,
+        "error": "Capabilities: This operation was aborted"
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-19T19:35:00.000Z",
@@ -364,5 +380,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T19:50:17.341Z"
+  "updatedAt": "2026-12-19T19:51:24.279Z"
 }
