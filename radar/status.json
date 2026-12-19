@@ -27,19 +27,70 @@
   "nc": true,
   "job": "50529409631",
   "startedAt": "2026-12-19T19:25:16.244Z",
-  "recent": [],
+  "recent": [
+    {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261219T192000.xml",
+      "slot": "2026-12-19T19:20:00.000Z",
+      "dwdAt": "2026-12-19T19:24:47.000Z",
+      "seenAt": "2026-12-19T19:25:26.773Z",
+      "bytes": 3891,
+      "downloadMs": 559,
+      "deriveMs": 194,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-19T19:25:32.656Z",
+      "pushMs": 1534,
+      "attempt": 1
+    }
+  ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 0,
-    "written": 0,
+    "runs": 1,
+    "written": 1,
     "rejected": 0,
-    "failed": 0,
-    "lastRunAt": null,
-    "lastRunMs": null,
-    "caps": {},
-    "last": [],
+    "failed": 3,
+    "lastRunAt": "2026-12-19T19:25:35.248Z",
+    "lastRunMs": 3393,
+    "caps": {
+      "de": {
+        "timeEnd": "2026-12-19T19:20:00.000Z",
+        "validAtMs": 1797708000000
+      },
+      "mtg": {
+        "timeEnd": "2026-12-19T19:10:00.000Z",
+        "validAtMs": 1797707700000
+      }
+    },
+    "last": [
+      {
+        "id": "de",
+        "stamp": "20261219T1920",
+        "bytes": 3864,
+        "ms": 915,
+        "active": 0,
+        "max": 0,
+        "fractionalPx": 0,
+        "ok": true
+      },
+      {
+        "id": "mtg",
+        "timeIso": "2026-12-19T19:10:00.000Z",
+        "error": "HTTP 404"
+      },
+      {
+        "id": "mtg",
+        "timeIso": "2026-12-19T19:05:00.000Z",
+        "error": "HTTP 404"
+      },
+      {
+        "id": "mtg",
+        "timeIso": "2026-12-19T19:00:00.000Z",
+        "error": "HTTP 404"
+      }
+    ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T19:25:30.147Z"
+  "updatedAt": "2026-12-19T19:26:16.955Z"
 }
