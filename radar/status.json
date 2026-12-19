@@ -29,6 +29,28 @@
   "startedAt": "2026-12-19T19:25:16.244Z",
   "recent": [
     {
+      "product": "rv",
+      "file": "composite_rv_20261219_1950.tar",
+      "slot": "2026-12-19T19:50:00.000Z",
+      "dwdAt": "2026-12-19T19:53:13.000Z",
+      "seenAt": "2026-12-19T19:53:22.250Z",
+      "bytes": 5539840,
+      "downloadMs": 1875,
+      "deriveMs": 7277,
+      "imgBytes": 5435823,
+      "hd250": {
+        "ms": 2772,
+        "bytes": 890298,
+        "tiles": 13,
+        "src": "hx",
+        "sites": 17,
+        "missing": []
+      },
+      "pushedAt": "2026-12-19T19:53:44.120Z",
+      "pushMs": 2537,
+      "attempt": 2
+    },
+    {
       "product": "rzc",
       "stamp": "20261219T1950",
       "asset": "rzc263531950vl.001.h5",
@@ -360,12 +382,12 @@
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 27,
+    "runs": 29,
     "written": 6,
     "rejected": 0,
-    "failed": 84,
-    "lastRunAt": "2026-12-19T19:52:21.792Z",
-    "lastRunMs": 2563,
+    "failed": 87,
+    "lastRunAt": "2026-12-19T19:54:42.018Z",
+    "lastRunMs": 3535,
     "caps": {
       "de": {
         "timeEnd": "2026-12-19T19:45:00.000Z",
@@ -395,5 +417,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T19:53:40.624Z"
+  "updatedAt": "2026-12-19T19:54:56.361Z"
 }
