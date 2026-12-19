@@ -29,6 +29,28 @@
   "startedAt": "2026-12-19T19:25:16.244Z",
   "recent": [
     {
+      "product": "rv",
+      "file": "composite_rv_20261219_2045.tar",
+      "slot": "2026-12-19T20:45:00.000Z",
+      "dwdAt": "2026-12-19T20:48:46.000Z",
+      "seenAt": "2026-12-19T20:48:48.908Z",
+      "bytes": 5007360,
+      "downloadMs": 1863,
+      "deriveMs": 7271,
+      "imgBytes": 4818485,
+      "hd250": {
+        "ms": 2858,
+        "bytes": 738031,
+        "tiles": 14,
+        "src": "hx",
+        "sites": 17,
+        "missing": []
+      },
+      "pushedAt": "2026-12-19T20:49:06.725Z",
+      "pushMs": 2434,
+      "attempt": 1
+    },
+    {
       "product": "inca",
       "stamp": "20261219T2030",
       "reftime": "2026-12-19T20:30+00:00",
@@ -424,43 +446,21 @@
       "pushedAt": "2026-12-19T20:15:03.449Z",
       "pushMs": 1316,
       "attempt": 1
-    },
-    {
-      "product": "rv",
-      "file": "composite_rv_20261219_2010.tar",
-      "slot": "2026-12-19T20:10:00.000Z",
-      "dwdAt": "2026-12-19T20:13:16.000Z",
-      "seenAt": "2026-12-19T20:13:18.075Z",
-      "bytes": 5181440,
-      "downloadMs": 1729,
-      "deriveMs": 6750,
-      "imgBytes": 5020646,
-      "hd250": {
-        "ms": 2878,
-        "bytes": 806617,
-        "tiles": 13,
-        "src": "hx",
-        "sites": 17,
-        "missing": []
-      },
-      "pushedAt": "2026-12-19T20:13:35.489Z",
-      "pushMs": 2513,
-      "attempt": 1
     }
   ],
   "lightning": {
     "enabled": true,
     "checkSec": 45,
-    "runs": 80,
-    "written": 16,
+    "runs": 81,
+    "written": 17,
     "rejected": 0,
-    "failed": 246,
-    "lastRunAt": "2026-12-19T20:47:26.660Z",
-    "lastRunMs": 2045,
+    "failed": 249,
+    "lastRunAt": "2026-12-19T20:49:12.867Z",
+    "lastRunMs": 4006,
     "caps": {
       "de": {
-        "timeEnd": "2026-12-19T20:35:00.000Z",
-        "validAtMs": 1797712500000
+        "timeEnd": "2026-12-19T20:40:00.000Z",
+        "validAtMs": 1797712800000
       },
       "mtg": {
         "timeEnd": "2026-12-19T20:35:00.000Z",
@@ -468,6 +468,16 @@
       }
     },
     "last": [
+      {
+        "id": "de",
+        "stamp": "20261219T2040",
+        "bytes": 3864,
+        "ms": 856,
+        "active": 0,
+        "max": 0,
+        "fractionalPx": 0,
+        "ok": true
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-19T20:35:00.000Z",
@@ -486,5 +496,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T20:49:03.106Z"
+  "updatedAt": "2026-12-19T20:49:54.433Z"
 }
