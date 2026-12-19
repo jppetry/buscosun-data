@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "byTier": {
+    "t3": {
+      "run": "2026121900",
+      "runAtMs": 1797638400000,
+      "durationMs": 4768,
+      "aborted": false,
+      "at": "2026-12-19T10:11:51.485Z"
+    },
+    "t2": {
+      "run": "2026121912",
+      "runAtMs": 1797681600000,
+      "durationMs": 8853,
+      "aborted": false,
+      "at": "2026-12-19T17:32:35.360Z"
+    },
+    "t1": {
+      "run": "2026121912",
+      "runAtMs": 1797681600000,
+      "durationMs": 0,
+      "aborted": true,
+      "reason": "job-time",
+      "skipped": true,
+      "at": "2026-12-19T13:59:48.157Z"
+    }
+  }
+}

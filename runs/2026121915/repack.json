@@ -1,0 +1,1410 @@
+{
+  "schema": 1,
+  "run": "2026121915",
+  "runAt": "2026-12-19T15:00:00.000Z",
+  "targetWidth": 700,
+  "source": "https://opendata.dwd.de/weather/nwp/v1/m/icon-d2",
+  "license": "DWD ICON-D2, CC BY 4.0",
+  "grid": {
+    "ni": 1215,
+    "nj": 746,
+    "ss": 2,
+    "width": 608,
+    "height": 373,
+    "corners": {
+      "nw": [
+        -3.9599999999999977,
+        58.080000000000005
+      ],
+      "ne": [
+        20.360000000000003,
+        58.080000000000005
+      ],
+      "se": [
+        20.360000000000003,
+        43.16
+      ],
+      "sw": [
+        -3.9599999999999977,
+        43.16
+      ]
+    }
+  },
+  "temp": {
+    "channels": 2,
+    "vMin": -20,
+    "vMax": 40,
+    "demMax": 4500,
+    "hsurf": {
+      "url": "hsurf-v1.png",
+      "scope": "repo",
+      "channels": 1,
+      "bytes": 61004
+    },
+    "steps": [
+      {
+        "step": 0,
+        "file": "temp-000.png",
+        "bytes": 87685
+      },
+      {
+        "step": 1,
+        "file": "temp-001.png",
+        "bytes": 88385
+      },
+      {
+        "step": 2,
+        "file": "temp-002.png",
+        "bytes": 89134
+      },
+      {
+        "step": 3,
+        "file": "temp-003.png",
+        "bytes": 89095
+      },
+      {
+        "step": 4,
+        "file": "temp-004.png",
+        "bytes": 89791
+      },
+      {
+        "step": 5,
+        "file": "temp-005.png",
+        "bytes": 90239
+      },
+      {
+        "step": 6,
+        "file": "temp-006.png",
+        "bytes": 90505
+      },
+      {
+        "step": 7,
+        "file": "temp-007.png",
+        "bytes": 91334
+      },
+      {
+        "step": 8,
+        "file": "temp-008.png",
+        "bytes": 91562
+      },
+      {
+        "step": 9,
+        "file": "temp-009.png",
+        "bytes": 91785
+      },
+      {
+        "step": 10,
+        "file": "temp-010.png",
+        "bytes": 92163
+      },
+      {
+        "step": 11,
+        "file": "temp-011.png",
+        "bytes": 92125
+      },
+      {
+        "step": 12,
+        "file": "temp-012.png",
+        "bytes": 92304
+      },
+      {
+        "step": 13,
+        "file": "temp-013.png",
+        "bytes": 91985
+      },
+      {
+        "step": 14,
+        "file": "temp-014.png",
+        "bytes": 91844
+      },
+      {
+        "step": 15,
+        "file": "temp-015.png",
+        "bytes": 91691
+      },
+      {
+        "step": 16,
+        "file": "temp-016.png",
+        "bytes": 91318
+      },
+      {
+        "step": 17,
+        "file": "temp-017.png",
+        "bytes": 90851
+      },
+      {
+        "step": 18,
+        "file": "temp-018.png",
+        "bytes": 89894
+      },
+      {
+        "step": 19,
+        "file": "temp-019.png",
+        "bytes": 88613
+      },
+      {
+        "step": 20,
+        "file": "temp-020.png",
+        "bytes": 88275
+      },
+      {
+        "step": 21,
+        "file": "temp-021.png",
+        "bytes": 88270
+      },
+      {
+        "step": 22,
+        "file": "temp-022.png",
+        "bytes": 87700
+      },
+      {
+        "step": 23,
+        "file": "temp-023.png",
+        "bytes": 87132
+      },
+      {
+        "step": 24,
+        "file": "temp-024.png",
+        "bytes": 87017
+      }
+    ]
+  },
+  "wind": {
+    "channels": 3,
+    "steps": [
+      {
+        "step": 0,
+        "file": "wind-000.png",
+        "bytes": 240898,
+        "uMin": -10.698055267333984,
+        "uMax": 13.438175201416016,
+        "vMin": -7.1344499588012695,
+        "vMax": 14.77326488494873
+      },
+      {
+        "step": 1,
+        "file": "wind-001.png",
+        "bytes": 239351,
+        "uMin": -11.43560791015625,
+        "uMax": 14.19769287109375,
+        "vMin": -6.75510311126709,
+        "vMax": 16.459739685058594
+      },
+      {
+        "step": 2,
+        "file": "wind-002.png",
+        "bytes": 238914,
+        "uMin": -12.629152297973633,
+        "uMax": 12.405515670776367,
+        "vMin": -9.239480018615723,
+        "vMax": 17.226341247558594
+      },
+      {
+        "step": 3,
+        "file": "wind-003.png",
+        "bytes": 240891,
+        "uMin": -12.86809253692627,
+        "uMax": 11.63825511932373,
+        "vMin": -8.481138229370117,
+        "vMax": 18.135560989379883
+      },
+      {
+        "step": 4,
+        "file": "wind-004.png",
+        "bytes": 239759,
+        "uMin": -13.458620071411133,
+        "uMax": 11.666379928588867,
+        "vMin": -9.339835166931152,
+        "vMax": 17.26465606689453
+      },
+      {
+        "step": 5,
+        "file": "wind-005.png",
+        "bytes": 235698,
+        "uMin": -14.04476547241211,
+        "uMax": 13.35123062133789,
+        "vMin": -8.630363464355469,
+        "vMax": 18.79053497314453
+      },
+      {
+        "step": 6,
+        "file": "wind-006.png",
+        "bytes": 240180,
+        "uMin": -13.959014892578125,
+        "uMax": 12.856414794921875,
+        "vMin": -6.969149112701416,
+        "vMax": 17.826261520385742
+      },
+      {
+        "step": 7,
+        "file": "wind-007.png",
+        "bytes": 239408,
+        "uMin": -13.778822898864746,
+        "uMax": 12.697251319885254,
+        "vMin": -6.355278491973877,
+        "vMax": 18.95917510986328
+      },
+      {
+        "step": 8,
+        "file": "wind-008.png",
+        "bytes": 237824,
+        "uMin": -13.286788940429688,
+        "uMax": 14.418289184570312,
+        "vMin": -6.605935573577881,
+        "vMax": 18.46047019958496
+      },
+      {
+        "step": 9,
+        "file": "wind-009.png",
+        "bytes": 235447,
+        "uMin": -13.224867820739746,
+        "uMax": 14.555405616760254,
+        "vMin": -6.631889343261719,
+        "vMax": 19.53266143798828
+      },
+      {
+        "step": 10,
+        "file": "wind-010.png",
+        "bytes": 233625,
+        "uMin": -13.149845123291016,
+        "uMax": 12.566463470458984,
+        "vMin": -8.228350639343262,
+        "vMax": 21.107097625732422
+      },
+      {
+        "step": 11,
+        "file": "wind-011.png",
+        "bytes": 228539,
+        "uMin": -12.766348838806152,
+        "uMax": 15.435311317443848,
+        "vMin": -8.90755558013916,
+        "vMax": 21.748695373535156
+      },
+      {
+        "step": 12,
+        "file": "wind-012.png",
+        "bytes": 232370,
+        "uMin": -11.820710182189941,
+        "uMax": 13.451750755310059,
+        "vMin": -9.18065357208252,
+        "vMax": 21.641613006591797
+      }
+    ]
+  },
+  "windHd": {
+    "channels": 3,
+    "grid": {
+      "ni": 1215,
+      "nj": 746,
+      "ss": 1,
+      "width": 1215,
+      "height": 746,
+      "corners": {
+        "nw": [
+          -3.9499999999999975,
+          58.089999999999996
+        ],
+        "ne": [
+          20.350000000000005,
+          58.089999999999996
+        ],
+        "se": [
+          20.350000000000005,
+          43.17
+        ],
+        "sw": [
+          -3.9499999999999975,
+          43.17
+        ]
+      }
+    },
+    "steps": [
+      {
+        "step": 0,
+        "file": "windhd-000.png",
+        "bytes": 800517,
+        "uMin": -10.876766204833984,
+        "uMax": 13.438175201416016,
+        "vMin": -7.8082780838012695,
+        "vMax": 14.79572582244873
+      },
+      {
+        "step": 1,
+        "file": "windhd-001.png",
+        "bytes": 798440,
+        "uMin": -11.55718994140625,
+        "uMax": 14.19769287109375,
+        "vMin": -6.75510311126709,
+        "vMax": 16.459739685058594
+      },
+      {
+        "step": 2,
+        "file": "windhd-002.png",
+        "bytes": 796653,
+        "uMin": -12.629152297973633,
+        "uMax": 12.405515670776367,
+        "vMin": -9.963601112365723,
+        "vMax": 17.226341247558594
+      },
+      {
+        "step": 3,
+        "file": "windhd-003.png",
+        "bytes": 800146,
+        "uMin": -12.86955738067627,
+        "uMax": 11.80182933807373,
+        "vMin": -9.466001510620117,
+        "vMax": 18.135560989379883
+      },
+      {
+        "step": 4,
+        "file": "windhd-004.png",
+        "bytes": 798930,
+        "uMin": -13.467897415161133,
+        "uMax": 11.778684616088867,
+        "vMin": -9.339835166931152,
+        "vMax": 17.65821075439453
+      },
+      {
+        "step": 5,
+        "file": "windhd-005.png",
+        "bytes": 786013,
+        "uMin": -14.09310531616211,
+        "uMax": 13.35123062133789,
+        "vMin": -9.234855651855469,
+        "vMax": 18.79053497314453
+      },
+      {
+        "step": 6,
+        "file": "windhd-006.png",
+        "bytes": 797387,
+        "uMin": -14.020538330078125,
+        "uMax": 12.856414794921875,
+        "vMin": -7.857820987701416,
+        "vMax": 17.835050582885742
+      },
+      {
+        "step": 7,
+        "file": "windhd-007.png",
+        "bytes": 791432,
+        "uMin": -13.791029930114746,
+        "uMax": 13.961899757385254,
+        "vMin": -6.928032398223877,
+        "vMax": 18.95917510986328
+      },
+      {
+        "step": 8,
+        "file": "windhd-008.png",
+        "bytes": 780483,
+        "uMin": -13.353195190429688,
+        "uMax": 14.418289184570312,
+        "vMin": -6.736306667327881,
+        "vMax": 21.26369285583496
+      },
+      {
+        "step": 9,
+        "file": "windhd-009.png",
+        "bytes": 785239,
+        "uMin": -13.247328758239746,
+        "uMax": 14.669663429260254,
+        "vMin": -6.631889343261719,
+        "vMax": 19.61518096923828
+      },
+      {
+        "step": 10,
+        "file": "windhd-010.png",
+        "bytes": 774749,
+        "uMin": -13.212833404541016,
+        "uMax": 13.600154876708984,
+        "vMin": -8.228350639343262,
+        "vMax": 21.728191375732422
+      },
+      {
+        "step": 11,
+        "file": "windhd-011.png",
+        "bytes": 764190,
+        "uMin": -12.878165245056152,
+        "uMax": 15.477303504943848,
+        "vMin": -8.90755558013916,
+        "vMax": 22.133949279785156
+      },
+      {
+        "step": 12,
+        "file": "windhd-012.png",
+        "bytes": 772059,
+        "uMin": -12.207917213439941,
+        "uMax": 13.451750755310059,
+        "vMin": -9.18065357208252,
+        "vMax": 23.193370819091797
+      }
+    ]
+  },
+  "gust": {
+    "channels": 2,
+    "vMin": 0,
+    "vMax": 40,
+    "steps": [
+      {
+        "step": 0,
+        "file": "gust-000.png",
+        "bytes": 13703
+      },
+      {
+        "step": 1,
+        "file": "gust-001.png",
+        "bytes": 140760
+      },
+      {
+        "step": 2,
+        "file": "gust-002.png",
+        "bytes": 142118
+      },
+      {
+        "step": 3,
+        "file": "gust-003.png",
+        "bytes": 142967
+      },
+      {
+        "step": 4,
+        "file": "gust-004.png",
+        "bytes": 143021
+      },
+      {
+        "step": 5,
+        "file": "gust-005.png",
+        "bytes": 143013
+      },
+      {
+        "step": 6,
+        "file": "gust-006.png",
+        "bytes": 142834
+      },
+      {
+        "step": 7,
+        "file": "gust-007.png",
+        "bytes": 142735
+      },
+      {
+        "step": 8,
+        "file": "gust-008.png",
+        "bytes": 142511
+      },
+      {
+        "step": 9,
+        "file": "gust-009.png",
+        "bytes": 142122
+      },
+      {
+        "step": 10,
+        "file": "gust-010.png",
+        "bytes": 142107
+      },
+      {
+        "step": 11,
+        "file": "gust-011.png",
+        "bytes": 142261
+      },
+      {
+        "step": 12,
+        "file": "gust-012.png",
+        "bytes": 142486
+      },
+      {
+        "step": 13,
+        "file": "gust-013.png",
+        "bytes": 142785
+      },
+      {
+        "step": 14,
+        "file": "gust-014.png",
+        "bytes": 142734
+      },
+      {
+        "step": 15,
+        "file": "gust-015.png",
+        "bytes": 142462
+      },
+      {
+        "step": 16,
+        "file": "gust-016.png",
+        "bytes": 142559
+      },
+      {
+        "step": 17,
+        "file": "gust-017.png",
+        "bytes": 142125
+      },
+      {
+        "step": 18,
+        "file": "gust-018.png",
+        "bytes": 141692
+      },
+      {
+        "step": 19,
+        "file": "gust-019.png",
+        "bytes": 140904
+      },
+      {
+        "step": 20,
+        "file": "gust-020.png",
+        "bytes": 140070
+      },
+      {
+        "step": 21,
+        "file": "gust-021.png",
+        "bytes": 139080
+      },
+      {
+        "step": 22,
+        "file": "gust-022.png",
+        "bytes": 138083
+      },
+      {
+        "step": 23,
+        "file": "gust-023.png",
+        "bytes": 136739
+      },
+      {
+        "step": 24,
+        "file": "gust-024.png",
+        "bytes": 135960
+      }
+    ]
+  },
+  "thunder": {
+    "channels": 2,
+    "vMin": 0,
+    "vMax": 100,
+    "steps": [
+      {
+        "step": 0,
+        "file": "thunder-000.png",
+        "bytes": 19063
+      },
+      {
+        "step": 1,
+        "file": "thunder-001.png",
+        "bytes": 17306
+      },
+      {
+        "step": 2,
+        "file": "thunder-002.png",
+        "bytes": 14762
+      },
+      {
+        "step": 3,
+        "file": "thunder-003.png",
+        "bytes": 12643
+      },
+      {
+        "step": 4,
+        "file": "thunder-004.png",
+        "bytes": 11617
+      },
+      {
+        "step": 5,
+        "file": "thunder-005.png",
+        "bytes": 10181
+      },
+      {
+        "step": 6,
+        "file": "thunder-006.png",
+        "bytes": 9705
+      },
+      {
+        "step": 7,
+        "file": "thunder-007.png",
+        "bytes": 9499
+      },
+      {
+        "step": 8,
+        "file": "thunder-008.png",
+        "bytes": 9470
+      },
+      {
+        "step": 9,
+        "file": "thunder-009.png",
+        "bytes": 9532
+      },
+      {
+        "step": 10,
+        "file": "thunder-010.png",
+        "bytes": 9648
+      },
+      {
+        "step": 11,
+        "file": "thunder-011.png",
+        "bytes": 9675
+      },
+      {
+        "step": 12,
+        "file": "thunder-012.png",
+        "bytes": 9838
+      }
+    ]
+  },
+  "rotation": {
+    "channels": 2,
+    "vMin": 0,
+    "vMax": 100,
+    "steps": [
+      {
+        "step": 1,
+        "file": "rotation-001.png",
+        "bytes": 48321
+      },
+      {
+        "step": 2,
+        "file": "rotation-002.png",
+        "bytes": 48036
+      },
+      {
+        "step": 3,
+        "file": "rotation-003.png",
+        "bytes": 46877
+      },
+      {
+        "step": 4,
+        "file": "rotation-004.png",
+        "bytes": 46045
+      },
+      {
+        "step": 5,
+        "file": "rotation-005.png",
+        "bytes": 45286
+      },
+      {
+        "step": 6,
+        "file": "rotation-006.png",
+        "bytes": 45194
+      },
+      {
+        "step": 7,
+        "file": "rotation-007.png",
+        "bytes": 46205
+      },
+      {
+        "step": 8,
+        "file": "rotation-008.png",
+        "bytes": 47153
+      },
+      {
+        "step": 9,
+        "file": "rotation-009.png",
+        "bytes": 47434
+      },
+      {
+        "step": 10,
+        "file": "rotation-010.png",
+        "bytes": 47170
+      },
+      {
+        "step": 11,
+        "file": "rotation-011.png",
+        "bytes": 46315
+      },
+      {
+        "step": 12,
+        "file": "rotation-012.png",
+        "bytes": 45775
+      }
+    ]
+  },
+  "lightningfc": {
+    "channels": 2,
+    "vMin": 0,
+    "vMax": 30,
+    "steps": [
+      {
+        "step": 1,
+        "file": "lpi-001.png",
+        "bytes": 4249
+      },
+      {
+        "step": 2,
+        "file": "lpi-002.png",
+        "bytes": 3719
+      },
+      {
+        "step": 3,
+        "file": "lpi-003.png",
+        "bytes": 3327
+      },
+      {
+        "step": 4,
+        "file": "lpi-004.png",
+        "bytes": 2816
+      },
+      {
+        "step": 5,
+        "file": "lpi-005.png",
+        "bytes": 2805
+      },
+      {
+        "step": 6,
+        "file": "lpi-006.png",
+        "bytes": 2923
+      },
+      {
+        "step": 7,
+        "file": "lpi-007.png",
+        "bytes": 2846
+      },
+      {
+        "step": 8,
+        "file": "lpi-008.png",
+        "bytes": 2934
+      },
+      {
+        "step": 9,
+        "file": "lpi-009.png",
+        "bytes": 3357
+      },
+      {
+        "step": 10,
+        "file": "lpi-010.png",
+        "bytes": 3710
+      },
+      {
+        "step": 11,
+        "file": "lpi-011.png",
+        "bytes": 3718
+      },
+      {
+        "step": 12,
+        "file": "lpi-012.png",
+        "bytes": 3545
+      }
+    ]
+  },
+  "snowDepth": {
+    "channels": 2,
+    "vMin": 0,
+    "vMax": 150,
+    "steps": [
+      {
+        "step": 0,
+        "file": "snowdepth-000.png",
+        "bytes": 15958
+      },
+      {
+        "step": 1,
+        "file": "snowdepth-001.png",
+        "bytes": 15958
+      },
+      {
+        "step": 2,
+        "file": "snowdepth-002.png",
+        "bytes": 16036
+      },
+      {
+        "step": 3,
+        "file": "snowdepth-003.png",
+        "bytes": 16147
+      },
+      {
+        "step": 4,
+        "file": "snowdepth-004.png",
+        "bytes": 16179
+      },
+      {
+        "step": 5,
+        "file": "snowdepth-005.png",
+        "bytes": 16197
+      },
+      {
+        "step": 6,
+        "file": "snowdepth-006.png",
+        "bytes": 16258
+      },
+      {
+        "step": 7,
+        "file": "snowdepth-007.png",
+        "bytes": 16342
+      },
+      {
+        "step": 8,
+        "file": "snowdepth-008.png",
+        "bytes": 16411
+      },
+      {
+        "step": 9,
+        "file": "snowdepth-009.png",
+        "bytes": 16436
+      },
+      {
+        "step": 10,
+        "file": "snowdepth-010.png",
+        "bytes": 16460
+      },
+      {
+        "step": 11,
+        "file": "snowdepth-011.png",
+        "bytes": 16472
+      },
+      {
+        "step": 12,
+        "file": "snowdepth-012.png",
+        "bytes": 16485
+      },
+      {
+        "step": 13,
+        "file": "snowdepth-013.png",
+        "bytes": 16492
+      },
+      {
+        "step": 14,
+        "file": "snowdepth-014.png",
+        "bytes": 16471
+      },
+      {
+        "step": 15,
+        "file": "snowdepth-015.png",
+        "bytes": 16508
+      },
+      {
+        "step": 16,
+        "file": "snowdepth-016.png",
+        "bytes": 16568
+      },
+      {
+        "step": 17,
+        "file": "snowdepth-017.png",
+        "bytes": 16619
+      },
+      {
+        "step": 18,
+        "file": "snowdepth-018.png",
+        "bytes": 16609
+      },
+      {
+        "step": 19,
+        "file": "snowdepth-019.png",
+        "bytes": 16568
+      },
+      {
+        "step": 20,
+        "file": "snowdepth-020.png",
+        "bytes": 16513
+      },
+      {
+        "step": 21,
+        "file": "snowdepth-021.png",
+        "bytes": 16418
+      },
+      {
+        "step": 22,
+        "file": "snowdepth-022.png",
+        "bytes": 16362
+      },
+      {
+        "step": 23,
+        "file": "snowdepth-023.png",
+        "bytes": 16333
+      },
+      {
+        "step": 24,
+        "file": "snowdepth-024.png",
+        "bytes": 16326
+      }
+    ]
+  },
+  "snowFresh": {
+    "channels": 2,
+    "vMin": 0,
+    "vMax": 50,
+    "steps": [
+      {
+        "step": 1,
+        "file": "snowfresh-001.png",
+        "bytes": 3682
+      },
+      {
+        "step": 2,
+        "file": "snowfresh-002.png",
+        "bytes": 4543
+      },
+      {
+        "step": 3,
+        "file": "snowfresh-003.png",
+        "bytes": 5407
+      },
+      {
+        "step": 4,
+        "file": "snowfresh-004.png",
+        "bytes": 6303
+      },
+      {
+        "step": 5,
+        "file": "snowfresh-005.png",
+        "bytes": 7209
+      },
+      {
+        "step": 6,
+        "file": "snowfresh-006.png",
+        "bytes": 8018
+      },
+      {
+        "step": 7,
+        "file": "snowfresh-007.png",
+        "bytes": 8674
+      },
+      {
+        "step": 8,
+        "file": "snowfresh-008.png",
+        "bytes": 9215
+      },
+      {
+        "step": 9,
+        "file": "snowfresh-009.png",
+        "bytes": 9680
+      },
+      {
+        "step": 10,
+        "file": "snowfresh-010.png",
+        "bytes": 10247
+      },
+      {
+        "step": 11,
+        "file": "snowfresh-011.png",
+        "bytes": 10556
+      },
+      {
+        "step": 12,
+        "file": "snowfresh-012.png",
+        "bytes": 10791
+      },
+      {
+        "step": 13,
+        "file": "snowfresh-013.png",
+        "bytes": 11074
+      },
+      {
+        "step": 14,
+        "file": "snowfresh-014.png",
+        "bytes": 11299
+      },
+      {
+        "step": 15,
+        "file": "snowfresh-015.png",
+        "bytes": 11539
+      },
+      {
+        "step": 16,
+        "file": "snowfresh-016.png",
+        "bytes": 11842
+      },
+      {
+        "step": 17,
+        "file": "snowfresh-017.png",
+        "bytes": 12000
+      },
+      {
+        "step": 18,
+        "file": "snowfresh-018.png",
+        "bytes": 12154
+      },
+      {
+        "step": 19,
+        "file": "snowfresh-019.png",
+        "bytes": 12255
+      },
+      {
+        "step": 20,
+        "file": "snowfresh-020.png",
+        "bytes": 12380
+      },
+      {
+        "step": 21,
+        "file": "snowfresh-021.png",
+        "bytes": 12534
+      },
+      {
+        "step": 22,
+        "file": "snowfresh-022.png",
+        "bytes": 12596
+      },
+      {
+        "step": 23,
+        "file": "snowfresh-023.png",
+        "bytes": 12661
+      },
+      {
+        "step": 24,
+        "file": "snowfresh-024.png",
+        "bytes": 12799
+      }
+    ]
+  },
+  "precip": {
+    "channels": 1,
+    "vMin": 0,
+    "vMax": 20,
+    "grid": {
+      "ni": 1215,
+      "nj": 746,
+      "ss": 1,
+      "width": 1215,
+      "height": 746,
+      "corners": {
+        "nw": [
+          -3.9499999999999975,
+          58.089999999999996
+        ],
+        "ne": [
+          20.35,
+          58.089999999999996
+        ],
+        "se": [
+          20.35,
+          43.17
+        ],
+        "sw": [
+          -3.9499999999999975,
+          43.17
+        ]
+      }
+    },
+    "steps": [
+      {
+        "step": 0,
+        "file": "precip-000.png",
+        "bytes": 958,
+        "ref": null
+      },
+      {
+        "step": 1,
+        "file": "precip-001.png",
+        "bytes": 78557,
+        "ref": 0
+      },
+      {
+        "step": 2,
+        "file": "precip-002.png",
+        "bytes": 82165,
+        "ref": 1
+      },
+      {
+        "step": 3,
+        "file": "precip-003.png",
+        "bytes": 83744,
+        "ref": 2
+      },
+      {
+        "step": 4,
+        "file": "precip-004.png",
+        "bytes": 86896,
+        "ref": 3
+      },
+      {
+        "step": 5,
+        "file": "precip-005.png",
+        "bytes": 88475,
+        "ref": 4
+      },
+      {
+        "step": 6,
+        "file": "precip-006.png",
+        "bytes": 89553,
+        "ref": 5
+      },
+      {
+        "step": 7,
+        "file": "precip-007.png",
+        "bytes": 90398,
+        "ref": 6
+      },
+      {
+        "step": 8,
+        "file": "precip-008.png",
+        "bytes": 89870,
+        "ref": 7
+      },
+      {
+        "step": 9,
+        "file": "precip-009.png",
+        "bytes": 88352,
+        "ref": 8
+      },
+      {
+        "step": 10,
+        "file": "precip-010.png",
+        "bytes": 87536,
+        "ref": 9
+      },
+      {
+        "step": 11,
+        "file": "precip-011.png",
+        "bytes": 83990,
+        "ref": 10
+      },
+      {
+        "step": 12,
+        "file": "precip-012.png",
+        "bytes": 83863,
+        "ref": 11
+      },
+      {
+        "step": 13,
+        "file": "precip-013.png",
+        "bytes": 84394,
+        "ref": 12
+      },
+      {
+        "step": 14,
+        "file": "precip-014.png",
+        "bytes": 83481,
+        "ref": 13
+      },
+      {
+        "step": 15,
+        "file": "precip-015.png",
+        "bytes": 82141,
+        "ref": 14
+      },
+      {
+        "step": 16,
+        "file": "precip-016.png",
+        "bytes": 80344,
+        "ref": 15
+      },
+      {
+        "step": 17,
+        "file": "precip-017.png",
+        "bytes": 77584,
+        "ref": 16
+      },
+      {
+        "step": 18,
+        "file": "precip-018.png",
+        "bytes": 74476,
+        "ref": 17
+      },
+      {
+        "step": 19,
+        "file": "precip-019.png",
+        "bytes": 74308,
+        "ref": 18
+      },
+      {
+        "step": 20,
+        "file": "precip-020.png",
+        "bytes": 77279,
+        "ref": 19
+      },
+      {
+        "step": 21,
+        "file": "precip-021.png",
+        "bytes": 81369,
+        "ref": 20
+      },
+      {
+        "step": 22,
+        "file": "precip-022.png",
+        "bytes": 83053,
+        "ref": 21
+      },
+      {
+        "step": 23,
+        "file": "precip-023.png",
+        "bytes": 86628,
+        "ref": 22
+      },
+      {
+        "step": 24,
+        "file": "precip-024.png",
+        "bytes": 91252,
+        "ref": 23
+      },
+      {
+        "step": 25,
+        "file": "precip-025.png",
+        "bytes": 95294,
+        "ref": 24
+      },
+      {
+        "step": 26,
+        "file": "precip-026.png",
+        "bytes": 95649,
+        "ref": 25
+      },
+      {
+        "step": 27,
+        "file": "precip-027.png",
+        "bytes": 94261,
+        "ref": 26
+      }
+    ]
+  },
+  "cape": {
+    "channels": 1,
+    "vMin": 0,
+    "vMax": 4000,
+    "grid": {
+      "ni": 1215,
+      "nj": 746,
+      "ss": 1,
+      "width": 1215,
+      "height": 746,
+      "corners": {
+        "nw": [
+          -3.9499999999999975,
+          58.089999999999996
+        ],
+        "ne": [
+          20.35,
+          58.089999999999996
+        ],
+        "se": [
+          20.35,
+          43.17
+        ],
+        "sw": [
+          -3.9499999999999975,
+          43.17
+        ]
+      }
+    },
+    "steps": [
+      {
+        "step": 0,
+        "file": "cape-000.png",
+        "bytes": 50265
+      },
+      {
+        "step": 1,
+        "file": "cape-001.png",
+        "bytes": 45689
+      },
+      {
+        "step": 2,
+        "file": "cape-002.png",
+        "bytes": 39638
+      },
+      {
+        "step": 3,
+        "file": "cape-003.png",
+        "bytes": 35062
+      },
+      {
+        "step": 4,
+        "file": "cape-004.png",
+        "bytes": 32115
+      },
+      {
+        "step": 5,
+        "file": "cape-005.png",
+        "bytes": 28402
+      },
+      {
+        "step": 6,
+        "file": "cape-006.png",
+        "bytes": 25449
+      },
+      {
+        "step": 7,
+        "file": "cape-007.png",
+        "bytes": 24367
+      },
+      {
+        "step": 8,
+        "file": "cape-008.png",
+        "bytes": 24280
+      },
+      {
+        "step": 9,
+        "file": "cape-009.png",
+        "bytes": 24568
+      },
+      {
+        "step": 10,
+        "file": "cape-010.png",
+        "bytes": 24738
+      },
+      {
+        "step": 11,
+        "file": "cape-011.png",
+        "bytes": 24639
+      },
+      {
+        "step": 12,
+        "file": "cape-012.png",
+        "bytes": 25148
+      },
+      {
+        "step": 13,
+        "file": "cape-013.png",
+        "bytes": 25844
+      },
+      {
+        "step": 14,
+        "file": "cape-014.png",
+        "bytes": 27153
+      },
+      {
+        "step": 15,
+        "file": "cape-015.png",
+        "bytes": 26600
+      },
+      {
+        "step": 16,
+        "file": "cape-016.png",
+        "bytes": 25730
+      },
+      {
+        "step": 17,
+        "file": "cape-017.png",
+        "bytes": 23623
+      },
+      {
+        "step": 18,
+        "file": "cape-018.png",
+        "bytes": 23726
+      },
+      {
+        "step": 19,
+        "file": "cape-019.png",
+        "bytes": 26643
+      },
+      {
+        "step": 20,
+        "file": "cape-020.png",
+        "bytes": 31280
+      },
+      {
+        "step": 21,
+        "file": "cape-021.png",
+        "bytes": 35956
+      },
+      {
+        "step": 22,
+        "file": "cape-022.png",
+        "bytes": 40483
+      },
+      {
+        "step": 23,
+        "file": "cape-023.png",
+        "bytes": 42419
+      },
+      {
+        "step": 24,
+        "file": "cape-024.png",
+        "bytes": 40603
+      },
+      {
+        "step": 25,
+        "file": "cape-025.png",
+        "bytes": 36857
+      },
+      {
+        "step": 26,
+        "file": "cape-026.png",
+        "bytes": 31114
+      },
+      {
+        "step": 27,
+        "file": "cape-027.png",
+        "bytes": 28466
+      }
+    ]
+  }
+}
