@@ -29,6 +29,21 @@
   "startedAt": "2026-12-19T13:36:08.606Z",
   "recent": [
     {
+      "product": "konrad3d",
+      "file": "KONRAD3D_20261219T185500.xml",
+      "slot": "2026-12-19T18:55:00.000Z",
+      "dwdAt": "2026-12-19T19:00:00.000Z",
+      "seenAt": "2026-12-19T19:00:10.941Z",
+      "bytes": 3891,
+      "downloadMs": 621,
+      "deriveMs": 247,
+      "imgBytes": 92,
+      "hd250": null,
+      "pushedAt": "2026-12-19T19:00:16.049Z",
+      "pushMs": 1267,
+      "attempt": 1
+    },
+    {
       "product": "rv",
       "file": "composite_rv_20261219_1855.tar",
       "slot": "2026-12-19T18:55:00.000Z",
@@ -430,28 +445,6 @@
       "pushedAt": "2026-12-19T18:25:05.301Z",
       "pushMs": 1246,
       "attempt": 1
-    },
-    {
-      "product": "rv",
-      "file": "composite_rv_20261219_1820.tar",
-      "slot": "2026-12-19T18:20:00.000Z",
-      "dwdAt": "2026-12-19T18:23:22.000Z",
-      "seenAt": "2026-12-19T18:23:31.281Z",
-      "bytes": 6072320,
-      "downloadMs": 1613,
-      "deriveMs": 8399,
-      "imgBytes": 6072134,
-      "hd250": {
-        "ms": 3035,
-        "bytes": 1085071,
-        "tiles": 14,
-        "src": "hx",
-        "sites": 17,
-        "missing": []
-      },
-      "pushedAt": "2026-12-19T18:23:50.474Z",
-      "pushMs": 2420,
-      "attempt": 1
     }
   ],
   "lightning": {
@@ -460,20 +453,21 @@
     "runs": 316,
     "written": 65,
     "rejected": 0,
-    "failed": 968,
+    "failed": 972,
     "lastRunAt": "2026-12-19T18:59:59.930Z",
     "lastRunMs": 11057,
     "caps": {
-      "de": {
-        "timeEnd": "2026-12-19T18:50:00.000Z",
-        "validAtMs": 1797706200000
-      },
       "mtg": {
         "timeEnd": "2026-12-19T18:45:00.000Z",
         "validAtMs": 1797706200000
       }
     },
     "last": [
+      {
+        "id": "de",
+        "timeIso": null,
+        "error": "Capabilities: This operation was aborted"
+      },
       {
         "id": "mtg",
         "timeIso": "2026-12-19T18:45:00.000Z",
@@ -492,5 +486,5 @@
     ],
     "errors": []
   },
-  "updatedAt": "2026-12-19T19:00:13.882Z"
+  "updatedAt": "2026-12-19T19:01:16.887Z"
 }
