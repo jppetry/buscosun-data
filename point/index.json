@@ -1,8 +1,8 @@
 {
   "schema": 6,
-  "commit": "7b4150444d61b452c49a79c55e531fe272a192b7",
+  "commit": null,
   "base": "https://cdn.jsdelivr.net/gh/jppetry/buscosun-data",
-  "publishedAt": "2026-12-19T19:56:24.066Z",
+  "publishedAt": "2026-12-19T20:00:00.488Z",
   "retentionHours": 24,
   "minRuns": 2,
   "retentionByTier": {
@@ -135,6 +135,16 @@
     "catalog": "point/stations/catalog.json",
     "runs": [
       {
+        "run": "2026121919",
+        "runAt": "2026-12-19T19:00:00.000Z",
+        "ageH": 1,
+        "path": "point/stations-s/2026121919",
+        "manifest": "point/stations-s/2026121919/stations.json",
+        "stationCount": 3071,
+        "leadHours": 240,
+        "bytes": 8557650
+      },
+      {
         "run": "2026121918",
         "runAt": "2026-12-19T18:00:00.000Z",
         "ageH": 0.92,
@@ -173,16 +183,6 @@
         "stationCount": 3071,
         "leadHours": 240,
         "bytes": 8435548
-      },
-      {
-        "run": "2026121914",
-        "runAt": "2026-12-19T14:00:00.000Z",
-        "ageH": 0.93,
-        "path": "point/stations-s/2026121914",
-        "manifest": "point/stations-s/2026121914/stations.json",
-        "stationCount": 3071,
-        "leadHours": 240,
-        "bytes": 8427118
       }
     ],
     "source": "mosmix_s",
